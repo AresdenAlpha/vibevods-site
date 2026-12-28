@@ -19,7 +19,7 @@ show((main, { videos }) => {
   document.title = `${named(video)}, ${video.by.name} - VibeVods`;
   const place = t => `${100 * t / length}%`;
   const at = t => projects.filter(p => p.parts.some(([a, b]) => t >= a && t < b));
-  const blend = found => found.length ? `linear-gradient(90deg, ${found.map((p, i) => `${p.colour} ${100 * i / found.length}% ${100 * (i + 1) / found.length}%`).join(", ")})` : "#8b857c";
+  const blend = found => found.length ? `linear-gradient(90deg, ${found.map((p, i) => `${p.colour} ${100 * i / found.length}% ${100 * (i + 1) / found.length}%`).join(", ")})` : "#6e6a86";
 
   const parts = projects.flatMap(project => project.parts.map(([a, b, notes]) => ({ project, a, b, notes }))).sort((x, y) => x.a - y.a);
   const rows = projects.map(project => {
@@ -82,7 +82,7 @@ show((main, { videos }) => {
     const a = wide * group.cuts[0].at / length, b = wide * last.at / length;
     Object.assign(zoomed.style, { left: `${left}px`, width: `${size}px` });
     zoomed.append(...pieces.map(({ cut, end }, i) => { const found = next(cut);
-      const block = el("button", { ...goes(cut), onclick: () => { go(cut.at); chosen = performance.now(); zoom(null); }, class: "block", style: { flexGrow: weights[i] } }, ...(found.length ? found : [{ colour: "#5d5751" }]).map(p => el("i", { colour: p.colour })));
+      const block = el("button", { ...goes(cut), onclick: () => { go(cut.at); chosen = performance.now(); zoom(null); }, class: "block", style: { flexGrow: weights[i] } }, ...(found.length ? found : [{ colour: "#524f67" }]).map(p => el("i", { colour: p.colour })));
       block.dataset.from = cut.at; block.dataset.to = end; return block; }));
     zoomed.insertAdjacentHTML("beforeend", `<svg aria-hidden="true" width="${size}" height="9"><path d="M1 0 L${a - left} 9 H${Math.max(b, a + 2) - left} L${size - 1} 0Z"/></svg>`);
   };
@@ -90,7 +90,7 @@ show((main, { videos }) => {
   zoomed.addEventListener("pointerenter", () => clearTimeout(closing)); zoomed.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") later(); });
   addEventListener("pointerdown", e => { if (!e.target.closest?.(".zoomed, .many")) zoom(null); });
   const arrange = () => {
-    const wide = seek.clientWidth, colours = found => [...new Set(found.flatMap(c => next(c).length ? next(c).map(p => p.colour) : ["#8b857c"]))];
+    const wide = seek.clientWidth, colours = found => [...new Set(found.flatMap(c => next(c).length ? next(c).map(p => p.colour) : ["#6e6a86"]))];
     const group = found => { const middle = wide * (found[0].at + found.at(-1).at) / 2 / length, half = found.length > 1 ? Math.max(20, 9 * colours(found).length + 4) / 2 : 7; return { cuts: found, middle, half }; };
     groups = cuts.map(c => group([c]));
     for (let i = 1; i < groups.length;) { const [a, b] = [groups[i - 1], groups[i]];

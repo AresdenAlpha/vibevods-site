@@ -62,7 +62,7 @@ async function stream(id, creators) {
   if (!file.projects?.length) return video;
   const start = seconds(file.from), length = seconds(file.to) - start, inside = text => Math.min(length, Math.max(0, seconds(text) - start));
   const order = Object.keys(by.colours ?? {}), projects = file.projects.toSorted((a, b) => order.indexOf(a.name) - order.indexOf(b.name)).map(p => ({
-    name: p.name, about: p.about, colour: by.colours?.[p.name] ?? "#8b857c",
+    name: p.name, about: p.about, colour: by.colours?.[p.name] ?? "#6e6a86",
     // Each part is [start, end, notes].
     parts: p.parts.map(part => [inside(part.from), inside(part.to), Object.entries(part.notes ?? {}).map(([at, text]) => ({ at: Math.max(inside(part.from), inside(at)), text })).filter(note => note.at < inside(part.to))]).sort((x, y) => x[0] - y[0]),
   }));
@@ -103,5 +103,5 @@ export async function show(build, only) {
   }
 }
 
-export const LOGO = '<svg viewBox="0 0 30 22" aria-hidden="true"><rect width="13" height="9" rx="2.500" fill="#3fd07c"/><rect x="15" y="13" width="15" height="9" rx="2.500" fill="#5aa8ff"/><rect x="15" width="15" height="9" rx="2.500" fill="#3a3632"/><rect y="13" width="13" height="9" rx="2.500" fill="#3a3632"/></svg>';
+export const LOGO = '<svg viewBox="0 0 30 22" aria-hidden="true"><rect width="13" height="9" rx="2.500" fill="#eb6f92"/><rect x="15" y="13" width="15" height="9" rx="2.500" fill="#9ccfd8"/><rect x="15" width="15" height="9" rx="2.500" fill="#403d52"/><rect y="13" width="13" height="9" rx="2.500" fill="#403d52"/></svg>';
 document.querySelector(".logo")?.insertAdjacentHTML("afterbegin", LOGO);
