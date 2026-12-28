@@ -22,7 +22,8 @@ export function youtube(holder, { id, start, length, from, captions, onproblem }
           if (live && !was) since = performance.now();
         },
         onApiChange: () => { able = player.getOptions().includes("captions"); subtitles(); },
-        onError: ({ data }) => onproblem(data === 101 || data === 150 ? "The owner of this video does not allow it on other sites." : `YouTube could not play this video (code ${data}).`),
+        // 101 and 150 mean that the owner does not allow it, but also that YouTube first wants to see the visitor is no robot.
+        onError: ({ data }) => onproblem(data === 101 || data === 150 ? "YouTube won't play this video here right now." : `YouTube could not play this video (code ${data}).`),
       },
     });
   };
