@@ -1,0 +1,234 @@
+{
+ "video": "https://www.youtube.com/watch?v=Zx0omAmwvvY",
+ "creator": "lirik",
+ "date": "2026-12-15",
+ "whole": "6:05:28",
+ "from": "0:00:00",
+ "to": "6:05:28.41",
+ "projects": [
+  {
+   "name": "Lario Sniper",
+   "about": "A 1v1 game where you steer a sniper bullet past obstacles to hit the other player.",
+   "parts": [
+    {
+     "from": "0:13:39",
+     "to": "0:26:48.74",
+     "sure": 75,
+     "notes": {
+      "0:13:39": "shows what he made yesterday",
+      "0:15:10": "plays it against others and likes it better than his own",
+      "0:25:39": "the idea for IDEA Royale: a race to build furniture"
+     }
+    },
+    {
+     "from": "0:29:01.87",
+     "to": "0:33:38.92",
+     "sure": 72,
+     "notes": {
+      "0:29:04": "whether to switch to Unreal Engine",
+      "0:30:11": "tells the AI that someone made a better copy",
+      "0:32:09": "gets Unreal Engine for the next game"
+     }
+    },
+    {
+     "from": "2:35:41.57",
+     "to": "2:39:19",
+     "sure": 92,
+     "notes": {
+      "2:35:41": "plays a few rounds while Silver Palace updates"
+     }
+    },
+    {
+     "from": "4:48:41.77",
+     "to": "4:51:27",
+     "sure": 95,
+     "notes": {
+      "4:48:41": "plays a few rounds while the AI works",
+      "4:49:11": "the AI reports on IDEA Royale's new camera",
+      "4:49:44": "loses a round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "IDEA Royale",
+   "about": "A race to build furniture from loose parts, in a sunny room by the harbor.",
+   "parts": [
+    {
+     "from": "0:25:39",
+     "to": "0:26:48.74",
+     "sure": 92,
+     "notes": {
+      "0:25:39": "the idea for IDEA Royale: a race to build furniture"
+     }
+    },
+    {
+     "from": "0:32:07.98",
+     "to": "2:34:28",
+     "sure": 88,
+     "notes": {
+      "0:32:09": "gets Unreal Engine for the next game",
+      "0:33:38": "explains the idea to the AI",
+      "0:43:30": "asks for a way to see who is working on what",
+      "0:51:30": "physics, sounds and an AI that rates the fun",
+      "1:07:00": "picks the look for the game",
+      "1:13:00": "watches the AI build it",
+      "1:22:00": "wants to see everyone working",
+      "1:59:00": "builds the chair himself, asks for a better menu and snapping",
+      "2:18:00": "piano music and faster building"
+     }
+    },
+    {
+     "from": "4:32:27.47",
+     "to": "4:48:41.77",
+     "sure": 90,
+     "notes": {
+      "4:32:27": "back to work, how much the AI has used",
+      "4:39:30": "how to get closer to the concept picture"
+     }
+    },
+    {
+     "from": "4:49:11",
+     "to": "4:49:45.02",
+     "sure": 85,
+     "notes": {
+      "4:49:11": "the AI reports on IDEA Royale's new camera"
+     }
+    },
+    {
+     "from": "4:51:27",
+     "to": "5:13:49.27",
+     "sure": 93,
+     "notes": {
+      "4:51:27": "better light and graphics",
+      "5:00:55": "hates the lettering, asks for a teaser video",
+      "5:08:40": "finds a mistake in it, buys more AI time"
+     }
+    },
+    {
+     "from": "5:18:35.55",
+     "to": "5:22:25",
+     "sure": 97,
+     "notes": {
+      "5:18:35": "builds more furniture while the black hole gets made"
+     }
+    },
+    {
+     "from": "5:23:59.71",
+     "to": "5:24:34.19",
+     "sure": 88,
+     "notes": {
+      "5:24:00": "asks for more furniture in IDEA Royale"
+     }
+    },
+    {
+     "from": "5:25:41.48",
+     "to": "5:26:09.35",
+     "sure": 82,
+     "notes": {
+      "5:25:41": "who is working on what in IDEA Royale"
+     }
+    },
+    {
+     "from": "5:34:22",
+     "to": "5:34:59.67",
+     "sure": 82,
+     "notes": {
+      "5:34:22": "how far IDEA Royale is"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Black Hole",
+   "about": "First a black hole that eats the Milky Way, then Solar Duel: two space beings who throw suns at each other.",
+   "parts": [
+    {
+     "from": "0:26:48.74",
+     "to": "0:29:01.87",
+     "sure": 75,
+     "notes": {
+      "0:26:48": "the idea for a game where you are a black hole that eats everything"
+     }
+    },
+    {
+     "from": "5:13:49.27",
+     "to": "5:29:07.86",
+     "sure": 82,
+     "notes": {
+      "5:13:49": "you are a black hole that eats the Milky Way",
+      "5:18:33": "builds more furniture while the black hole gets made",
+      "5:22:25": "it breaks when he flies around",
+      "5:24:00": "asks for more furniture in IDEA Royale",
+      "5:24:34": "grows by eating stars",
+      "5:25:41": "who is working on what in IDEA Royale",
+      "5:26:08": "starts over: two space beings throw suns at each other",
+      "5:28:27": "three projects at once"
+     }
+    },
+    {
+     "from": "5:30:43.98",
+     "to": "5:34:22",
+     "sure": 95,
+     "notes": {
+      "5:30:43": "how Blade should start",
+      "5:32:35": "plays it and calls it a flop"
+     }
+    },
+    {
+     "from": "5:34:59.67",
+     "to": "5:35:35.76",
+     "sure": 80,
+     "notes": {
+      "5:35:00": "its sound",
+      "5:35:17": "when Blade can be played"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Blade",
+   "about": "A realistic first-person sword game about a retired soldier who cuts down trees.",
+   "parts": [
+    {
+     "from": "5:28:27.29",
+     "to": "5:32:34.83",
+     "sure": 85,
+     "notes": {
+      "5:28:27": "three projects at once",
+      "5:29:06": "wants the most realistic sword in first person",
+      "5:30:43": "how Blade should start"
+     }
+    },
+    {
+     "from": "5:35:17.26",
+     "to": "6:05:28.41",
+     "sure": 90,
+     "notes": {
+      "5:35:17": "when Blade can be played",
+      "5:35:36": "too cartoony, looks for examples in other sword games",
+      "5:43:20": "better hands and gloves",
+      "5:56:15": "the idea: a retired soldier who only cuts down trees"
+     }
+    }
+   ]
+  }
+ ],
+ "left_out": [
+  {
+   "from": "0:00:00",
+   "to": "0:13:39",
+   "note": "Chat, Steam, a build guide and trailers of other games"
+  },
+  {
+   "from": "2:34:28",
+   "to": "2:35:41",
+   "note": "Silver Palace update"
+  },
+  {
+   "from": "2:39:19",
+   "to": "4:32:27",
+   "note": "Silver Palace"
+  }
+ ]
+}

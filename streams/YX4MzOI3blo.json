@@ -1,0 +1,462 @@
+{
+ "video": "https://www.youtube.com/watch?v=YX4MzOI3blo",
+ "creator": "lirik",
+ "date": "2026-12-16",
+ "whole": "6:29:35",
+ "from": "0:00:00",
+ "to": "6:29:35.17",
+ "projects": [
+  {
+   "name": "Lario Sniper",
+   "about": "A 1v1 game where you steer a sniper bullet past obstacles to hit the other player.",
+   "parts": [
+    {
+     "from": "5:15:12.06",
+     "to": "5:18:23.31",
+     "sure": 95,
+     "notes": {
+      "5:15:12": "sees that it has a leaderboard now",
+      "5:15:50": "the AI reports on Blade's main character",
+      "5:16:23": "plays a few rounds against others"
+     }
+    }
+   ]
+  },
+  {
+   "name": "IDEA Royale",
+   "about": "A race to build furniture from loose parts, in a sunny room by the harbor.",
+   "parts": [
+    {
+     "from": "6:21:58.52",
+     "to": "6:29:35.17",
+     "sure": 72,
+     "notes": {
+      "6:21:58": "brings the chair game back, the AI should keep improving it by itself",
+      "6:22:38": "the idea for his next game: a realistic surgery game",
+      "6:24:30": "the AI should keep going until the game looks like this",
+      "6:27:14": "goodbye, and finds the setting that keeps the AI going"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Blade",
+   "about": "A realistic first-person game that started with a sword and is now about cutting trees with an axe.",
+   "parts": [
+    {
+     "from": "0:03:48.55",
+     "to": "0:14:36",
+     "sure": 85,
+     "notes": {
+      "0:03:51": "what the AI made last night: the sword game is now about cutting trees",
+      "0:04:36": "walks around, then argues with chat whether an AI can research fun",
+      "0:12:45": "shows what every AI helper costs"
+     }
+    },
+    {
+     "from": "0:26:11.97",
+     "to": "0:57:28",
+     "sure": 70,
+     "notes": {
+      "0:26:11": "how far he can push one small scene",
+      "0:28:00": "wants it to look as real as possible",
+      "0:29:03": "ideas for next games",
+      "0:30:24": "the idea for a game in the ocean",
+      "0:31:02": "more ideas for next games",
+      "0:32:28": "should the next game get its own AI manager?",
+      "0:33:30": "how to get from a rough version to a good game",
+      "0:37:22": "how exact he has to be when he asks for something",
+      "0:40:00": "asks for the best graphics Unreal Engine has",
+      "0:49:50": "the axe now hits where he aims, asks for bigger hands",
+      "0:52:40": "compares two kinds of light, wants a trailer and visible feet"
+     }
+    },
+    {
+     "from": "2:57:20.47",
+     "to": "3:18:49.93",
+     "sure": 88,
+     "notes": {
+      "2:57:20": "asks the AI what it did in the last two hours",
+      "2:58:00": "he has feet now, asks for flip-flops",
+      "3:03:20": "what flip-flops should sound like",
+      "3:05:33": "how much money and water the AI uses",
+      "3:09:05": "picks the flip-flop sound",
+      "3:12:45": "the first idea for a teaser video",
+      "3:15:00": "five pairs of trousers that all look the same, asks for running and jumping"
+     }
+    },
+    {
+     "from": "3:23:47.77",
+     "to": "3:27:25.93",
+     "sure": 82,
+     "notes": {
+      "3:23:48": "how to keep the two games apart",
+      "3:24:36": "closes an old version, sends the fun expert to review the new one",
+      "3:26:27": "wants to see both games on the dashboard"
+     }
+    },
+    {
+     "from": "3:28:17",
+     "to": "3:33:52.16",
+     "sure": 85,
+     "notes": {
+      "3:28:17": "Blade moves better now; how he talks to the AI",
+      "3:30:31": "the first plan for the ocean game, both games side by side",
+      "3:31:12": "what the fun expert thinks of Blade"
+     }
+    },
+    {
+     "from": "3:38:07",
+     "to": "3:41:33.26",
+     "sure": 90,
+     "notes": {
+      "3:38:07": "what is happening with Blade?"
+     }
+    },
+    {
+     "from": "3:47:41.74",
+     "to": "3:53:20",
+     "sure": 95,
+     "notes": {
+      "3:47:42": "the first teaser is ready",
+      "3:48:10": "watches the first teaser and lists what to change"
+     }
+    },
+    {
+     "from": "4:03:10",
+     "to": "4:04:10",
+     "sure": 85,
+     "notes": {
+      "4:03:10": "back again, the second teaser is ready"
+     }
+    },
+    {
+     "from": "4:10:29",
+     "to": "4:13:23",
+     "sure": 85,
+     "notes": {
+      "4:10:29": "asks how far both games are",
+      "4:11:20": "he can run and jump now, wants a heavier swing with both hands"
+     }
+    },
+    {
+     "from": "4:15:16.37",
+     "to": "4:41:33",
+     "sure": 85,
+     "notes": {
+      "4:15:17": "the swing should feel heavier, looks for the second teaser",
+      "4:16:45": "watches the second teaser, wants a new main character and better rain",
+      "4:21:05": "explains the rain and asks the AI to shout",
+      "4:23:38": "a character from Dark Souls as the example for the main character",
+      "4:26:18": "a new story for the teaser: he dreams of a field of sunflowers",
+      "4:35:00": "it should look like a cinema trailer",
+      "4:40:17": "asks how far everything is"
+     }
+    },
+    {
+     "from": "4:50:38",
+     "to": "4:53:44.08",
+     "sure": 81,
+     "notes": {
+      "4:50:38": "ideas for an ocean teaser, waits for the Blade teaser"
+     }
+    },
+    {
+     "from": "4:55:05",
+     "to": "4:57:37.78",
+     "sure": 82,
+     "notes": {
+      "4:55:05": "asks for links to everything that is ready",
+      "4:56:14": "he swings with both hands now"
+     }
+    },
+    {
+     "from": "5:02:44",
+     "to": "5:08:05.90",
+     "sure": 95,
+     "notes": {
+      "5:02:44": "watches the third teaser: too fast, wants softer music",
+      "5:06:05": "the idea for an ocean teaser: a small fish with a huge shark behind it",
+      "5:07:04": "does the shot of the axe stay in?"
+     }
+    },
+    {
+     "from": "5:09:40.52",
+     "to": "5:12:07.86",
+     "sure": 82,
+     "notes": {
+      "5:09:40": "what will be ready first?"
+     }
+    },
+    {
+     "from": "5:13:05",
+     "to": "5:15:12.06",
+     "sure": 96,
+     "notes": {
+      "5:13:05": "why is he green? Asks for a more realistic main character"
+     }
+    },
+    {
+     "from": "5:15:50.15",
+     "to": "5:16:23.47",
+     "sure": 82,
+     "notes": {
+      "5:15:50": "the AI reports on Blade's main character"
+     }
+    },
+    {
+     "from": "5:26:06.75",
+     "to": "5:31:34",
+     "sure": 90,
+     "notes": {
+      "5:26:08": "every hit on the tree should feel heavier",
+      "5:28:07": "watches the fourth teaser: much better drops, wants a stronger ending"
+     }
+    },
+    {
+     "from": "5:35:07",
+     "to": "5:37:21.75",
+     "sure": 90,
+     "notes": {
+      "5:35:07": "where is Blade now? The AI installs more realistic people"
+     }
+    },
+    {
+     "from": "5:45:10.59",
+     "to": "5:50:25.69",
+     "sure": 95,
+     "notes": {
+      "5:45:11": "the tree falls into three logs",
+      "5:47:25": "wants to cut the logs himself and carry them on his shoulder"
+     }
+    },
+    {
+     "from": "5:51:26.97",
+     "to": "5:53:12",
+     "sure": 82,
+     "notes": {
+      "5:51:27": "who is working on what and what it cost so far"
+     }
+    },
+    {
+     "from": "6:04:27.32",
+     "to": "6:10:10",
+     "sure": 92,
+     "notes": {
+      "6:04:27": "the new teaser waits for the realistic people to be installed",
+      "6:08:20": "watches the fifth teaser"
+     }
+    },
+    {
+     "from": "6:11:36",
+     "to": "6:21:58.52",
+     "sure": 75,
+     "notes": {
+      "6:11:36": "asks for a new version of Blade",
+      "6:12:55": "carries logs, asks for a campfire, a backpack and more kinds of trees",
+      "6:16:56": "what other game could he make?",
+      "6:18:47": "keeps losing track of where the AI answers",
+      "6:20:56": "asks for thicker fingers"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "about": "Live in the ocean as a fish, a shark or a crab: start as a baby, eat and grow up in 30 minutes.",
+   "parts": [
+    {
+     "from": "0:30:23.75",
+     "to": "0:30:59.55",
+     "sure": 85,
+     "notes": {
+      "0:30:24": "the idea for a game in the ocean"
+     }
+    },
+    {
+     "from": "3:18:49.93",
+     "to": "3:24:36.39",
+     "sure": 75,
+     "notes": {
+      "3:18:50": "a new game: live in the ocean as a fish, a shark or a crab",
+      "3:21:18": "the ocean game gets its own chat",
+      "3:23:48": "how to keep the two games apart"
+     }
+    },
+    {
+     "from": "3:26:26.77",
+     "to": "3:28:17",
+     "sure": 81,
+     "notes": {
+      "3:26:27": "wants to see both games on the dashboard",
+      "3:27:25": "looks at the first pictures"
+     }
+    },
+    {
+     "from": "3:30:30.95",
+     "to": "3:31:11.05",
+     "sure": 85,
+     "notes": {
+      "3:30:31": "the first plan for the ocean game, both games side by side"
+     }
+    },
+    {
+     "from": "3:33:52.16",
+     "to": "3:38:07",
+     "sure": 94,
+     "notes": {
+      "3:33:52": "how the ocean should look and feel",
+      "3:35:05": "picks a look, with a heart for health and a stomach for hunger"
+     }
+    },
+    {
+     "from": "3:41:33.26",
+     "to": "3:47:41.74",
+     "sure": 72,
+     "notes": {
+      "3:41:36": "tests for the light under water",
+      "3:43:09": "an update breaks the chat, gets it back",
+      "3:44:20": "every animal should grow up in 30 minutes"
+     }
+    },
+    {
+     "from": "3:53:20",
+     "to": "4:03:10",
+     "sure": 85,
+     "notes": {
+      "3:53:20": "away from the PC, the AI reports now and then"
+     }
+    },
+    {
+     "from": "4:04:10",
+     "to": "4:11:19.51",
+     "sure": 80,
+     "notes": {
+      "4:04:10": "likes how the animals grow, then away again",
+      "4:09:39": "did the AI stop working?",
+      "4:10:29": "asks how far both games are"
+     }
+    },
+    {
+     "from": "4:13:23",
+     "to": "4:15:16.37",
+     "sure": 97,
+     "notes": {
+      "4:13:23": "tries it for the first time, moves it to Unreal Engine"
+     }
+    },
+    {
+     "from": "4:40:16.90",
+     "to": "4:56:14",
+     "sure": 80,
+     "notes": {
+      "4:40:17": "asks how far everything is",
+      "4:41:33": "first version in Unreal: smaller icons, better swimming, click to eat",
+      "4:45:50": "wants the most realistic ocean there is",
+      "4:47:20": "the AI studies how sharks swim",
+      "4:50:38": "ideas for an ocean teaser, waits for the Blade teaser",
+      "4:53:43": "the fish move their whole body now; answers are hard to find",
+      "4:55:05": "asks for links to everything that is ready"
+     }
+    },
+    {
+     "from": "4:57:37.78",
+     "to": "5:02:44",
+     "sure": 95,
+     "notes": {
+      "4:57:37": "swims as a shark and a crab, asks for zoom and a chomp sound"
+     }
+    },
+    {
+     "from": "5:06:03.6",
+     "to": "5:07:04",
+     "sure": 90,
+     "notes": {
+      "5:06:05": "the idea for an ocean teaser: a small fish with a huge shark behind it"
+     }
+    },
+    {
+     "from": "5:08:05.90",
+     "to": "5:13:05",
+     "sure": 82,
+     "notes": {
+      "5:08:06": "music for the ocean game",
+      "5:09:40": "what will be ready first?",
+      "5:12:07": "the shark in the teaser should look dangerous"
+     }
+    },
+    {
+     "from": "5:18:23.31",
+     "to": "5:26:06.75",
+     "sure": 96,
+     "notes": {
+      "5:18:23": "zoom works, and there is blood when they eat",
+      "5:21:05": "asks for a growth bar and a better water surface",
+      "5:22:20": "a new direction: an online shooter with fish, treasure chests and guns"
+     }
+    },
+    {
+     "from": "5:31:34",
+     "to": "5:35:07",
+     "sure": 97,
+     "notes": {
+      "5:31:34": "watches the first ocean teaser, wants a darker one with a happier fish"
+     }
+    },
+    {
+     "from": "5:37:21.75",
+     "to": "5:45:10.59",
+     "sure": 97,
+     "notes": {
+      "5:37:22": "swims up to the surface, wants waves like in Sea of Thieves",
+      "5:42:00": "asks for more plants, whales and a bigger map"
+     }
+    },
+    {
+     "from": "5:50:25.69",
+     "to": "6:04:27.32",
+     "sure": 75,
+     "notes": {
+      "5:50:25": "takes the gun out of the ocean teaser",
+      "5:51:27": "who is working on what and what it cost so far",
+      "5:53:12": "the shark looks wrong",
+      "5:54:18": "should he make another game?",
+      "5:57:05": "the ocean is much bigger, asks for a speed boost and treasure",
+      "6:01:38": "better waves, asks for sunbeams and clear tropical water"
+     }
+    },
+    {
+     "from": "6:10:10",
+     "to": "6:11:36",
+     "sure": 97,
+     "notes": {
+      "6:10:10": "watches the second ocean teaser"
+     }
+    }
+   ]
+  }
+ ],
+ "left_out": [
+  {
+   "from": "0:00:00",
+   "to": "0:03:51",
+   "note": "Catching up with chat"
+  },
+  {
+   "from": "0:14:36",
+   "to": "0:26:11",
+   "note": "Trailers of other games and his Steam year in review"
+  },
+  {
+   "from": "0:57:28",
+   "to": "2:57:20",
+   "note": "Helldivers 2 with friends, sponsored"
+  }
+ ],
+ "no_sound": [
+  {
+   "from": "2:58:09",
+   "to": "2:59:42"
+  }
+ ]
+}

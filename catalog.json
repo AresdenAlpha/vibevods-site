@@ -1,0 +1,30 @@
+{
+ "creators": [
+  {
+   "id": "lirik",
+   "name": "Lirik",
+   "channel": "https://www.youtube.com/channel/UCEmOgh0uJDBoKSHfgzdxRuw",
+   "picture": "https://yt3.googleusercontent.com/X2EsHvsFtUThgqZw4JLX0kuzkec8TE3UXPHnD-OaxGS7fT7tYV5_jMCg6OSjz2toz23MIKck=s240",
+   "colours": {
+    "Lario": "#3fd07c",
+    "Lario Sniper": "#5aa8ff",
+    "IDEA Royale": "#ff8a4c",
+    "Black Hole": "#f4cf3a",
+    "Blade": "#ff7fb0",
+    "Water": "#35cfcf"
+   }
+  },
+  {
+   "id": "xqc",
+   "name": "xQc",
+   "channel": "https://www.youtube.com/channel/UC1vuc015_ggtAHKG1YwQRDQ",
+   "picture": "https://yt3.googleusercontent.com/Lws_RLhUhKXEcSKaN09iMwZ0RnDA8c0Eiq2bP3teiaG9lt8JhNJH6tioTYeSs_yNaIYEzejjPA=s240"
+  }
+ ],
+ "streams": [
+  "XJALvFswOfQ",
+  "Zx0omAmwvvY",
+  "Jz9ePeP0Pxo",
+  "YX4MzOI3blo"
+ ]
+}

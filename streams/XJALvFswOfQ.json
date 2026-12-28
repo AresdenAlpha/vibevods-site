@@ -1,0 +1,123 @@
+{
+ "video": "https://www.youtube.com/watch?v=XJALvFswOfQ",
+ "creator": "lirik",
+ "date": "2026-12-14",
+ "whole": "6:20:22",
+ "from": "4:37:26.24",
+ "to": "5:37:26.24",
+ "projects": [
+  {
+   "name": "Lario",
+   "about": "A jumping game that started as a joke Mario. You play a skeleton and jump to keep the world from falling apart.",
+   "parts": [
+    {
+     "from": "4:38:35.98",
+     "to": "4:40:31.24",
+     "sure": 82,
+     "notes": {
+      "4:38:36": "the plain test build of Lario Sniper is ready"
+     }
+    },
+    {
+     "from": "4:49:57.39",
+     "to": "4:51:46.24",
+     "sure": 94,
+     "notes": {
+      "4:49:57": "turning Lario into an incremental jumping game"
+     }
+    },
+    {
+     "from": "5:01:04.27",
+     "to": "5:09:47.03",
+     "sure": 82,
+     "notes": {
+      "5:01:06": "how the AI helpers share work",
+      "5:02:11": "one AI to manage the helpers of both games, asking for 100 of them"
+     }
+    },
+    {
+     "from": "5:18:34.06",
+     "to": "5:22:36.24",
+     "sure": 85,
+     "notes": {
+      "5:18:36": "how art should be made for both games",
+      "5:21:26": "a talent tree like the top incremental games on Steam"
+     }
+    },
+    {
+     "from": "5:25:26.46",
+     "to": "5:31:41.38",
+     "sure": 80,
+     "notes": {
+      "5:25:26": "asking for a playable Lario",
+      "5:27:26": "a ghillie suit for the sniper, when Lario is ready",
+      "5:29:16": "playing the incremental version"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Lario Sniper",
+   "about": "A 1v1 game where you steer a sniper bullet past obstacles to hit the other player.",
+   "parts": [
+    {
+     "from": "4:37:26.24",
+     "to": "4:49:57.39",
+     "sure": 70,
+     "notes": {
+      "4:37:26": "setting up the two games as projects",
+      "4:38:36": "the plain test build of Lario Sniper is ready",
+      "4:40:31": "playing it, hosting it online, aiming for The Game Awards",
+      "4:44:31": "picking an art style, giving the AI artist a forest to build"
+     }
+    },
+    {
+     "from": "4:51:46.24",
+     "to": "5:01:04.27",
+     "sure": 92,
+     "notes": {
+      "4:51:46": "running several AI helpers at once",
+      "4:58:56": "playing it, making it much faster"
+     }
+    },
+    {
+     "from": "5:02:12.32",
+     "to": "5:21:25.01",
+     "sure": 70,
+     "notes": {
+      "5:02:12": "one AI to manage the helpers of both games, asking for 100 of them",
+      "5:09:46": "hates the look, wants Call of Duty 4 style and two snipers facing each other",
+      "5:13:51": "new look, more obstacles, using free art",
+      "5:18:36": "how art should be made for both games"
+     }
+    },
+    {
+     "from": "5:22:36.24",
+     "to": "5:25:26.46",
+     "sure": 96,
+     "notes": {
+      "5:22:36": "fixing the sniper's pose"
+     }
+    },
+    {
+     "from": "5:27:26.24",
+     "to": "5:29:16.24",
+     "sure": 88,
+     "notes": {
+      "5:27:26": "a ghillie suit for the sniper, when Lario is ready"
+     }
+    },
+    {
+     "from": "5:31:41.38",
+     "to": "5:37:26.11",
+     "sure": 70,
+     "notes": {
+      "5:31:41": "likes the new look, wants a 50 cal",
+      "5:33:01": "waiting for the playtest",
+      "5:34:16": "playing it, what happens when the bullet hits"
+     }
+    }
+   ]
+  }
+ ]
+}
