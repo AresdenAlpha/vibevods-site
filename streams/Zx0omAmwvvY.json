@@ -9,6 +9,9 @@
   {
    "name": "Lario Sniper",
    "about": "A 1v1 game where you steer a sniper bullet past obstacles to hit the other player.",
+   "kind": "shooter for two",
+   "stage": "given up, a viewer has a better version online",
+   "best_look": "4:50:00",
    "parts": [
     {
      "from": "0:13:39",
@@ -53,6 +56,10 @@
   {
    "name": "IDEA Royale",
    "about": "A race to build furniture from loose parts, in a sunny room by the harbor.",
+   "kind": "building race",
+   "engine": "Unreal Engine",
+   "stage": "playable alone or in turns, 11 pieces of furniture",
+   "best_look": "5:19:10",
    "parts": [
     {
      "from": "0:25:39",
@@ -137,11 +144,150 @@
       "5:34:22": "how far IDEA Royale is"
      }
     }
+   ],
+   "versions": [
+    {
+     "at": "0:51:57",
+     "name": "first",
+     "new": "a mint chair made of loose parts"
+    },
+    {
+     "at": "1:59:51",
+     "name": "0.07",
+     "new": "a cozy room with a view of the harbor"
+    },
+    {
+     "at": "2:17:59",
+     "name": "0.09",
+     "new": "parts snap into place, turning them is faster"
+    },
+    {
+     "at": "2:31:10",
+     "name": "0.11",
+     "new": "a hand as the cursor, and parts fit from any side"
+    },
+    {
+     "at": "4:52:52",
+     "name": "0.15",
+     "new": "a nightstand, and a race for two on one computer"
+    },
+    {
+     "at": "4:56:30",
+     "name": "0.16",
+     "new": "a cabinet, all in black and white"
+    },
+    {
+     "at": "5:18:33",
+     "name": "0.25",
+     "new": "a screwdriver, and seven pieces of furniture in a row"
+    }
+   ],
+   "requests": [
+    {
+     "at": "0:38:00",
+     "text": "two players race to build a chair from loose parts with an Allen wrench",
+     "done": "0:51:57"
+    },
+    {
+     "at": "0:50:21",
+     "text": "build on a rug, with open windows on a sunny day",
+     "done": "0:56:00"
+    },
+    {
+     "at": "0:50:44",
+     "text": "a debug window inside the game",
+     "done": "1:26:35"
+    },
+    {
+     "at": "1:08:35",
+     "text": "make the game look exactly like the third concept picture"
+    },
+    {
+     "at": "1:11:58",
+     "text": "make one chair in Blender",
+     "done": "1:14:46"
+    },
+    {
+     "at": "1:27:22",
+     "text": "sounds that go bloop when parts connect"
+    },
+    {
+     "at": "1:33:32",
+     "text": "a settings menu with video, sound and controls"
+    },
+    {
+     "at": "2:00:37",
+     "text": "a calm screen where the hints fade away",
+     "done": "2:18:00"
+    },
+    {
+     "at": "2:02:11",
+     "text": "a main menu that looks like an opened box",
+     "done": "4:48:00"
+    },
+    {
+     "at": "2:06:24",
+     "text": "parts snap into place with a loud bass",
+     "done": "2:17:59"
+    },
+    {
+     "at": "2:07:40",
+     "text": "wind in the curtains, moving boats and water",
+     "done": "2:20:46"
+    },
+    {
+     "at": "2:18:19",
+     "text": "quirky, jazzy piano music",
+     "done": "2:26:47"
+    },
+    {
+     "at": "2:19:11",
+     "text": "a hand as the cursor that closes around a part",
+     "done": "2:31:10"
+    },
+    {
+     "at": "2:23:30",
+     "text": "make building fast instead of exact",
+     "done": "2:31:28"
+    },
+    {
+     "at": "4:42:55",
+     "text": "more furniture that gets harder and harder",
+     "done": "4:53:36"
+    },
+    {
+     "at": "4:47:41",
+     "text": "black and white instead of yellow and blue",
+     "done": "4:56:50"
+    },
+    {
+     "at": "5:00:50",
+     "text": "a title that does not look like a child wrote it"
+    },
+    {
+     "at": "5:02:52",
+     "text": "a hype teaser that ends with coming 2027",
+     "done": "5:08:44"
+    },
+    {
+     "at": "5:04:19",
+     "text": "a screwdriver instead of the Allen wrench",
+     "done": "5:18:42"
+    },
+    {
+     "at": "5:05:22",
+     "text": "go on with the next piece of furniture by itself",
+     "done": "5:19:09"
+    }
    ]
   },
   {
    "name": "Black Hole",
    "about": "First a black hole that eats the Milky Way, then Solar Duel: two space beings who throw suns at each other.",
+   "kind": "space game",
+   "engine": "JavaScript",
+   "stage": "playable for two, but he calls it a flop",
+   "best_look": "5:25:00",
    "parts": [
     {
      "from": "0:26:48.74",
@@ -184,11 +330,48 @@
       "5:35:17": "when Blade can be played"
      }
     }
+   ],
+   "versions": [
+    {
+     "at": "5:22:19",
+     "name": "first",
+     "new": "a black hole that grows by eating stars and planets"
+    },
+    {
+     "at": "5:30:43",
+     "name": "new",
+     "new": "Solar Duel: two space beings throw suns at each other"
+    }
+   ],
+   "requests": [
+    {
+     "at": "5:17:24",
+     "text": "the Milky Way, made from real data",
+     "done": "5:22:25"
+    },
+    {
+     "at": "5:17:42",
+     "text": "steer the black hole with the keys and eat stars to grow",
+     "done": "5:24:47"
+    },
+    {
+     "at": "5:26:48",
+     "text": "start over: two space beings throw suns and steer around planets",
+     "done": "5:30:43"
+    },
+    {
+     "at": "5:32:41",
+     "text": "more speed, and louder sound as the sun comes closer"
+    }
    ]
   },
   {
    "name": "Blade",
    "about": "A realistic first-person sword game about a retired soldier who cuts down trees.",
+   "kind": "first-person game",
+   "engine": "Unreal Engine",
+   "stage": "a man with a sword in the dark, no game yet",
+   "best_look": "5:47:00",
    "parts": [
     {
      "from": "5:28:27.29",
@@ -211,6 +394,66 @@
       "5:56:15": "the idea: a retired soldier who only cuts down trees"
      }
     }
+   ],
+   "versions": [
+    {
+     "at": "5:46:29",
+     "name": "first",
+     "new": "walk around in the dark with a sword"
+    },
+    {
+     "at": "5:54:21",
+     "name": "5",
+     "new": "black gloves, and the hands sit lower"
+    },
+    {
+     "at": "6:00:12",
+     "name": "6",
+     "new": "cleaner gloves and fingers"
+    }
+   ],
+   "requests": [
+    {
+     "at": "5:29:16",
+     "text": "the most realistic sword in first person"
+    },
+    {
+     "at": "5:39:13",
+     "text": "a program where he only walks around and holds the sword",
+     "done": "5:46:29"
+    },
+    {
+     "at": "5:43:27",
+     "text": "arms closer together and bigger fingers",
+     "done": "5:43:57"
+    },
+    {
+     "at": "5:46:29",
+     "text": "black gloves, thinner arms and a better grip",
+     "done": "5:49:57"
+    },
+    {
+     "at": "5:50:51",
+     "text": "the same camera angle as in Fatekeeper",
+     "done": "5:54:21"
+    },
+    {
+     "at": "5:55:02",
+     "text": "clean up the fingers and gloves",
+     "done": "6:00:30"
+    },
+    {
+     "at": "5:57:58",
+     "text": "a tree that looks real, and a sword that really hits it"
+    },
+    {
+     "at": "5:59:37",
+     "text": "recorded sounds instead of sounds that the AI made"
+    },
+    {
+     "at": "6:03:33",
+     "text": "a settings menu"
+    }
    ]
   }
  ],
@@ -229,6 +472,1500 @@
    "from": "2:39:19",
    "to": "4:32:27",
    "note": "Silver Palace"
+  }
+ ],
+ "summary": "A viewer made a better Lario Sniper, so Lirik starts over with Unreal Engine. IDEA Royale, a race to build furniture, grows from one mint chair to a cozy room by the harbor with a teaser. In the last hour he also starts Black Hole and Blade.",
+ "tags": [
+  "Unreal Engine",
+  "Blender",
+  "Codex",
+  "furniture",
+  "space",
+  "sword",
+  "new games",
+  "teaser videos",
+  "many AI helpers at once"
+ ],
+ "timeline": [
+  {
+   "from": "0:00:00",
+   "to": "0:13:39",
+   "screen": "Chat, Steam, a build guide and trailers of other games",
+   "doing": "catching up with chat",
+   "how": "chatting"
+  },
+  {
+   "from": "0:13:39",
+   "to": "0:15:10",
+   "screen": "Lario Sniper",
+   "doing": "shows what he made yesterday",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "0:15:10",
+   "to": "0:25:39",
+   "screen": "A viewer's online version of Lario Sniper",
+   "doing": "plays it against others and likes it better than his own",
+   "how": "playing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "0:25:39",
+   "to": "0:26:48",
+   "screen": "Lario Sniper",
+   "doing": "the idea for IDEA Royale: a race to build furniture",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper",
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:26:48",
+   "to": "0:29:04",
+   "screen": "Agar.io",
+   "doing": "the idea for a game where you are a black hole that eats everything",
+   "how": "planning",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "0:29:04",
+   "to": "0:30:11",
+   "screen": "Waiting screen with chat",
+   "doing": "whether to switch to Unreal Engine",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "0:30:11",
+   "to": "0:32:09",
+   "screen": "Lario Sniper chat",
+   "doing": "tells the AI that someone made a better copy",
+   "how": "chatting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "0:32:09",
+   "to": "0:33:38",
+   "screen": "Lario Sniper chat",
+   "doing": "gets Unreal Engine for the next game",
+   "how": "building",
+   "projects": [
+    "Lario Sniper",
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:33:38",
+   "to": "0:36:40",
+   "screen": "New project IDEA Royale",
+   "doing": "looks for a name",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:36:40",
+   "to": "0:42:11",
+   "screen": "IDEA Royale chat",
+   "doing": "two players race to build a chair with an Allen wrench",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:42:11",
+   "to": "0:43:30",
+   "screen": "IDEA Royale chat",
+   "doing": "lets the AI install what Unreal Engine still needs",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:43:30",
+   "to": "0:48:05",
+   "screen": "IDEA Royale chat",
+   "doing": "asks for a dashboard that shows who is working on what",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:48:05",
+   "to": "0:50:21",
+   "screen": "The first dashboard",
+   "doing": "cannot believe that it updates by itself",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:50:21",
+   "to": "0:51:30",
+   "screen": "IDEA Royale chat",
+   "doing": "wants a rug, a sunny day and parts that really fall",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:51:30",
+   "to": "0:55:02",
+   "screen": "First playable chair",
+   "doing": "watches the AI test it",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:55:02",
+   "to": "0:56:26",
+   "screen": "The mint chair by a sunny window",
+   "doing": "wood sounds, and an AI that decides if it is fun",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:56:26",
+   "to": "0:58:10",
+   "screen": "The mint chair, finished",
+   "doing": "calls it the worst chair he has ever seen",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "0:58:10",
+   "to": "1:01:34",
+   "screen": "The mint chair and the dashboard",
+   "doing": "makes the AI that did the sounds the Fun Dev of all games",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:01:34",
+   "to": "1:04:49",
+   "screen": "The Fun Dev's page on the dashboard",
+   "doing": "a meter for every part of the game: how soon would he quit?",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:04:49",
+   "to": "1:07:00",
+   "screen": "Steam pages of other games",
+   "doing": "looks for a style: cute, but not too much of a cartoon",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:07:00",
+   "to": "1:10:06",
+   "screen": "Concept pictures of the room",
+   "doing": "picks the look for the game",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:10:06",
+   "to": "1:11:46",
+   "screen": "The dashboard",
+   "doing": "moves everybody from his two older games to this one",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:11:46",
+   "to": "1:13:00",
+   "screen": "IDEA Royale chat",
+   "doing": "one chair in Blender first, to see what the AI can do",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:13:00",
+   "to": "1:16:12",
+   "screen": "The chair being made in Blender",
+   "doing": "watches the AI build it",
+   "how": "watching",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:16:12",
+   "to": "1:18:32",
+   "screen": "The finished chair from Blender",
+   "doing": "is impressed and wants it in the game",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:18:32",
+   "to": "1:22:00",
+   "screen": "The chair from Blender and the dashboard",
+   "doing": "asks for better light, and which AI works best",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:22:00",
+   "to": "1:26:35",
+   "screen": "The dashboard",
+   "doing": "wants to see everyone at work, like looking down at a colony",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:26:35",
+   "to": "1:28:05",
+   "screen": "The chair in the game, with a debug window",
+   "doing": "asks for sounds that go bloop and a stronger wrench",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:28:05",
+   "to": "1:33:18",
+   "screen": "The dashboard as an office with little workers",
+   "doing": "calls it crazy and looks at everybody's work",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:33:18",
+   "to": "1:35:36",
+   "screen": "IDEA Royale chat",
+   "doing": "asks for a settings menu and shows everybody the concept picture",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:35:36",
+   "to": "1:40:05",
+   "screen": "Chats with the AI",
+   "doing": "loses the chat with the leader of the game",
+   "how": "trouble",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:40:05",
+   "to": "1:43:04",
+   "screen": "The office",
+   "doing": "how long everything will still take",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:43:04",
+   "to": "1:44:39",
+   "screen": "The office",
+   "doing": "nobody may be idle",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:44:39",
+   "to": "1:46:12",
+   "screen": "The office",
+   "doing": "a short break",
+   "how": "away",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:46:12",
+   "to": "1:49:59",
+   "screen": "The office",
+   "doing": "new job titles, and speech bubbles for the workers",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:49:59",
+   "to": "1:52:01",
+   "screen": "The office",
+   "doing": "answers viewers who say that only a millionaire can do this",
+   "how": "chatting",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:52:01",
+   "to": "1:55:41",
+   "screen": "The office with the first speech bubbles",
+   "doing": "wants one beside every worker",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:55:41",
+   "to": "1:59:00",
+   "screen": "The office and the chat with the AI",
+   "doing": "waits for a version that he can play",
+   "how": "waiting",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "1:59:00",
+   "to": "2:00:37",
+   "screen": "The first playable room",
+   "doing": "builds the chair himself",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:00:37",
+   "to": "2:02:11",
+   "screen": "The first playable room",
+   "doing": "wants a calmer screen, by an AI that studied 20 games of the year",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:02:11",
+   "to": "2:03:49",
+   "screen": "The first playable room",
+   "doing": "wants a main menu like an opened box, without typical AI lettering",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:03:49",
+   "to": "2:06:24",
+   "screen": "The first playable room",
+   "doing": "tries again and asks what the Fun Dev thinks",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:06:24",
+   "to": "2:07:57",
+   "screen": "The first playable room",
+   "doing": "parts should snap into place with a loud bass, and the curtains should move",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:07:57",
+   "to": "2:09:33",
+   "screen": "The first playable room",
+   "doing": "fails at his own game",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:09:33",
+   "to": "2:10:36",
+   "screen": "The office",
+   "doing": "gives the versions numbers instead of names",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:10:36",
+   "to": "2:12:32",
+   "screen": "The office",
+   "doing": "wants to see and hear what every worker made",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:12:32",
+   "to": "2:16:55",
+   "screen": "The Fun Dev's page and the chat",
+   "doing": "looks for the new version",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:16:55",
+   "to": "2:18:00",
+   "screen": "The office with everybody's finished work",
+   "doing": "looks at pictures and listens to sounds",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:18:00",
+   "to": "2:21:02",
+   "screen": "Version 0.09",
+   "doing": "asks for jazzy piano music and a hand as the cursor",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:21:02",
+   "to": "2:22:42",
+   "screen": "Version 0.09",
+   "doing": "his ears bleed from the first piano music",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:22:42",
+   "to": "2:26:12",
+   "screen": "Version 0.09",
+   "doing": "building is too slow and too exact",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:26:12",
+   "to": "2:28:22",
+   "screen": "Version 0.09",
+   "doing": "the second piano music is good, but has too many notes",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:28:22",
+   "to": "2:31:10",
+   "screen": "The dashboard",
+   "doing": "looks at the new hand and thinks about how much AI time is left",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:31:10",
+   "to": "2:33:20",
+   "screen": "Version 0.11",
+   "doing": "builds the chair in 8 seconds: now it is too easy",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:33:20",
+   "to": "2:34:28",
+   "screen": "Version 0.11, then the waiting screen",
+   "doing": "how cool it is that the AI built all this",
+   "how": "chatting",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "2:34:28",
+   "to": "2:35:41",
+   "screen": "Silver Palace update",
+   "doing": "starts another game",
+   "how": "waiting"
+  },
+  {
+   "from": "2:35:41",
+   "to": "2:39:19",
+   "screen": "The viewer's version of Lario Sniper",
+   "doing": "plays a few rounds while Silver Palace updates",
+   "how": "playing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "2:39:19",
+   "to": "4:32:27",
+   "screen": "Silver Palace",
+   "doing": "plays a released game",
+   "how": "playing"
+  },
+  {
+   "from": "4:32:27",
+   "to": "4:38:15",
+   "screen": "IDEA Royale chat and dashboard",
+   "doing": "back to work, how much the AI has used",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:38:15",
+   "to": "4:39:30",
+   "screen": "IDEA Royale chat",
+   "doing": "wants a main menu like the one of Lario Sniper",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:39:30",
+   "to": "4:42:51",
+   "screen": "The office",
+   "doing": "how to get closer to the concept picture",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:42:51",
+   "to": "4:44:00",
+   "screen": "The office",
+   "doing": "more furniture that gets harder and harder",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:44:00",
+   "to": "4:46:17",
+   "screen": "The office",
+   "doing": "a better hand, moving curtains, sunlight and fog",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:46:17",
+   "to": "4:48:41",
+   "screen": "The new main menu and the concept picture",
+   "doing": "wants black and white instead of yellow and blue",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:48:41",
+   "to": "4:49:11",
+   "screen": "The viewer's version of Lario Sniper",
+   "doing": "plays a few rounds while the AI works",
+   "how": "playing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:49:11",
+   "to": "4:49:44",
+   "screen": "The viewer's version of Lario Sniper",
+   "doing": "the AI reports on IDEA Royale's new camera",
+   "how": "playing",
+   "projects": [
+    "Lario Sniper",
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:49:44",
+   "to": "4:51:27",
+   "screen": "The viewer's version of Lario Sniper",
+   "doing": "loses a round",
+   "how": "playing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:51:27",
+   "to": "4:53:22",
+   "screen": "The office and version 0.15",
+   "doing": "asks what the game needs to look like the concept picture",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:53:22",
+   "to": "4:54:44",
+   "screen": "Version 0.15 with a nightstand",
+   "doing": "tries the new furniture",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:54:44",
+   "to": "4:56:30",
+   "screen": "IDEA Royale chat",
+   "doing": "tells the AI to go on until it looks the same",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:56:30",
+   "to": "4:58:06",
+   "screen": "Version 0.16 with a cabinet",
+   "doing": "sees a new hand, but still not the look he wants",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:58:06",
+   "to": "4:59:39",
+   "screen": "The office",
+   "doing": "asks the AI for the graphics what else is wrong",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "4:59:39",
+   "to": "5:00:55",
+   "screen": "The office",
+   "doing": "thinks about giving the game up",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:00:55",
+   "to": "5:02:52",
+   "screen": "Title screen",
+   "doing": "hates the lettering",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:02:52",
+   "to": "5:04:19",
+   "screen": "Title screen",
+   "doing": "asks for a teaser that ends with coming 2027",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:04:19",
+   "to": "5:05:36",
+   "screen": "The dashboard and the game",
+   "doing": "a screwdriver, more furniture, and always the next piece",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:05:36",
+   "to": "5:07:46",
+   "screen": "The game and the office",
+   "doing": "the game crashes and the AI time is nearly used up",
+   "how": "trouble",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:07:46",
+   "to": "5:08:40",
+   "screen": "The dashboard",
+   "doing": "waits for the teaser",
+   "how": "waiting",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:08:40",
+   "to": "5:10:05",
+   "screen": "The teaser video",
+   "doing": "finds a mistake in it",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:10:05",
+   "to": "5:11:34",
+   "screen": "Waiting screen with chat",
+   "doing": "buys more AI time",
+   "how": "other",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:11:34",
+   "to": "5:13:49",
+   "screen": "The office and the chat with the AI",
+   "doing": "is there room for a second game?",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:13:49",
+   "to": "5:17:06",
+   "screen": "New project Black Hole",
+   "doing": "you are a black hole that eats the Milky Way",
+   "how": "planning",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:17:06",
+   "to": "5:18:33",
+   "screen": "Black Hole chat",
+   "doing": "wants the real stars from NASA",
+   "how": "planning",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:18:33",
+   "to": "5:22:25",
+   "screen": "IDEA Royale with a screwdriver",
+   "doing": "builds more furniture while the black hole gets made",
+   "how": "testing",
+   "projects": [
+    "IDEA Royale",
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:22:25",
+   "to": "5:24:00",
+   "screen": "First playable Black Hole",
+   "doing": "it breaks when he flies around",
+   "how": "testing",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:24:00",
+   "to": "5:24:34",
+   "screen": "Black Hole",
+   "doing": "asks for more furniture in IDEA Royale",
+   "how": "building",
+   "projects": [
+    "Black Hole",
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:24:34",
+   "to": "5:25:41",
+   "screen": "Black Hole",
+   "doing": "grows by eating stars",
+   "how": "testing",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:25:41",
+   "to": "5:26:08",
+   "screen": "Black Hole",
+   "doing": "who is working on what in IDEA Royale",
+   "how": "reviewing",
+   "projects": [
+    "Black Hole",
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:26:08",
+   "to": "5:28:27",
+   "screen": "Black Hole chat",
+   "doing": "starts over: two space beings throw suns at each other",
+   "how": "planning",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:28:27",
+   "to": "5:29:06",
+   "screen": "New project Blade",
+   "doing": "three projects at once",
+   "how": "planning",
+   "projects": [
+    "Blade",
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:29:06",
+   "to": "5:30:43",
+   "screen": "New project Blade",
+   "doing": "wants the most realistic sword in first person",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:30:43",
+   "to": "5:32:35",
+   "screen": "Solar Duel, the new Black Hole",
+   "doing": "how Blade should start",
+   "how": "planning",
+   "projects": [
+    "Black Hole",
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:32:35",
+   "to": "5:34:22",
+   "screen": "Solar Duel, the new Black Hole",
+   "doing": "plays it and calls it a flop",
+   "how": "testing",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:34:22",
+   "to": "5:35:00",
+   "screen": "Dashboard with IDEA Royale's new furniture",
+   "doing": "how far IDEA Royale is",
+   "how": "reviewing",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "5:35:00",
+   "to": "5:35:17",
+   "screen": "Solar Duel, the new Black Hole",
+   "doing": "its sound",
+   "how": "reviewing",
+   "projects": [
+    "Black Hole"
+   ]
+  },
+  {
+   "from": "5:35:17",
+   "to": "5:35:36",
+   "screen": "Solar Duel, the new Black Hole",
+   "doing": "when Blade can be played",
+   "how": "planning",
+   "projects": [
+    "Black Hole",
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:35:36",
+   "to": "5:36:32",
+   "screen": "First picture of Blade",
+   "doing": "too much of a cartoon",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:36:32",
+   "to": "5:39:13",
+   "screen": "Steam page of Chivalry 2",
+   "doing": "looks for good swords in other games",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:39:13",
+   "to": "5:40:40",
+   "screen": "Blade chat",
+   "doing": "just a man with a sword in the dark, but nearly real",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:40:40",
+   "to": "5:43:20",
+   "screen": "The office",
+   "doing": "waits while everybody works",
+   "how": "waiting",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:43:20",
+   "to": "5:46:06",
+   "screen": "The sword model",
+   "doing": "bigger fingers, better gloves, and more effort by the AI",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:46:06",
+   "to": "5:47:25",
+   "screen": "Blade, played for the first time",
+   "doing": "wants black gloves, thinner arms and a better grip",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:47:25",
+   "to": "5:50:13",
+   "screen": "The office and the chat",
+   "doing": "sends the Fun Dev back to study fun",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:50:13",
+   "to": "5:52:38",
+   "screen": "The new picture of the sword",
+   "doing": "it looks like he is breaking his left hand",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:52:38",
+   "to": "5:54:21",
+   "screen": "Blade chat",
+   "doing": "asks what a forest that looks real would take",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:54:21",
+   "to": "5:56:15",
+   "screen": "Version 5 of Blade",
+   "doing": "much better, about 90 percent there",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:56:15",
+   "to": "5:56:38",
+   "screen": "Blade chat",
+   "doing": "the idea: a retired soldier who only cuts down trees",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:56:38",
+   "to": "5:57:24",
+   "screen": "The Fun Dev's report",
+   "doing": "cannot believe that the AI wrote 14 pages about play",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:57:24",
+   "to": "5:59:37",
+   "screen": "Blade chat",
+   "doing": "explains the story, and wants trees and hits that look real",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:59:37",
+   "to": "6:01:51",
+   "screen": "Version 6 of Blade",
+   "doing": "wants recorded sounds, and the fingers closer together",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:01:51",
+   "to": "6:04:04",
+   "screen": "Blade chat",
+   "doing": "wants it to look like real life, with a settings menu",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:04:04",
+   "to": "6:05:28",
+   "screen": "Blade chat",
+   "doing": "says goodbye and lets the AI work on",
+   "how": "chatting",
+   "projects": [
+    "Blade"
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "at": "0:15:17",
+   "title": "A viewer's copy is better than his own game",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 5
+  },
+  {
+   "at": "0:25:39",
+   "title": "The idea for IDEA Royale",
+   "kind": "idea",
+   "project": "IDEA Royale",
+   "worth": 5
+  },
+  {
+   "at": "0:26:50",
+   "title": "The idea for the black hole game",
+   "kind": "idea",
+   "project": "Black Hole",
+   "worth": 4
+  },
+  {
+   "at": "0:30:27",
+   "title": "Tells the AI that somebody beat it",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "0:48:10",
+   "title": "The dashboard for the first time",
+   "kind": "first look",
+   "project": "IDEA Royale",
+   "worth": 3
+  },
+  {
+   "at": "0:51:57",
+   "title": "The first chair",
+   "kind": "first look",
+   "project": "IDEA Royale",
+   "worth": 4
+  },
+  {
+   "at": "0:56:26",
+   "title": "The worst chair he has ever seen",
+   "kind": "funny",
+   "project": "IDEA Royale",
+   "worth": 4
+  },
+  {
+   "at": "0:57:03",
+   "title": "An AI has to study fun since the beginning of humanity",
+   "kind": "funny",
+   "worth": 4
+  },
+  {
+   "at": "1:08:11",
+   "title": "The concept pictures of the room",
+   "kind": "first look",
+   "project": "IDEA Royale",
+   "worth": 3
+  },
+  {
+   "at": "1:14:32",
+   "title": "The AI builds a chair in Blender",
+   "kind": "big change",
+   "project": "IDEA Royale",
+   "worth": 4
+  },
+  {
+   "at": "1:28:20",
+   "title": "An office full of little workers",
+   "kind": "first look",
+   "project": "IDEA Royale",
+   "worth": 4
+  },
+  {
+   "at": "1:59:51",
+   "title": "The first room, and he builds the chair himself",
+   "kind": "first look",
+   "project": "IDEA Royale",
+   "worth": 5
+  },
+  {
+   "at": "2:07:57",
+   "title": "Bad at his own game",
+   "kind": "funny",
+   "project": "IDEA Royale",
+   "worth": 4
+  },
+  {
+   "at": "2:21:31",
+   "title": "The first piano music: a broken ice cream truck",
+   "kind": "funny",
+   "project": "IDEA Royale",
+   "worth": 5
+  },
+  {
+   "at": "2:26:47",
+   "title": "The second piano music is good",
+   "kind": "success",
+   "project": "IDEA Royale",
+   "worth": 3
+  },
+  {
+   "at": "2:31:10",
+   "title": "Builds the chair in 8 seconds",
+   "kind": "big change",
+   "project": "IDEA Royale",
+   "worth": 4
+  },
+  {
+   "at": "4:49:00",
+   "title": "The viewer's game says thank you",
+   "kind": "success",
+   "project": "Lario Sniper",
+   "worth": 3
+  },
+  {
+   "at": "5:01:46",
+   "title": "Who approved this lettering?",
+   "kind": "funny",
+   "project": "IDEA Royale",
+   "worth": 5
+  },
+  {
+   "at": "5:02:33",
+   "title": "A worker gets renamed to Parfait",
+   "kind": "funny",
+   "project": "IDEA Royale",
+   "worth": 4
+  },
+  {
+   "at": "5:05:36",
+   "title": "The game crashes with 6 percent of the AI time left",
+   "kind": "problem",
+   "project": "IDEA Royale",
+   "worth": 3
+  },
+  {
+   "at": "5:08:44",
+   "title": "The first teaser",
+   "kind": "premiere",
+   "project": "IDEA Royale",
+   "worth": 5
+  },
+  {
+   "at": "5:22:25",
+   "title": "The black hole for the first time",
+   "kind": "first look",
+   "project": "Black Hole",
+   "worth": 4
+  },
+  {
+   "at": "5:24:47",
+   "title": "It works now, and it grows",
+   "kind": "success",
+   "project": "Black Hole",
+   "worth": 4
+  },
+  {
+   "at": "5:26:10",
+   "title": "Throws the whole game away",
+   "kind": "big change",
+   "project": "Black Hole",
+   "worth": 4
+  },
+  {
+   "at": "5:29:16",
+   "title": "The idea for Blade",
+   "kind": "idea",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "5:30:43",
+   "title": "Solar Duel for the first time",
+   "kind": "first look",
+   "project": "Black Hole",
+   "worth": 5
+  },
+  {
+   "at": "5:32:59",
+   "title": "I think this game is a flop",
+   "kind": "funny",
+   "project": "Black Hole",
+   "worth": 4
+  },
+  {
+   "at": "5:36:13",
+   "title": "This looks like Clash Royale",
+   "kind": "funny",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "5:46:06",
+   "title": "The sword for the first time",
+   "kind": "first look",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "5:56:23",
+   "title": "A soldier who only cuts down trees",
+   "kind": "idea",
+   "project": "Blade",
+   "worth": 5
+  },
+  {
+   "at": "5:56:38",
+   "title": "The AI wrote 14 pages about play",
+   "kind": "success",
+   "worth": 4
+  }
+ ],
+ "quotes": [
+  {
+   "at": "0:56:26",
+   "text": "This is the worst chair I've ever seen."
+  },
+  {
+   "at": "1:29:28",
+   "text": "Sagan is our god, literally."
+  },
+  {
+   "at": "2:07:57",
+   "text": "Dude, I'm bad at my own game."
+  },
+  {
+   "at": "2:11:06",
+   "text": "The dashboard is a better game right now."
+  },
+  {
+   "at": "2:22:09",
+   "text": "That sounded like an ice cream truck with a broken speaker."
+  },
+  {
+   "at": "2:29:44",
+   "text": "Game development takes time."
+  },
+  {
+   "at": "5:02:52",
+   "text": "The Game Awards is the goal for 2027."
+  },
+  {
+   "at": "5:31:46",
+   "text": "I just want a guy with some gloves on."
+  }
+ ],
+ "ideas": [
+  {
+   "at": "0:25:39",
+   "text": "100 players build the same furniture and the slowest are out (became IDEA Royale)"
+  },
+  {
+   "at": "0:26:16",
+   "text": "a battle royale with lawnmowers"
+  },
+  {
+   "at": "0:26:50",
+   "text": "a black hole that eats the whole universe (became Black Hole)"
+  },
+  {
+   "at": "1:22:21",
+   "text": "an AI that reviews games on Steam for how much fun they are"
+  },
+  {
+   "at": "5:34:50",
+   "text": "a scary game"
+  }
+ ],
+ "costs": [
+  {
+   "at": "1:48:14",
+   "what": "half of the week's AI time is used",
+   "source": "said"
+  },
+  {
+   "at": "1:50:31",
+   "what": "his AI subscription",
+   "dollars": 100.0,
+   "source": "said"
+  },
+  {
+   "at": "4:36:04",
+   "what": "921 million tokens in 24 chats, together with his older games",
+   "source": "on screen"
+  },
+  {
+   "at": "5:05:50",
+   "what": "6 percent of the AI time is left, so he buys more",
+   "source": "said"
+  },
+  {
+   "at": "5:11:05",
+   "what": "all he has spent on it so far, as he says",
+   "dollars": 600.0,
+   "source": "said"
+  }
+ ],
+ "tools": [
+  {
+   "name": "Codex",
+   "used_for": "builds the games: one AI manager and more than 20 helpers, mostly told by voice",
+   "projects": [
+    "IDEA Royale",
+    "Black Hole",
+    "Blade"
+   ]
+  },
+  {
+   "name": "Unreal Engine",
+   "used_for": "runs the games",
+   "projects": [
+    "IDEA Royale",
+    "Blade"
+   ]
+  },
+  {
+   "name": "Blender",
+   "used_for": "furniture, the room, the sword and the hands",
+   "projects": [
+    "IDEA Royale",
+    "Blade"
+   ]
+  },
+  {
+   "name": "Poly Haven",
+   "used_for": "scanned trees and bark",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "name": "his own dashboard",
+   "used_for": "made by the AI: an office that shows every helper, its work and a score for fun"
+  }
+ ],
+ "games": [
+  {
+   "from": "0:26:48",
+   "to": "0:29:04",
+   "name": "Agar.io",
+   "why": "for ideas"
+  },
+  {
+   "from": "2:39:19",
+   "to": "4:32:27",
+   "name": "Silver Palace",
+   "why": "sponsored"
+  }
+ ],
+ "people": [
+  {
+   "name": "xQc",
+   "note": "mentioned as somebody who also talks to the AI to make a game"
   }
  ]
 }

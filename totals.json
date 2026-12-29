@@ -2,7 +2,7 @@
  "lirik": {
   "streams": 3,
   "sorted": 3,
-  "with_timeline": 1,
+  "with_timeline": 2,
   "streamed": 68125,
   "on_projects": 33105,
   "projects": {
@@ -37,10 +37,11 @@
      "YX4MzOI3blo": 457
     },
     "first": "2026-12-15",
-    "versions": 0,
-    "requests": 2,
+    "versions": 7,
+    "requests": 22,
     "last": "2026-12-16",
     "kind": "building race",
+    "engine": "Unreal Engine",
     "stage": "the AI keeps improving it by itself"
    },
    "Black Hole": {
@@ -49,9 +50,12 @@
      "Zx0omAmwvvY": 1306
     },
     "first": "2026-12-15",
-    "versions": 0,
-    "requests": 0,
-    "last": "2026-12-15"
+    "versions": 2,
+    "requests": 4,
+    "last": "2026-12-15",
+    "kind": "space game",
+    "engine": "JavaScript",
+    "stage": "playable for two, but he calls it a flop"
    },
    "Blade": {
     "seconds": 11596,
@@ -60,8 +64,8 @@
      "YX4MzOI3blo": 9537
     },
     "first": "2026-12-15",
-    "versions": 6,
-    "requests": 12,
+    "versions": 9,
+    "requests": 21,
     "last": "2026-12-16",
     "kind": "survival game",
     "engine": "Unreal Engine",
@@ -82,18 +86,22 @@
    }
   },
   "doing": {
-   "playing": 7192,
-   "reviewing": 4775,
-   "building": 4183,
-   "testing": 3371,
-   "planning": 1386,
-   "watching": 927,
-   "away": 919,
-   "chatting": 372,
-   "trouble": 250
+   "playing": 14993,
+   "reviewing": 8119,
+   "building": 7571,
+   "testing": 5301,
+   "planning": 4381,
+   "chatting": 1583,
+   "watching": 1119,
+   "away": 1012,
+   "trouble": 649,
+   "waiting": 486,
+   "other": 89
   },
   "games": {
-   "Helldivers 2": 7192
+   "Helldivers 2": 7192,
+   "Silver Palace": 6788,
+   "Agar.io": 136
   }
  },
  "xqc": {
