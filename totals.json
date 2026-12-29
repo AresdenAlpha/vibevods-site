@@ -1,0 +1,109 @@
+{
+ "lirik": {
+  "streams": 3,
+  "sorted": 3,
+  "with_timeline": 1,
+  "streamed": 68125,
+  "on_projects": 33105,
+  "projects": {
+   "Lario": {
+    "seconds": 1364,
+    "streams": {
+     "XJALvFswOfQ": 1364
+    },
+    "first": "2026-12-14",
+    "versions": 0,
+    "requests": 0,
+    "last": "2026-12-14"
+   },
+   "Lario Sniper": {
+    "seconds": 4727,
+    "streams": {
+     "XJALvFswOfQ": 3087,
+     "Zx0omAmwvvY": 1449,
+     "YX4MzOI3blo": 191
+    },
+    "first": "2026-12-14",
+    "versions": 0,
+    "requests": 0,
+    "last": "2026-12-16",
+    "kind": "shooter for two",
+    "stage": "online, continued by a viewer"
+   },
+   "IDEA Royale": {
+    "seconds": 10547,
+    "streams": {
+     "Zx0omAmwvvY": 10090,
+     "YX4MzOI3blo": 457
+    },
+    "first": "2026-12-15",
+    "versions": 0,
+    "requests": 2,
+    "last": "2026-12-16",
+    "kind": "building race",
+    "stage": "the AI keeps improving it by itself"
+   },
+   "Black Hole": {
+    "seconds": 1306,
+    "streams": {
+     "Zx0omAmwvvY": 1306
+    },
+    "first": "2026-12-15",
+    "versions": 0,
+    "requests": 0,
+    "last": "2026-12-15"
+   },
+   "Blade": {
+    "seconds": 11596,
+    "streams": {
+     "Zx0omAmwvvY": 2059,
+     "YX4MzOI3blo": 9537
+    },
+    "first": "2026-12-15",
+    "versions": 6,
+    "requests": 12,
+    "last": "2026-12-16",
+    "kind": "survival game",
+    "engine": "Unreal Engine",
+    "stage": "playable, one part of the forest"
+   },
+   "Water": {
+    "seconds": 5985,
+    "streams": {
+     "YX4MzOI3blo": 5985
+    },
+    "first": "2026-12-16",
+    "versions": 7,
+    "requests": 15,
+    "last": "2026-12-16",
+    "kind": "survival game",
+    "engine": "Unreal Engine",
+    "stage": "playable, animals and an ocean floor"
+   }
+  },
+  "doing": {
+   "playing": 7192,
+   "reviewing": 4775,
+   "building": 4183,
+   "testing": 3371,
+   "planning": 1386,
+   "watching": 927,
+   "away": 919,
+   "chatting": 372,
+   "trouble": 250
+  },
+  "games": {
+   "Helldivers 2": 7192
+  }
+ },
+ "xqc": {
+  "streams": 1,
+  "sorted": 0,
+  "with_timeline": 0,
+  "streamed": 36739,
+  "on_projects": 0,
+  "projects": {},
+  "doing": {},
+  "games": {}
+ }
+}

@@ -13,6 +13,7 @@ export function el(tag, attributes = {}, ...children) {
 }
 
 const DRAWINGS = {
+  more: "M12 16.200 4.800 9l1.700-1.700 5.500 5.500 5.500-5.500L19.200 9z",
   play: "M7 4.5v15l12.5-7.5z", pause: "M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z",
   back: "M5 5h2.6v14H5zM19 5v14L8.8 12z", forward: "M16.4 5H19v14h-2.6zM5 5l10.2 7L5 19z",
   sound: "M4 9.2v5.6h3.6L12.500 19V5L7.600 9.200zM15 8.300a5 5 0 0 1 0 7.400l1.300 1.500a7 7 0 0 0 0-10.400z", muted: "M4 9.2v5.6h3.6L12.500 19V5L7.600 9.200zM15 9.600l1.400-1.400 2 2 2-2 1.400 1.400-2 2 2 2-1.400 1.400-2-2-2 2-1.400-1.400 2-2z",
@@ -65,8 +66,10 @@ async function stream(id, creators) {
     name: p.name, about: p.about, colour: by.colours?.[p.name] ?? "#6e6a86",
     // Each part is [start, end, notes].
     parts: p.parts.map(part => [inside(part.from), inside(part.to), Object.entries(part.notes ?? {}).map(([at, text]) => ({ at: Math.max(inside(part.from), inside(at)), text })).filter(note => note.at < inside(part.to))]).sort((x, y) => x[0] - y[0]),
+    kind: p.kind, engine: p.engine, stage: p.stage, versions: (p.versions ?? []).map(v => ({ ...v, at: inside(v.at) })),
   }));
-  return { ...video, start, length, projects, cuts: cutsOf(projects, length) };
+  const moments = (file.moments ?? []).map(m => ({ ...m, at: inside(m.at) }));
+  return { ...video, start, length, projects, cuts: cutsOf(projects, length), moments, tools: file.tools ?? [] };
 }
 
 // `only` is the id of one stream, for a page that needs no others.

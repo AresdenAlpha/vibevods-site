@@ -9,6 +9,9 @@
   {
    "name": "Lario Sniper",
    "about": "A 1v1 game where you steer a sniper bullet past obstacles to hit the other player.",
+   "kind": "shooter for two",
+   "stage": "online, continued by a viewer",
+   "best_look": "5:17:00",
    "parts": [
     {
      "from": "5:15:12.06",
@@ -25,6 +28,8 @@
   {
    "name": "IDEA Royale",
    "about": "A race to build furniture from loose parts, in a sunny room by the harbor.",
+   "kind": "building race",
+   "stage": "the AI keeps improving it by itself",
    "parts": [
     {
      "from": "6:21:58.52",
@@ -37,11 +42,26 @@
       "6:27:14": "goodbye, and finds the setting that keeps the AI going"
      }
     }
+   ],
+   "requests": [
+    {
+     "at": "6:22:02",
+     "text": "bring the game back and keep improving it without asking",
+     "done": "6:25:48"
+    },
+    {
+     "at": "6:26:11",
+     "text": "as cozy as the concept picture, almost the same"
+    }
    ]
   },
   {
    "name": "Blade",
    "about": "A realistic first-person game that started with a sword and is now about cutting trees with an axe.",
+   "kind": "survival game",
+   "engine": "Unreal Engine",
+   "stage": "playable, one part of the forest",
+   "best_look": "6:15:00",
    "parts": [
     {
      "from": "0:03:48.55",
@@ -259,11 +279,103 @@
       "6:20:56": "asks for thicker fingers"
      }
     }
+   ],
+   "versions": [
+    {
+     "at": "0:04:36",
+     "name": "15",
+     "new": "a forest and an axe instead of a sword"
+    },
+    {
+     "at": "2:59:44",
+     "name": "18",
+     "new": "he has feet, grass flattens under them, steps sound different on every ground"
+    },
+    {
+     "at": "4:11:20",
+     "name": "20",
+     "new": "running, jumping, the axe has a shadow"
+    },
+    {
+     "at": "4:56:14",
+     "name": "21",
+     "new": "swings the axe with both hands"
+    },
+    {
+     "at": "5:45:46",
+     "name": "22",
+     "new": "the tree falls into three logs"
+    },
+    {
+     "at": "6:12:56",
+     "name": "23",
+     "new": "picks up logs and carries them"
+    }
+   ],
+   "requests": [
+    {
+     "at": "0:40:03",
+     "text": "find out what it takes to look as real as Unreal Engine can"
+    },
+    {
+     "at": "0:50:36",
+     "text": "hitting the tree needs more force, with bark flying off"
+    },
+    {
+     "at": "0:54:55",
+     "text": "show his feet when he looks down",
+     "done": "2:59:57"
+    },
+    {
+     "at": "3:00:06",
+     "text": "give him flip-flops, with the right sound",
+     "done": "3:09:23"
+    },
+    {
+     "at": "3:17:22",
+     "text": "add running and jumping",
+     "done": "4:11:23"
+    },
+    {
+     "at": "4:12:03",
+     "text": "a heavier swing that hits the wood from the side",
+     "done": "4:56:43"
+    },
+    {
+     "at": "4:28:49",
+     "text": "a teaser that starts with a dream in a field of sunflowers",
+     "done": "5:03:21"
+    },
+    {
+     "at": "5:13:44",
+     "text": "use realistic people from MetaHuman in the teaser"
+    },
+    {
+     "at": "5:47:27",
+     "text": "bring the axe closer and make the fingers bigger"
+    },
+    {
+     "at": "5:47:58",
+     "text": "cut the tree into logs by hand and carry them on his shoulder",
+     "done": "6:13:39"
+    },
+    {
+     "at": "6:14:33",
+     "text": "logs break into sticks, a build menu and a campfire"
+    },
+    {
+     "at": "6:15:07",
+     "text": "a real backpack that he puts on the ground"
+    }
    ]
   },
   {
    "name": "Water",
    "about": "Live in the ocean as a fish, a shark or a crab: start as a baby, eat and grow up in 30 minutes.",
+   "kind": "survival game",
+   "engine": "Unreal Engine",
+   "stage": "playable, animals and an ocean floor",
+   "best_look": "5:20:00",
    "parts": [
     {
      "from": "0:30:23.75",
@@ -368,7 +480,7 @@
      }
     },
     {
-     "from": "5:06:03.6",
+     "from": "5:06:03.60",
      "to": "5:07:04",
      "sure": 90,
      "notes": {
@@ -433,6 +545,112 @@
       "6:10:10": "watches the second ocean teaser"
      }
     }
+   ],
+   "versions": [
+    {
+     "at": "4:13:26",
+     "name": "browser",
+     "new": "the first try, as a small fish"
+    },
+    {
+     "at": "4:41:33",
+     "name": "1",
+     "new": "the first version in Unreal Engine"
+    },
+    {
+     "at": "4:58:19",
+     "name": "2",
+     "new": "better shark, and the crab moves"
+    },
+    {
+     "at": "5:19:10",
+     "name": "3",
+     "new": "zoom, and blood when they eat"
+    },
+    {
+     "at": "5:37:35",
+     "name": "4",
+     "new": "swim up through the surface"
+    },
+    {
+     "at": "5:57:05",
+     "name": "5",
+     "new": "a much bigger ocean"
+    },
+    {
+     "at": "6:01:39",
+     "name": "6",
+     "new": "moving waves"
+    }
+   ],
+   "requests": [
+    {
+     "at": "3:19:25",
+     "text": "live in the ocean as a fish, a shark or a crab, with health and hunger",
+     "done": "4:13:26"
+    },
+    {
+     "at": "4:14:43",
+     "text": "build it in Unreal Engine, not in the browser",
+     "done": "4:41:33"
+    },
+    {
+     "at": "4:41:42",
+     "text": "copy the settings menu from Blade",
+     "done": "4:58:01"
+    },
+    {
+     "at": "4:46:05",
+     "text": "go past realistic: almost simulate the ocean"
+    },
+    {
+     "at": "5:01:12",
+     "text": "zoom with the mouse wheel",
+     "done": "5:19:30"
+    },
+    {
+     "at": "5:01:33",
+     "text": "a chomp sound for eating"
+    },
+    {
+     "at": "5:06:11",
+     "text": "a teaser with a small fish and a huge shark behind it",
+     "done": "5:31:55"
+    },
+    {
+     "at": "5:21:21",
+     "text": "a blue bar that shows how far the animal has grown"
+    },
+    {
+     "at": "5:21:36",
+     "text": "a water surface that does not repeat itself",
+     "done": "6:02:08"
+    },
+    {
+     "at": "5:22:42",
+     "text": "loot chests, guns for fish and matches for 20 players"
+    },
+    {
+     "at": "5:39:27",
+     "text": "waves like in Sea of Thieves"
+    },
+    {
+     "at": "5:43:18",
+     "text": "whales that swim around, and a bigger map",
+     "done": "5:57:55"
+    },
+    {
+     "at": "5:59:30",
+     "text": "a speed boost with a stamina bar"
+    },
+    {
+     "at": "6:00:03",
+     "text": "chests that look like they come from a sunken ship"
+    },
+    {
+     "at": "6:03:38",
+     "text": "sunbeams and clear tropical water"
+    }
    ]
   }
  ],
@@ -457,6 +675,1333 @@
   {
    "from": "2:58:09",
    "to": "2:59:42"
+  }
+ ],
+ "summary": "Lirik turns his sword game Blade into a game about cutting trees, plays two hours of Helldivers 2 while the AI works, then starts the ocean game Water and gets it from an idea to its sixth version in one evening. Both games get their first teasers.",
+ "tags": [
+  "Unreal Engine",
+  "Codex",
+  "first-person",
+  "forest",
+  "ocean",
+  "teaser videos",
+  "many AI helpers at once"
+ ],
+ "timeline": [
+  {
+   "from": "0:00:00",
+   "to": "0:03:51",
+   "screen": "Catching up with chat",
+   "how": "chatting"
+  },
+  {
+   "from": "0:03:51",
+   "to": "0:04:36",
+   "screen": "Desktop",
+   "doing": "what the AI made last night: the sword game is now about cutting trees",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:04:36",
+   "to": "0:12:45",
+   "screen": "Blade, the first forest",
+   "doing": "walks around, then argues with chat whether an AI can research fun",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:12:45",
+   "to": "0:14:36",
+   "screen": "Blade dashboard",
+   "doing": "shows what every AI helper costs",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:14:36",
+   "to": "0:26:11",
+   "screen": "Trailers of other games and his Steam year in review",
+   "how": "watching"
+  },
+  {
+   "from": "0:26:11",
+   "to": "0:28:00",
+   "screen": "Steam",
+   "doing": "how far he can push one small scene",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:28:00",
+   "to": "0:29:03",
+   "screen": "Blade settings",
+   "doing": "wants it to look as real as possible",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:29:03",
+   "to": "0:30:24",
+   "screen": "Blade chat",
+   "doing": "ideas for next games",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:30:24",
+   "to": "0:31:02",
+   "screen": "Waiting screen with chat",
+   "doing": "the idea for a game in the ocean",
+   "how": "planning",
+   "projects": [
+    "Blade",
+    "Water"
+   ]
+  },
+  {
+   "from": "0:31:02",
+   "to": "0:32:28",
+   "screen": "Waiting screen with chat",
+   "doing": "more ideas for next games",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:32:28",
+   "to": "0:33:30",
+   "screen": "Blade chat",
+   "doing": "should the next game get its own AI manager?",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:33:30",
+   "to": "0:37:22",
+   "screen": "A space game somebody else made with AI",
+   "doing": "how to get from a rough version to a good game",
+   "how": "watching",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:37:22",
+   "to": "0:40:00",
+   "screen": "Blade chat",
+   "doing": "how exact he has to be when he asks for something",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:40:00",
+   "to": "0:49:50",
+   "screen": "Blade chat and dashboard",
+   "doing": "asks for the best graphics Unreal Engine has",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:49:50",
+   "to": "0:52:40",
+   "screen": "Blade",
+   "doing": "the axe now hits where he aims, asks for bigger hands",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:52:40",
+   "to": "0:57:28",
+   "screen": "Blade chat",
+   "doing": "compares two kinds of light, wants a trailer and visible feet",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "0:57:28",
+   "to": "2:57:20",
+   "screen": "Helldivers 2 with friends, sponsored",
+   "how": "playing"
+  },
+  {
+   "from": "2:57:20",
+   "to": "2:58:00",
+   "screen": "Blade chat",
+   "doing": "asks the AI what it did in the last two hours",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "2:58:00",
+   "to": "3:03:20",
+   "screen": "Blade, version 18",
+   "doing": "he has feet now, asks for flip-flops",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:03:20",
+   "to": "3:05:33",
+   "screen": "Blade chat",
+   "doing": "what flip-flops should sound like",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:05:33",
+   "to": "3:09:05",
+   "screen": "Blade dashboard",
+   "doing": "how much money and water the AI uses",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:09:05",
+   "to": "3:12:45",
+   "screen": "Blade",
+   "doing": "picks the flip-flop sound",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:12:45",
+   "to": "3:15:00",
+   "screen": "Blade chat",
+   "doing": "the first idea for a teaser video",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:15:00",
+   "to": "3:18:50",
+   "screen": "Blade clothing",
+   "doing": "five pairs of trousers that all look the same, asks for running and jumping",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:18:50",
+   "to": "3:21:18",
+   "screen": "AI manager chat",
+   "doing": "a new game: live in the ocean as a fish, a shark or a crab",
+   "how": "planning",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:21:18",
+   "to": "3:23:48",
+   "screen": "AI manager chat",
+   "doing": "the ocean game gets its own chat",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:23:48",
+   "to": "3:24:36",
+   "screen": "AI manager chat",
+   "doing": "how to keep the two games apart",
+   "how": "building",
+   "projects": [
+    "Water",
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:24:36",
+   "to": "3:26:27",
+   "screen": "Blade and AI manager chat",
+   "doing": "closes an old version, sends the fun expert to review the new one",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:26:27",
+   "to": "3:27:25",
+   "screen": "AI manager chat",
+   "doing": "wants to see both games on the dashboard",
+   "how": "building",
+   "projects": [
+    "Blade",
+    "Water"
+   ]
+  },
+  {
+   "from": "3:27:25",
+   "to": "3:28:17",
+   "screen": "First pictures of the ocean game",
+   "doing": "looks at the first pictures",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:28:17",
+   "to": "3:30:31",
+   "screen": "Blade dashboard",
+   "doing": "Blade moves better now; how he talks to the AI",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:30:31",
+   "to": "3:31:12",
+   "screen": "Dashboard with both games",
+   "doing": "the first plan for the ocean game, both games side by side",
+   "how": "reviewing",
+   "projects": [
+    "Blade",
+    "Water"
+   ]
+  },
+  {
+   "from": "3:31:12",
+   "to": "3:33:50",
+   "screen": "Dashboard and review of Blade",
+   "doing": "what the fun expert thinks of Blade",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:33:50",
+   "to": "3:35:05",
+   "screen": "AI manager chat",
+   "doing": "how the ocean should look and feel",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:35:05",
+   "to": "3:38:07",
+   "screen": "Five looks for the ocean game",
+   "doing": "picks a look, with a heart for health and a stomach for hunger",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:38:07",
+   "to": "3:41:36",
+   "screen": "AI manager chat",
+   "doing": "what is happening with Blade?",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:41:36",
+   "to": "3:43:09",
+   "screen": "AI manager chat and dashboard",
+   "doing": "tests for the light under water",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:43:09",
+   "to": "3:44:20",
+   "screen": "AI manager chat",
+   "doing": "an update breaks the chat, gets it back",
+   "how": "trouble",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:44:20",
+   "to": "3:47:42",
+   "screen": "Heart and stomach",
+   "doing": "every animal should grow up in 30 minutes",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "3:47:42",
+   "to": "3:48:10",
+   "screen": "AI manager chat",
+   "doing": "the first teaser is ready",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:48:10",
+   "to": "3:53:20",
+   "screen": "Blade teaser",
+   "doing": "watches the first teaser and lists what to change",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "3:53:20",
+   "to": "4:03:10",
+   "screen": "Growth chart of the sea animals",
+   "doing": "away from the PC, the AI reports now and then",
+   "how": "away",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:03:10",
+   "to": "4:04:10",
+   "screen": "AI manager chat",
+   "doing": "back again, the second teaser is ready",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:04:10",
+   "to": "4:09:39",
+   "screen": "Growth chart of the sea animals",
+   "doing": "likes how the animals grow, then away again",
+   "how": "away",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:09:39",
+   "to": "4:10:29",
+   "screen": "Water chat",
+   "doing": "did the AI stop working?",
+   "how": "trouble",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:10:29",
+   "to": "4:11:20",
+   "screen": "AI manager chat",
+   "doing": "asks how far both games are",
+   "how": "reviewing",
+   "projects": [
+    "Blade",
+    "Water"
+   ]
+  },
+  {
+   "from": "4:11:20",
+   "to": "4:13:23",
+   "screen": "Blade, version 20",
+   "doing": "he can run and jump now, wants a heavier swing with both hands",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:13:23",
+   "to": "4:15:17",
+   "screen": "The ocean game in the browser",
+   "doing": "tries it for the first time, moves it to Unreal Engine",
+   "how": "testing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:15:17",
+   "to": "4:16:45",
+   "screen": "AI manager chat",
+   "doing": "the swing should feel heavier, looks for the second teaser",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:16:45",
+   "to": "4:21:05",
+   "screen": "Blade teaser",
+   "doing": "watches the second teaser, wants a new main character and better rain",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:21:05",
+   "to": "4:23:38",
+   "screen": "AI manager chat",
+   "doing": "explains the rain and asks the AI to shout",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:23:38",
+   "to": "4:26:18",
+   "screen": "AI manager chat",
+   "doing": "a character from Dark Souls as the example for the main character",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:26:18",
+   "to": "4:35:00",
+   "screen": "AI manager chat and dashboard",
+   "doing": "a new story for the teaser: he dreams of a field of sunflowers",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:35:00",
+   "to": "4:40:17",
+   "screen": "AI manager chat",
+   "doing": "it should look like a cinema trailer",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:40:17",
+   "to": "4:41:33",
+   "screen": "AI manager chat",
+   "doing": "asks how far everything is",
+   "how": "reviewing",
+   "projects": [
+    "Blade",
+    "Water"
+   ]
+  },
+  {
+   "from": "4:41:33",
+   "to": "4:45:50",
+   "screen": "The ocean game in Unreal Engine",
+   "doing": "first version in Unreal: smaller icons, better swimming, click to eat",
+   "how": "testing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:45:50",
+   "to": "4:47:20",
+   "screen": "AI manager chat",
+   "doing": "wants the most realistic ocean there is",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:47:20",
+   "to": "4:50:38",
+   "screen": "Videos of real sharks",
+   "doing": "the AI studies how sharks swim",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:50:38",
+   "to": "4:53:43",
+   "screen": "Dashboard with both games",
+   "doing": "ideas for an ocean teaser, waits for the Blade teaser",
+   "how": "planning",
+   "projects": [
+    "Water",
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:53:43",
+   "to": "4:55:05",
+   "screen": "AI manager chat",
+   "doing": "the fish move their whole body now; answers are hard to find",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "4:55:05",
+   "to": "4:56:14",
+   "screen": "AI manager chat",
+   "doing": "asks for links to everything that is ready",
+   "how": "building",
+   "projects": [
+    "Water",
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:56:14",
+   "to": "4:57:37",
+   "screen": "Blade, version 21",
+   "doing": "he swings with both hands now",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "4:57:37",
+   "to": "5:02:44",
+   "screen": "The ocean game, version 2",
+   "doing": "swims as a shark and a crab, asks for zoom and a chomp sound",
+   "how": "testing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:02:44",
+   "to": "5:06:05",
+   "screen": "Blade teaser",
+   "doing": "watches the third teaser: too fast, wants softer music",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:06:05",
+   "to": "5:07:04",
+   "screen": "Blade teaser",
+   "doing": "the idea for an ocean teaser: a small fish with a huge shark behind it",
+   "how": "planning",
+   "projects": [
+    "Blade",
+    "Water"
+   ]
+  },
+  {
+   "from": "5:07:04",
+   "to": "5:08:06",
+   "screen": "Blade teaser",
+   "doing": "does the shot of the axe stay in?",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:08:06",
+   "to": "5:09:40",
+   "screen": "Dashboard and AI manager chat",
+   "doing": "music for the ocean game",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:09:40",
+   "to": "5:12:07",
+   "screen": "AI manager chat",
+   "doing": "what will be ready first?",
+   "how": "reviewing",
+   "projects": [
+    "Water",
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:12:07",
+   "to": "5:13:05",
+   "screen": "AI manager chat",
+   "doing": "the shark in the teaser should look dangerous",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:13:05",
+   "to": "5:15:12",
+   "screen": "Blade teaser",
+   "doing": "why is he green? Asks for a more realistic main character",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:15:12",
+   "to": "5:15:50",
+   "screen": "The viewer's version of Lario Sniper",
+   "doing": "sees that it has a leaderboard now",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:15:50",
+   "to": "5:16:23",
+   "screen": "The viewer's version of Lario Sniper",
+   "doing": "the AI reports on Blade's main character",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper",
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:16:23",
+   "to": "5:18:23",
+   "screen": "The viewer's version of Lario Sniper",
+   "doing": "plays a few rounds against others",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:18:23",
+   "to": "5:21:05",
+   "screen": "The ocean game, version 3",
+   "doing": "zoom works, and there is blood when they eat",
+   "how": "testing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:21:05",
+   "to": "5:22:20",
+   "screen": "The ocean game, version 3",
+   "doing": "asks for a growth bar and a better water surface",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:22:20",
+   "to": "5:26:08",
+   "screen": "The ocean game, version 3",
+   "doing": "a new direction: an online shooter with fish, treasure chests and guns",
+   "how": "planning",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:26:08",
+   "to": "5:28:07",
+   "screen": "Dashboard and AI manager chat",
+   "doing": "every hit on the tree should feel heavier",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:28:07",
+   "to": "5:31:34",
+   "screen": "Blade teaser",
+   "doing": "watches the fourth teaser: much better drops, wants a stronger ending",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:31:34",
+   "to": "5:35:07",
+   "screen": "Water teaser",
+   "doing": "watches the first ocean teaser, wants a darker one with a happier fish",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:35:07",
+   "to": "5:37:22",
+   "screen": "AI manager chat",
+   "doing": "where is Blade now? The AI installs more realistic people",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:37:22",
+   "to": "5:42:00",
+   "screen": "The ocean game, version 4",
+   "doing": "swims up to the surface, wants waves like in Sea of Thieves",
+   "how": "testing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:42:00",
+   "to": "5:45:11",
+   "screen": "The ocean game, version 4",
+   "doing": "asks for more plants, whales and a bigger map",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:45:11",
+   "to": "5:47:25",
+   "screen": "Blade, version 22",
+   "doing": "the tree falls into three logs",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:47:25",
+   "to": "5:50:25",
+   "screen": "Blade, version 22",
+   "doing": "wants to cut the logs himself and carry them on his shoulder",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:50:25",
+   "to": "5:51:27",
+   "screen": "Water teaser",
+   "doing": "takes the gun out of the ocean teaser",
+   "how": "building",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:51:27",
+   "to": "5:53:12",
+   "screen": "Dashboard with both games",
+   "doing": "who is working on what and what it cost so far",
+   "how": "reviewing",
+   "projects": [
+    "Water",
+    "Blade"
+   ]
+  },
+  {
+   "from": "5:53:12",
+   "to": "5:54:18",
+   "screen": "Water teaser",
+   "doing": "the shark looks wrong",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:54:18",
+   "to": "5:57:05",
+   "screen": "Water chat",
+   "doing": "should he make another game?",
+   "how": "planning",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "5:57:05",
+   "to": "6:01:38",
+   "screen": "The ocean game, version 5",
+   "doing": "the ocean is much bigger, asks for a speed boost and treasure",
+   "how": "testing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "6:01:38",
+   "to": "6:04:24",
+   "screen": "The ocean game, version 6",
+   "doing": "better waves, asks for sunbeams and clear tropical water",
+   "how": "testing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "6:04:24",
+   "to": "6:08:20",
+   "screen": "AI manager chat",
+   "doing": "the new teaser waits for the realistic people to be installed",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:08:20",
+   "to": "6:10:10",
+   "screen": "Blade teaser",
+   "doing": "watches the fifth teaser",
+   "how": "reviewing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:10:10",
+   "to": "6:11:36",
+   "screen": "Water teaser",
+   "doing": "watches the second ocean teaser",
+   "how": "reviewing",
+   "projects": [
+    "Water"
+   ]
+  },
+  {
+   "from": "6:11:36",
+   "to": "6:12:55",
+   "screen": "AI manager chat and dashboard",
+   "doing": "asks for a new version of Blade",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:12:55",
+   "to": "6:16:56",
+   "screen": "Blade, version 23",
+   "doing": "carries logs, asks for a campfire, a backpack and more kinds of trees",
+   "how": "testing",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:16:56",
+   "to": "6:18:47",
+   "screen": "AI manager chat",
+   "doing": "what other game could he make?",
+   "how": "planning",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:18:47",
+   "to": "6:20:56",
+   "screen": "AI manager chat",
+   "doing": "keeps losing track of where the AI answers",
+   "how": "trouble",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:20:56",
+   "to": "6:21:58",
+   "screen": "Blade's hands",
+   "doing": "asks for thicker fingers",
+   "how": "building",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "from": "6:21:58",
+   "to": "6:22:38",
+   "screen": "AI manager chat",
+   "doing": "brings the chair game back, the AI should keep improving it by itself",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "6:22:38",
+   "to": "6:24:30",
+   "screen": "AI manager chat",
+   "doing": "the idea for his next game: a realistic surgery game",
+   "how": "planning",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "6:24:30",
+   "to": "6:27:14",
+   "screen": "The concept picture of the room",
+   "doing": "the AI should keep going until the game looks like this",
+   "how": "building",
+   "projects": [
+    "IDEA Royale"
+   ]
+  },
+  {
+   "from": "6:27:14",
+   "to": "6:29:35",
+   "screen": "Waiting screen with chat",
+   "doing": "goodbye, and finds the setting that keeps the AI going",
+   "how": "chatting",
+   "projects": [
+    "IDEA Royale"
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "at": "0:04:36",
+   "title": "First look at the forest",
+   "kind": "first look",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "0:12:45",
+   "title": "A dashboard that shows what every AI helper costs",
+   "kind": "first look",
+   "project": "Blade",
+   "worth": 3
+  },
+  {
+   "at": "0:54:02",
+   "title": "Tries to make the AI say the word slop",
+   "kind": "funny",
+   "project": "Blade",
+   "worth": 5
+  },
+  {
+   "at": "0:54:38",
+   "title": "The goal is the Game Awards 2027",
+   "kind": "funny",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "2:57:20",
+   "title": "What did the AI do in two hours?",
+   "kind": "big change",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "2:59:57",
+   "title": "He has feet now, and wants flip-flops",
+   "kind": "funny",
+   "project": "Blade",
+   "worth": 5
+  },
+  {
+   "at": "3:15:46",
+   "title": "Five new trousers that all look the same",
+   "kind": "funny",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "3:18:52",
+   "title": "The idea for the ocean game",
+   "kind": "idea",
+   "project": "Water",
+   "worth": 5
+  },
+  {
+   "at": "3:35:23",
+   "title": "The AI made a whole website to choose the look",
+   "kind": "first look",
+   "project": "Water",
+   "worth": 3
+  },
+  {
+   "at": "3:43:42",
+   "title": "The app loses its voice after an update",
+   "kind": "problem",
+   "project": "Water",
+   "worth": 2
+  },
+  {
+   "at": "3:48:38",
+   "title": "The first Blade teaser",
+   "kind": "premiere",
+   "project": "Blade",
+   "worth": 5
+  },
+  {
+   "at": "4:13:26",
+   "title": "The ocean game for the first time",
+   "kind": "first look",
+   "project": "Water",
+   "worth": 5
+  },
+  {
+   "at": "4:14:26",
+   "title": "Oops: it was made for the browser",
+   "kind": "problem",
+   "project": "Water",
+   "worth": 3
+  },
+  {
+   "at": "4:21:25",
+   "title": "Asks the AI to shout",
+   "kind": "funny",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "4:36:01",
+   "title": "If this flops, we are out of business",
+   "kind": "funny",
+   "project": "Blade",
+   "worth": 5
+  },
+  {
+   "at": "4:41:33",
+   "title": "The first version in Unreal Engine",
+   "kind": "big change",
+   "project": "Water",
+   "worth": 4
+  },
+  {
+   "at": "5:03:06",
+   "title": "The third Blade teaser",
+   "kind": "premiere",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "5:15:12",
+   "title": "A viewer kept building Lario Sniper",
+   "kind": "success",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "5:22:42",
+   "title": "The ocean game becomes an online shooter with fish",
+   "kind": "idea",
+   "project": "Water",
+   "worth": 5
+  },
+  {
+   "at": "5:28:07",
+   "title": "The fourth Blade teaser",
+   "kind": "premiere",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "5:31:55",
+   "title": "The first ocean teaser, not what he wanted",
+   "kind": "premiere",
+   "project": "Water",
+   "worth": 4
+  },
+  {
+   "at": "5:38:30",
+   "title": "Swims up through the surface",
+   "kind": "big change",
+   "project": "Water",
+   "worth": 4
+  },
+  {
+   "at": "5:45:46",
+   "title": "The tree falls into logs",
+   "kind": "big change",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "6:10:28",
+   "title": "The second ocean teaser",
+   "kind": "premiere",
+   "project": "Water",
+   "worth": 4
+  },
+  {
+   "at": "6:13:39",
+   "title": "Carries his first log",
+   "kind": "success",
+   "project": "Blade",
+   "worth": 4
+  },
+  {
+   "at": "6:22:47",
+   "title": "The idea for a realistic surgery game",
+   "kind": "idea",
+   "worth": 4
+  }
+ ],
+ "quotes": [
+  {
+   "at": "0:05:16",
+   "text": "We don't even have footsteps yet."
+  },
+  {
+   "at": "0:54:38",
+   "text": "The goal is the Game Awards 2027."
+  },
+  {
+   "at": "2:57:20",
+   "text": "All right, man, I was just at work."
+  },
+  {
+   "at": "3:20:38",
+   "text": "I'm exhausted, man."
+  },
+  {
+   "at": "4:14:27",
+   "text": "I never said make this an Unreal Engine, so he made it in the browser."
+  },
+  {
+   "at": "4:36:14",
+   "text": "If we fail this, we're out of business."
+  },
+  {
+   "at": "6:14:18",
+   "text": "Brother, this is the game, dude."
+  }
+ ],
+ "ideas": [
+  {
+   "at": "0:29:03",
+   "text": "a contest where everybody makes a game with AI"
+  },
+  {
+   "at": "0:30:33",
+   "text": "live in the ocean, like The Isle (became Water)"
+  },
+  {
+   "at": "6:23:04",
+   "text": "a realistic surgery game that teaches, maybe for two players against each other"
+  }
+ ],
+ "costs": [
+  {
+   "at": "3:08:00",
+   "what": "four small jobs, as the dashboard estimates them",
+   "dollars": 7.9,
+   "source": "on screen",
+   "project": "Blade"
+  },
+  {
+   "at": "5:52:42",
+   "what": "his guess for the game so far, first 50 and then 100 dollars",
+   "dollars": 100.0,
+   "source": "said",
+   "project": "Blade"
+  },
+  {
+   "at": "5:53:00",
+   "what": "one helper at work costs about 1 to 2 dollars by the dashboard's estimate",
+   "source": "on screen"
+  }
+ ],
+ "tools": [
+  {
+   "name": "Codex",
+   "used_for": "builds the games: one AI manager and many helpers, mostly told by voice",
+   "projects": [
+    "Blade",
+    "Water",
+    "IDEA Royale"
+   ]
+  },
+  {
+   "name": "Unreal Engine",
+   "used_for": "runs the games",
+   "projects": [
+    "Blade",
+    "Water"
+   ]
+  },
+  {
+   "name": "Blender",
+   "used_for": "trees, people and teasers",
+   "projects": [
+    "Blade"
+   ]
+  },
+  {
+   "name": "MetaHuman",
+   "used_for": "realistic people for the teaser, still being installed",
+   "projects": [
+    "Blade"
+   ]
+  }
+ ],
+ "games": [
+  {
+   "from": "0:57:28",
+   "to": "2:57:20",
+   "name": "Helldivers 2",
+   "why": "sponsored"
+  }
+ ],
+ "people": [
+  {
+   "name": "xQc",
+   "note": "mentioned as somebody who makes his own game this way"
   }
  ]
 }
