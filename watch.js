@@ -104,8 +104,10 @@ show((main, { videos }) => {
   };
 
   let view = "all", captions = remembered.get("captions") === "on", muted = false, hovered = null, followed = "", shown = "", counted = "";
+  // Who comes from a link to a moment wants to see it, so then the video starts by itself. After a reload it does not.
+  const auto = query.has("t") && performance.getEntriesByType("navigation")[0]?.type === "navigate";
   const asked = Number(query.get("t")), first = asked > 0 && asked < length ? asked : 0;
-  const media = youtube($("video"), { id: video.id, start, length, from: first, captions, onproblem: text => {
+  const media = youtube($("video"), { id: video.id, start, length, from: first, auto, captions, onproblem: text => {
     $("stage").replaceChildren(el("p", { id: "problem" }, `${text} `, el("a", { href: `https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}&t=${Math.floor(start)}s` }, "Watch it on YouTube")));
   } });
 
