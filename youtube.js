@@ -1,7 +1,7 @@
 // The YouTube video with our own controls. Times are ours: 0 is where the sorted part of the stream starts.
 // YouTube does not allow anything to be drawn on top of the video, so nothing here does that.
 export function youtube(holder, { id, start, length, from, captions, onproblem }) {
-  let player = null, target = from || null, since = performance.now(), ready = false, live = false, playing = false, able = false, last = 0;
+  let player = null, target = from || null, since = performance.now(), ready = false, live = false, playing = false, able = false, last = 0, wanted = false, early = null;
   const said = { speed: 1, volume: 100, muted: false, captions };
   const subtitles = () => {
     if (!able) return;
@@ -14,7 +14,12 @@ export function youtube(holder, { id, start, length, from, captions, onproblem }
       videoId: id, width: "100%", height: "100%",
       playerVars: { controls: 0, disablekb: 1, fs: 0, rel: 0, playsinline: 1, iv_load_policy: 3, start: Math.floor(start + (from || 0)), origin: location.origin },
       events: {
-        onReady: () => { ready = true; player.setVolume(said.volume); if (said.muted) player.mute(); player.setPlaybackRate(said.speed); },
+        onReady: () => {
+          ready = true; player.setVolume(said.volume); if (said.muted) player.mute(); player.setPlaybackRate(said.speed);
+          // What was clicked before YouTube was there.
+          if (early !== null) player.cueVideoById({ videoId: id, startSeconds: start + early });
+          if (wanted) player.playVideo();
+        },
         onStateChange: ({ data }) => {
           const { PLAYING, PAUSED, ENDED, BUFFERING } = YT.PlayerState, was = live;
           playing = data === PLAYING || data === BUFFERING;
@@ -41,8 +46,8 @@ export function youtube(holder, { id, start, length, from, captions, onproblem }
       if (now >= length && playing) player.pauseVideo(); // the rest of this stream is not sorted
       return last = Math.min(length, Math.max(0, now));
     },
-    seek(t, dragging) { target = t; since = performance.now(); if (ready) { player.seekTo(start + t, !dragging); } },
-    play: () => { if (ready) player.playVideo(); }, pause: () => { if (ready) player.pauseVideo(); }, playing: () => playing,
+    seek(t, dragging) { target = t; since = performance.now(); if (ready) player.seekTo(start + t, !dragging); else early = t; },
+    play: () => { wanted = true; if (ready) player.playVideo(); }, pause: () => { wanted = false; if (ready) player.pauseVideo(); }, playing: () => playing,
     speed(s) { said.speed = s; if (ready) player.setPlaybackRate(s); },
     volume(v) { said.volume = v; if (ready) player.setVolume(v); },
     mute(m) { said.muted = m; if (ready) m ? player.mute() : player.unMute(); },
