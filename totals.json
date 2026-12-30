@@ -2,32 +2,36 @@
  "lirik": {
   "streams": 3,
   "sorted": 3,
-  "with_timeline": 2,
+  "with_timeline": 3,
   "streamed": 68125,
-  "on_projects": 33105,
+  "on_projects": 43575,
   "projects": {
    "Lario": {
-    "seconds": 1364,
+    "seconds": 8652,
     "streams": {
-     "XJALvFswOfQ": 1364
+     "XJALvFswOfQ": 8652
     },
     "first": "2026-12-14",
-    "versions": 0,
-    "requests": 0,
-    "last": "2026-12-14"
+    "versions": 6,
+    "requests": 15,
+    "last": "2026-12-14",
+    "kind": "jumping game with upgrades",
+    "engine": "Godot",
+    "stage": "playable with nine talents, then given up for Lario Sniper"
    },
    "Lario Sniper": {
-    "seconds": 4727,
+    "seconds": 7770,
     "streams": {
-     "XJALvFswOfQ": 3087,
+     "XJALvFswOfQ": 6130,
      "Zx0omAmwvvY": 1449,
      "YX4MzOI3blo": 191
     },
     "first": "2026-12-14",
-    "versions": 0,
-    "requests": 0,
+    "versions": 7,
+    "requests": 32,
     "last": "2026-12-16",
     "kind": "shooter for two",
+    "engine": "JavaScript",
     "stage": "online, continued by a viewer"
    },
    "IDEA Royale": {
@@ -86,21 +90,23 @@
    }
   },
   "doing": {
-   "playing": 14993,
-   "reviewing": 8119,
-   "building": 7571,
-   "testing": 5301,
-   "planning": 4381,
-   "chatting": 1583,
-   "watching": 1119,
-   "away": 1012,
-   "trouble": 649,
-   "waiting": 486,
-   "other": 89
+   "playing": 21383,
+   "building": 10686,
+   "reviewing": 9903,
+   "planning": 8461,
+   "testing": 6703,
+   "chatting": 4697,
+   "trouble": 2032,
+   "watching": 1647,
+   "away": 1118,
+   "waiting": 770,
+   "other": 725
   },
   "games": {
    "Helldivers 2": 7192,
    "Silver Palace": 6788,
+   "Exodus": 6001,
+   "Aftershock": 389,
    "Agar.io": 136
   }
  },

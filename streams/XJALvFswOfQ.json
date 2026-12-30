@@ -3,121 +3,2883 @@
  "creator": "lirik",
  "date": "2026-12-14",
  "whole": "6:20:22",
- "from": "4:37:26.24",
- "to": "5:37:26.24",
+ "from": "0:00:00",
+ "to": "6:20:22.35",
  "projects": [
   {
    "name": "Lario",
    "about": "A jumping game that started as a joke Mario. You play a skeleton and jump to keep the world from falling apart.",
+   "kind": "jumping game with upgrades",
+   "engine": "Godot",
+   "stage": "playable with nine talents, then given up for Lario Sniper",
+   "best_look": "5:30:00",
    "parts": [
     {
-     "from": "4:38:35.98",
-     "to": "4:40:31.24",
-     "sure": 82,
-     "notes": {
-      "4:38:36": "the plain test build of Lario Sniper is ready"
-     }
-    },
-    {
-     "from": "4:49:57.39",
-     "to": "4:51:46.24",
-     "sure": 94,
-     "notes": {
-      "4:49:57": "turning Lario into an incremental jumping game"
-     }
-    },
-    {
-     "from": "5:01:04.27",
-     "to": "5:09:47.03",
-     "sure": 82,
-     "notes": {
-      "5:01:06": "how the AI helpers share work",
-      "5:02:11": "one AI to manage the helpers of both games, asking for 100 of them"
-     }
-    },
-    {
-     "from": "5:18:34.06",
-     "to": "5:22:36.24",
+     "from": "0:36:52.75",
+     "to": "0:38:02.44",
      "sure": 85,
      "notes": {
-      "5:18:36": "how art should be made for both games",
-      "5:21:26": "a talent tree like the top incremental games on Steam"
+      "0:36:55": "the idea: Super Mario, but called Lario"
      }
     },
     {
-     "from": "5:25:26.46",
-     "to": "5:31:41.38",
+     "from": "2:27:02",
+     "to": "4:26:06.42",
+     "sure": 72,
+     "notes": {
+      "2:27:02": "asks chat which AI he should get",
+      "2:30:01": "Claude or ChatGPT?",
+      "2:32:37": "will the AI get all the programs by itself?",
+      "2:36:16": "downloads ChatGPT, and wants to start easy",
+      "2:38:22": "wants two AIs to compete for the job",
+      "2:41:16": "makes an account and takes only ChatGPT",
+      "2:43:29": "sets everything up and pays for Plus",
+      "2:46:42": "talks to it for the first time",
+      "2:48:54": "wants the AI to speak out loud",
+      "2:52:22": "the AI tries to use his speakers",
+      "2:55:37": "still looks for the voice",
+      "2:57:48": "ChatGPT talks, Codex builds, and he is the creative director",
+      "3:02:16": "tries them all and takes a British one",
+      "3:05:49": "which version of the AI is the good one?",
+      "3:06:49": "why AI games feel bad",
+      "3:08:44": "the idea: a guy who jumps, and a counter",
+      "3:10:34": "Unity, Blender or a game for the browser?",
+      "3:13:29": "can the AI really do this?",
+      "3:14:31": "the AI must call him creative director",
+      "3:15:34": "asks for a pitch that saves the company",
+      "3:18:11": "a browser game, so that everybody can play it",
+      "3:20:41": "no 3D models or letters made by AI",
+      "3:22:07": "gives Codex its first job",
+      "3:23:18": "asks the AI to make a Twitch account",
+      "3:24:06": "the motto of the company: no mistakes!",
+      "3:25:31": "deletes games, because the disk is nearly full",
+      "3:27:12": "names the AI Larry and switches to Godot",
+      "3:28:27": "how hard should the AI think, and how long will it take?",
+      "3:31:18": "wants to see every version at once",
+      "3:32:25": "why is he in the clouds?",
+      "3:33:58": "a little wizard on a road with pumpkins",
+      "3:35:06": "plays it and cannot believe it",
+      "3:35:41": "wants dark fantasy, and the world ends if he does not jump",
+      "3:36:36": "waits for the dark version",
+      "3:37:32": "how viewers could play his games",
+      "3:38:41": "finds out that he does not have Pro",
+      "3:39:36": "plays the dark version, and the towers sink",
+      "3:40:59": "points at the hero and asks for an undead knight",
+      "3:41:51": "wants dark music instead of highway noise",
+      "3:43:32": "upgrades to Pro",
+      "3:45:09": "looks for a way to talk to Codex itself",
+      "3:48:33": "are AI fans the same people as NFT fans?",
+      "3:50:06": "now he can talk to Codex itself",
+      "3:51:24": "a fast AI or one that thinks longer?",
+      "3:52:44": "tells the AI to fix it",
+      "3:53:50": "an undead knight, much better",
+      "3:54:42": "wants skeleton fingers instead of mittens",
+      "3:55:30": "every answer needs a time and a sir",
+      "3:56:16": "opens it in his own browser",
+      "3:57:59": "wants to see everything that the AI finds",
+      "3:58:59": "one AI for art, one for sound and one for movement",
+      "4:00:03": "jokes that his hands broke, and the AI worries",
+      "4:01:35": "calls it the fattest skeleton he has ever seen",
+      "4:02:37": "his computer gets slow",
+      "4:03:46": "names the helpers: art guy, animation guy, music guy",
+      "4:04:43": "the AI tells chat 10 fun facts while he gets a drink",
+      "4:06:29": "what to say to a viewer who finds this stupid?",
+      "4:07:46": "a slimmer knight, but where are the helpers?",
+      "4:09:57": "how projects and chats belong together",
+      "4:11:22": "finds them at last and gives them names",
+      "4:13:03": "asks for three new jump sounds",
+      "4:14:42": "how to start more helpers",
+      "4:18:26": "new helpers whenever they are needed",
+      "4:19:16": "hates them all: a looney tune",
+      "4:20:08": "wants armor that sounds like in Game of Thrones",
+      "4:20:54": "better than anything he has ever made",
+      "4:21:39": "the fast AI for talking, the smart one for building",
+      "4:25:07": "how long will the sounds take?"
+     }
+    },
+    {
+     "from": "4:33:16.27",
+     "to": "4:33:58.61",
+     "sure": 98,
+     "notes": {
+      "4:33:17": "the armor sounds way better"
+     }
+    },
+    {
+     "from": "4:36:26",
+     "to": "4:37:17.04",
+     "sure": 74,
+     "notes": {
+      "4:36:26": "wants to compete with xQc's studio"
+     }
+    },
+    {
+     "from": "4:38:35",
+     "to": "4:40:33.82",
+     "sure": 82,
+     "notes": {
+      "4:38:35": "the plain test version of Lario Sniper is ready"
+     }
+    },
+    {
+     "from": "4:49:57.40",
+     "to": "4:51:46",
+     "sure": 92,
+     "notes": {
+      "4:49:57": "makes it a game with upgrades",
+      "4:50:23": "jokes about the bill",
+      "4:51:17": "asks the AI to fix it"
+     }
+    },
+    {
+     "from": "5:01:04.30",
+     "to": "5:09:44.94",
      "sure": 80,
      "notes": {
-      "5:25:26": "asking for a playable Lario",
-      "5:27:26": "a ghillie suit for the sniper, when Lario is ready",
-      "5:29:16": "playing the incremental version"
+      "5:01:04": "the AI wrote rules for teamwork",
+      "5:02:11": "one AI that manages both games",
+      "5:05:32": "the competition has 128 helpers",
+      "5:07:11": "allows a hundred helpers"
      }
+    },
+    {
+     "from": "5:19:19.16",
+     "to": "5:22:34.70",
+     "sure": 88,
+     "notes": {
+      "5:19:19": "how to make Lario better, or a third game?",
+      "5:20:16": "the art of both games has to be beautiful",
+      "5:20:52": "wants talents like in the best incremental games"
+     }
+    },
+    {
+     "from": "5:25:32.60",
+     "to": "5:27:05.56",
+     "sure": 95,
+     "notes": {
+      "5:25:32": "where are the upgrades?"
+     }
+    },
+    {
+     "from": "5:28:07.93",
+     "to": "5:31:41.44",
+     "sure": 92,
+     "notes": {
+      "5:28:08": "the new Lario is ready, but how to open it?",
+      "5:29:20": "plays it and tells how it all began",
+      "5:30:55": "how long would this take without AI?"
+     }
+    },
+    {
+     "from": "5:38:27",
+     "to": "5:39:08.50",
+     "sure": 90,
+     "notes": {
+      "5:38:27": "has kind of given up on Lario"
+     }
+    },
+    {
+     "from": "6:04:24.91",
+     "to": "6:05:18",
+     "sure": 82,
+     "notes": {
+      "6:04:25": "gives up Lario, this is the new Lario now"
+     }
+    }
+   ],
+   "versions": [
+    {
+     "at": "3:33:58",
+     "name": "0.01",
+     "new": "a little wizard on a road with pumpkins, and a jump counter"
+    },
+    {
+     "at": "3:36:40",
+     "name": "second",
+     "new": "red trees and a tower"
+    },
+    {
+     "at": "3:39:36",
+     "name": "0.04",
+     "new": "dark ruins that sink when you stop jumping"
+    },
+    {
+     "at": "3:53:50",
+     "name": "0.07",
+     "new": "an undead knight, and dark music"
+    },
+    {
+     "at": "4:07:50",
+     "name": "0.11",
+     "new": "skeleton fingers and slimmer armor"
+    },
+    {
+     "at": "5:28:56",
+     "name": "0.13",
+     "new": "embers and a tree with nine talents"
+    }
+   ],
+   "requests": [
+    {
+     "at": "3:09:49",
+     "text": "a game where you only jump, and it counts how often",
+     "done": "3:33:58"
+    },
+    {
+     "at": "3:20:41",
+     "text": "only models and letters by professionals, nothing drawn by AI"
+    },
+    {
+     "at": "3:31:18",
+     "text": "show every new version in the browser at once",
+     "done": "3:35:06"
+    },
+    {
+     "at": "3:33:10",
+     "text": "put him on a road instead of in the sky",
+     "done": "3:33:58"
+    },
+    {
+     "at": "3:35:41",
+     "text": "dark fantasy, and the world ends if he does not jump",
+     "done": "3:39:36"
+    },
+    {
+     "at": "3:41:15",
+     "text": "an undead knight with a hunch",
+     "done": "3:53:50"
+    },
+    {
+     "at": "3:41:51",
+     "text": "free dark fantasy music",
+     "done": "3:53:50"
+    },
+    {
+     "at": "3:54:42",
+     "text": "skeleton fingers instead of mittens",
+     "done": "4:01:35"
+    },
+    {
+     "at": "3:57:27",
+     "text": "a page that updates itself with every new version",
+     "done": "3:57:59"
+    },
+    {
+     "at": "3:59:32",
+     "text": "one helper each for art, sound and movement",
+     "done": "4:01:35"
+    },
+    {
+     "at": "4:01:50",
+     "text": "a skeleton that is 50 pounds lighter",
+     "done": "4:07:50"
+    },
+    {
+     "at": "4:13:03",
+     "text": "three new jump sounds to pick from",
+     "done": "4:18:00"
+    },
+    {
+     "at": "4:20:08",
+     "text": "armor that sounds like in Game of Thrones",
+     "done": "4:33:35"
+    },
+    {
+     "at": "4:50:08",
+     "text": "upgrades, like in an incremental game",
+     "done": "5:28:56"
+    },
+    {
+     "at": "5:20:52",
+     "text": "a talent tree like in the ten best incremental games on Steam",
+     "done": "5:29:30"
     }
    ]
   },
   {
    "name": "Lario Sniper",
    "about": "A 1v1 game where you steer a sniper bullet past obstacles to hit the other player.",
+   "kind": "shooter for two",
+   "engine": "JavaScript",
+   "stage": "playable alone, or for two on his own computer, with five maps",
+   "best_look": "6:02:00",
    "parts": [
     {
-     "from": "4:37:26.24",
-     "to": "4:49:57.39",
-     "sure": 70,
+     "from": "4:26:06.42",
+     "to": "4:33:16.27",
+     "sure": 95,
      "notes": {
-      "4:37:26": "setting up the two games as projects",
-      "4:38:36": "the plain test build of Lario Sniper is ready",
-      "4:40:31": "playing it, hosting it online, aiming for The Game Awards",
-      "4:44:31": "picking an art style, giving the AI artist a forest to build"
+      "4:26:07": "the idea for a second game: two snipers, and you steer the bullet",
+      "4:28:47": "how it should play: three bullets are three lives",
+      "4:32:03": "its own team for art, sound and online play"
      }
     },
     {
-     "from": "4:51:46.24",
-     "to": "5:01:04.27",
-     "sure": 92,
+     "from": "4:33:58.61",
+     "to": "4:49:57.40",
+     "sure": 78,
      "notes": {
-      "4:51:46": "running several AI helpers at once",
-      "4:58:56": "playing it, making it much faster"
+      "4:34:00": "names it Lario Sniper",
+      "4:35:48": "first make it work, then throw all the art away",
+      "4:36:26": "wants to compete with xQc's studio",
+      "4:37:18": "makes a project for each of his games",
+      "4:38:35": "the plain test version of Lario Sniper is ready",
+      "4:40:35": "two players can already play it",
+      "4:41:16": "gets it ready for his server",
+      "4:41:44": "plays it alone",
+      "4:42:36": "the goal: a world premiere at The Game Awards",
+      "4:43:20": "tests if the AI can see his screen",
+      "4:44:54": "picks an art style",
+      "4:45:57": "does not want to approve everything himself",
+      "4:48:15": "nobody works, so he lets the artist start"
      }
     },
     {
-     "from": "5:02:12.32",
-     "to": "5:21:25.01",
-     "sure": 70,
+     "from": "4:51:46",
+     "to": "5:01:04.30",
+     "sure": 90,
      "notes": {
-      "5:02:12": "one AI to manage the helpers of both games, asking for 100 of them",
-      "5:09:46": "hates the look, wants Call of Duty 4 style and two snipers facing each other",
-      "5:13:51": "new look, more obstacles, using free art",
-      "5:18:36": "how art should be made for both games"
+      "4:51:46": "20 minutes for the art is too long",
+      "4:52:44": "wants a hundred art guys",
+      "4:54:36": "the AI mixes up his two games",
+      "4:56:13": "whoever has nothing to do must help",
+      "4:57:20": "the AI forgets the motto",
+      "4:58:52": "plays it and wants it much faster",
+      "4:59:59": "wants two snipers lying on the ground"
      }
     },
     {
-     "from": "5:22:36.24",
-     "to": "5:25:26.46",
-     "sure": 96,
+     "from": "5:02:09.75",
+     "to": "5:19:19.16",
+     "sure": 82,
      "notes": {
-      "5:22:36": "fixing the sniper's pose"
+      "5:02:11": "one AI that manages both games",
+      "5:05:32": "the competition has 128 helpers",
+      "5:07:11": "allows a hundred helpers",
+      "5:09:45": "asks for a picture of the snipers",
+      "5:11:06": "hates it, wants it to look like Call of Duty 4",
+      "5:12:36": "twice as fast, with walls and trees to dodge",
+      "5:13:51": "likes the idea of an old railway",
+      "5:14:31": "an AI has to write a thesis on fun",
+      "5:15:40": "do more helpers make it faster?",
+      "5:16:34": "wants free models by real artists"
      }
     },
     {
-     "from": "5:27:26.24",
-     "to": "5:29:16.24",
-     "sure": 88,
+     "from": "5:20:16",
+     "to": "5:20:49.96",
+     "sure": 85,
      "notes": {
-      "5:27:26": "a ghillie suit for the sniper, when Lario is ready"
+      "5:20:16": "the art of both games has to be beautiful"
      }
     },
     {
-     "from": "5:31:41.38",
-     "to": "5:37:26.11",
-     "sure": 70,
+     "from": "5:22:34.70",
+     "to": "5:25:32.60",
+     "sure": 95,
      "notes": {
-      "5:31:41": "likes the new look, wants a 50 cal",
-      "5:33:01": "waiting for the playtest",
-      "5:34:16": "playing it, what happens when the bullet hits"
+      "5:22:34": "laughs at his horse legs",
+      "5:24:18": "the AI should go on until he likes the sniper"
+     }
+    },
+    {
+     "from": "5:27:05.56",
+     "to": "5:28:07.93",
+     "sure": 94,
+     "notes": {
+      "5:27:05": "wants a ghillie suit, and him flat on the ground"
+     }
+    },
+    {
+     "from": "5:31:41.44",
+     "to": "5:38:27",
+     "sure": 75,
+     "notes": {
+      "5:31:41": "loves it and asks for a 50 cal",
+      "5:33:00": "even GTA started small",
+      "5:33:41": "wants a ghillie hat as well",
+      "5:34:13": "plays it and likes the speed",
+      "5:35:28": "the other player should explode in slow motion",
+      "5:36:20": "says that it is a flashlight",
+      "5:36:48": "sees his rival, who should smile and wave",
+      "5:37:47": "this game could be something"
+     }
+    },
+    {
+     "from": "5:39:08.50",
+     "to": "6:20:22.35",
+     "sure": 80,
+     "notes": {
+      "5:39:08": "how much AI time is left?",
+      "5:39:56": "it should burst like a balloon",
+      "5:41:42": "smiles at the other player",
+      "5:42:39": "wants autumn, snow, rain and a desert",
+      "5:44:01": "asks for a teaser video",
+      "5:44:54": "the new hit looks like spilled juice",
+      "5:45:30": "what he pays, and what he has learned today",
+      "5:48:06": "cannot believe how good it is",
+      "5:49:07": "wants even better graphics and music",
+      "5:50:19": "you may only pick the map when you play alone",
+      "5:51:18": "how the teaser should begin",
+      "5:51:55": "a longer track, and a boost after every obstacle",
+      "5:52:33": "plays it, and the hit still looks bad",
+      "5:54:17": "wants it to be harder",
+      "5:55:13": "a hit should break the whole platform",
+      "5:56:55": "calls it his Witcher",
+      "5:59:24": "likes the first one best",
+      "6:00:16": "wants to steer a real bullet",
+      "6:01:15": "plays it until the platform breaks",
+      "6:02:54": "wants holes that get smaller and smaller",
+      "6:03:48": "is impressed by how well the AI listens",
+      "6:04:25": "gives up Lario, this is the new Lario now",
+      "6:05:18": "looks at it from both sides",
+      "6:06:34": "what takes so long?",
+      "6:07:04": "wants better sounds, and suits and faces to pick from",
+      "6:08:31": "plays the new maps",
+      "6:09:25": "wants better words for when you lose",
+      "6:10:45": "says that it looks like a headphone",
+      "6:11:46": "speed should add up, and the bullet should look real",
+      "6:12:35": "wants windmills to fly through",
+      "6:13:07": "wants polar bears and penguins that clap",
+      "6:14:10": "five colors and five faces",
+      "6:14:39": "should he get Blender for the AI?",
+      "6:15:16": "likes it and asks for some shine",
+      "6:15:56": "the AI already has Blender",
+      "6:17:20": "what does the AI think of him?",
+      "6:17:56": "duels online, with ranks and win streaks",
+      "6:19:25": "sees how late it is and says goodbye"
      }
     }
+   ],
+   "versions": [
+    {
+     "at": "4:35:48",
+     "name": "first",
+     "new": "a colorful course called Sky Duel"
+    },
+    {
+     "at": "4:40:45",
+     "name": "test version",
+     "new": "no art at all, only the game"
+    },
+    {
+     "at": "4:58:55",
+     "name": "forest",
+     "new": "a forest in four seasons"
+    },
+    {
+     "at": "5:34:20",
+     "name": "railway",
+     "new": "an old railway with a sniper in a ghillie suit at each end"
+    },
+    {
+     "at": "5:50:40",
+     "name": "five maps",
+     "new": "autumn, snow, rain and desert"
+    },
+    {
+     "at": "6:01:35",
+     "name": "hard",
+     "new": "more obstacles, a longer track and a platform that breaks"
+    },
+    {
+     "at": "6:10:58",
+     "name": "chase",
+     "new": "you follow a real bullet through holes that get smaller"
+    }
+   ],
+   "requests": [
+    {
+     "at": "4:27:00",
+     "text": "two players shoot at once and steer their bullets past obstacles",
+     "done": "4:41:44"
+    },
+    {
+     "at": "4:30:21",
+     "text": "three bullets, which are also your lives",
+     "done": "4:41:50"
+    },
+    {
+     "at": "4:36:09",
+     "text": "make it work first, then remove all the art",
+     "done": "4:40:45"
+    },
+    {
+     "at": "4:41:16",
+     "text": "a version that his server can host"
+    },
+    {
+     "at": "4:45:14",
+     "text": "colors like in Oh Deer",
+     "done": "4:58:55"
+    },
+    {
+     "at": "4:52:44",
+     "text": "a hundred helpers for the art"
+    },
+    {
+     "at": "4:59:26",
+     "text": "a bullet that flies 300 miles per hour",
+     "done": "5:12:36"
+    },
+    {
+     "at": "4:59:59",
+     "text": "both players lie on the ground with a big gun",
+     "done": "5:11:06"
+    },
+    {
+     "at": "5:11:21",
+     "text": "the two snipers face each other",
+     "done": "5:34:50"
+    },
+    {
+     "at": "5:11:43",
+     "text": "a look like Call of Duty 4",
+     "done": "5:22:36"
+    },
+    {
+     "at": "5:13:04",
+     "text": "600 miles per hour, with walls and trees to dodge",
+     "done": "5:34:55"
+    },
+    {
+     "at": "5:14:31",
+     "text": "a study about what makes games fun",
+     "done": "5:24:18"
+    },
+    {
+     "at": "5:17:23",
+     "text": "free models by real artists",
+     "done": "5:22:36"
+    },
+    {
+     "at": "5:23:44",
+     "text": "hips lower, no helmet and different faces",
+     "done": "5:29:32"
+    },
+    {
+     "at": "5:27:22",
+     "text": "a ghillie suit, and flat on the ground",
+     "done": "5:31:43"
+    },
+    {
+     "at": "5:31:59",
+     "text": "a 50 cal that sounds like in Battlefield",
+     "done": "5:42:07"
+    },
+    {
+     "at": "5:33:56",
+     "text": "a ghillie hat",
+     "done": "5:36:30"
+    },
+    {
+     "at": "5:35:43",
+     "text": "the other player explodes in slow motion",
+     "done": "5:39:56"
+    },
+    {
+     "at": "5:37:17",
+     "text": "smile and wave at your rival",
+     "done": "5:41:42"
+    },
+    {
+     "at": "5:42:39",
+     "text": "maps with autumn, snow, rain and desert",
+     "done": "5:50:40"
+    },
+    {
+     "at": "5:44:01",
+     "text": "a teaser that ends with coming 2027",
+     "done": "5:48:06"
+    },
+    {
+     "at": "5:50:43",
+     "text": "a random map when you play against somebody",
+     "done": "5:54:02"
+    },
+    {
+     "at": "5:51:55",
+     "text": "a longer track, and a boost after every obstacle",
+     "done": "6:01:50"
+    },
+    {
+     "at": "5:54:17",
+     "text": "harder obstacles",
+     "done": "6:01:35"
+    },
+    {
+     "at": "5:55:13",
+     "text": "a hit that breaks the whole platform",
+     "done": "6:02:06"
+    },
+    {
+     "at": "6:00:16",
+     "text": "a real bullet instead of a crosshair",
+     "done": "6:10:58"
+    },
+    {
+     "at": "6:02:54",
+     "text": "holes that get smaller near the goal",
+     "done": "6:10:58"
+    },
+    {
+     "at": "6:07:19",
+     "text": "five colors for the suit and five faces",
+     "done": "6:14:10"
+    },
+    {
+     "at": "6:11:46",
+     "text": "speed that adds up with every obstacle",
+     "done": "6:15:16"
+    },
+    {
+     "at": "6:12:35",
+     "text": "windmills and other obstacles that move"
+    },
+    {
+     "at": "6:13:07",
+     "text": "polar bears and penguins that clap"
+    },
+    {
+     "at": "6:18:13",
+     "text": "ranks, win streaks and a list of the best players"
+    }
    ]
+  }
+ ],
+ "left_out": [
+  {
+   "from": "0:00:00",
+   "to": "0:00:25",
+   "note": "Waiting screen with chat"
+  },
+  {
+   "from": "0:00:25",
+   "to": "0:01:41",
+   "note": "Empty desktop"
+  },
+  {
+   "from": "0:01:41",
+   "to": "0:02:49",
+   "note": "Trailer of The Hunt for Gollum"
+  },
+  {
+   "from": "0:02:49",
+   "to": "0:07:15",
+   "note": "Waiting screen with chat"
+  },
+  {
+   "from": "0:07:15",
+   "to": "0:14:55",
+   "note": "Trailers and Steam pages of new games"
+  },
+  {
+   "from": "0:14:55",
+   "to": "0:18:11",
+   "note": "Steam page of Reshine"
+  },
+  {
+   "from": "0:18:11",
+   "to": "0:24:40",
+   "note": "Aftershock"
+  },
+  {
+   "from": "0:24:40",
+   "to": "0:29:25",
+   "note": "Trailers of games made by AI"
+  },
+  {
+   "from": "0:29:25",
+   "to": "0:36:55",
+   "note": "Waiting screen with chat"
+  },
+  {
+   "from": "0:38:01",
+   "to": "0:42:00",
+   "note": "Waiting screen with chat, then a trailer"
+  },
+  {
+   "from": "0:42:00",
+   "to": "2:22:01",
+   "note": "Exodus"
+  },
+  {
+   "from": "2:22:01",
+   "to": "2:25:17",
+   "note": "Steam library"
+  },
+  {
+   "from": "2:25:17",
+   "to": "2:27:02",
+   "note": "Steam library"
+  }
+ ],
+ "summary": "Lirik does not believe in AI games, so he tries to make one. Lario, a joke Mario, turns from a wizard on a pumpkin road into an undead knight who jumps to keep the world from falling. Then comes Lario Sniper, a duel where you steer the bullet.",
+ "tags": [
+  "Codex",
+  "Godot",
+  "Blender",
+  "jumping",
+  "sniper",
+  "dark fantasy",
+  "new games",
+  "teaser videos",
+  "many AI helpers at once"
+ ],
+ "timeline": [
+  {
+   "from": "0:00:00",
+   "to": "0:00:25",
+   "screen": "Waiting screen with chat",
+   "doing": "says hello",
+   "how": "chatting"
+  },
+  {
+   "from": "0:00:25",
+   "to": "0:01:41",
+   "screen": "Empty desktop",
+   "doing": "what is new today",
+   "how": "chatting"
+  },
+  {
+   "from": "0:01:41",
+   "to": "0:02:49",
+   "screen": "Trailer of The Hunt for Gollum",
+   "doing": "watches the new Lord of the Rings trailer",
+   "how": "watching"
+  },
+  {
+   "from": "0:02:49",
+   "to": "0:07:15",
+   "screen": "Waiting screen with chat",
+   "doing": "doubts games made by AI",
+   "how": "chatting"
+  },
+  {
+   "from": "0:07:15",
+   "to": "0:14:55",
+   "screen": "Trailers and Steam pages of new games",
+   "doing": "looks at what other people make",
+   "how": "watching"
+  },
+  {
+   "from": "0:14:55",
+   "to": "0:18:11",
+   "screen": "Steam page of Reshine",
+   "doing": "calls himself a complete non-believer in AI",
+   "how": "chatting"
+  },
+  {
+   "from": "0:18:11",
+   "to": "0:24:40",
+   "screen": "Aftershock",
+   "doing": "plays a game about breaking buildings that somebody made with AI",
+   "how": "playing"
+  },
+  {
+   "from": "0:24:40",
+   "to": "0:29:25",
+   "screen": "Trailers of games made by AI",
+   "doing": "says that none of them have any substance",
+   "how": "chatting"
+  },
+  {
+   "from": "0:29:25",
+   "to": "0:36:55",
+   "screen": "Waiting screen with chat",
+   "doing": "should he let an AI into his computer?",
+   "how": "chatting"
+  },
+  {
+   "from": "0:36:55",
+   "to": "0:38:01",
+   "screen": "Waiting screen with chat",
+   "doing": "the idea: Super Mario, but called Lario",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "0:38:01",
+   "to": "0:42:00",
+   "screen": "Waiting screen with chat, then a trailer",
+   "doing": "gets ready for a sponsored game",
+   "how": "chatting"
+  },
+  {
+   "from": "0:42:00",
+   "to": "2:22:01",
+   "screen": "Exodus",
+   "doing": "plays the demo, sponsored",
+   "how": "playing"
+  },
+  {
+   "from": "2:22:01",
+   "to": "2:25:17",
+   "screen": "Steam library",
+   "doing": "old Mass Effect games and old streams",
+   "how": "chatting"
+  },
+  {
+   "from": "2:25:17",
+   "to": "2:27:02",
+   "screen": "Steam library",
+   "doing": "what next: an AI game, or something else?",
+   "how": "planning"
+  },
+  {
+   "from": "2:27:02",
+   "to": "2:30:01",
+   "screen": "Empty desktop",
+   "doing": "asks chat which AI he should get",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:30:01",
+   "to": "2:32:37",
+   "screen": "Waiting screen with chat",
+   "doing": "Claude or ChatGPT?",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:32:37",
+   "to": "2:36:16",
+   "screen": "Waiting screen with chat",
+   "doing": "will the AI get all the programs by itself?",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:36:16",
+   "to": "2:38:22",
+   "screen": "Waiting screen and the Microsoft Store",
+   "doing": "downloads ChatGPT, and wants to start easy",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:38:22",
+   "to": "2:41:16",
+   "screen": "Waiting screen with chat",
+   "doing": "wants two AIs to compete for the job",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:41:16",
+   "to": "2:43:29",
+   "screen": "Waiting screen with chat",
+   "doing": "makes an account and takes only ChatGPT",
+   "how": "other",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:43:29",
+   "to": "2:46:42",
+   "screen": "Waiting screen with chat",
+   "doing": "sets everything up and pays for Plus",
+   "how": "other",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:46:42",
+   "to": "2:48:54",
+   "screen": "First chat with the AI",
+   "doing": "talks to it for the first time",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:48:54",
+   "to": "2:52:22",
+   "screen": "Codex chat",
+   "doing": "wants the AI to speak out loud",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:52:22",
+   "to": "2:55:37",
+   "screen": "Codex chat",
+   "doing": "the AI tries to use his speakers",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:55:37",
+   "to": "2:57:48",
+   "screen": "Settings of ChatGPT",
+   "doing": "still looks for the voice",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "2:57:48",
+   "to": "3:02:16",
+   "screen": "Codex chat",
+   "doing": "ChatGPT talks, Codex builds, and he is the creative director",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:02:16",
+   "to": "3:05:49",
+   "screen": "Choosing a voice for ChatGPT",
+   "doing": "tries them all and takes a British one",
+   "how": "other",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:05:49",
+   "to": "3:06:49",
+   "screen": "Voice chat",
+   "doing": "which version of the AI is the good one?",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:06:49",
+   "to": "3:08:44",
+   "screen": "Voice chat",
+   "doing": "why AI games feel bad",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:08:44",
+   "to": "3:10:34",
+   "screen": "Voice chat",
+   "doing": "the idea: a guy who jumps, and a counter",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:10:34",
+   "to": "3:13:29",
+   "screen": "Voice chat",
+   "doing": "Unity, Blender or a game for the browser?",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:13:29",
+   "to": "3:14:31",
+   "screen": "Voice chat",
+   "doing": "can the AI really do this?",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:14:31",
+   "to": "3:15:34",
+   "screen": "Voice chat",
+   "doing": "the AI must call him creative director",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:15:34",
+   "to": "3:18:11",
+   "screen": "Voice chat",
+   "doing": "asks for a pitch that saves the company",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:18:11",
+   "to": "3:20:41",
+   "screen": "Voice chat",
+   "doing": "a browser game, so that everybody can play it",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:20:41",
+   "to": "3:22:07",
+   "screen": "Voice chat",
+   "doing": "no 3D models or letters made by AI",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:22:07",
+   "to": "3:23:18",
+   "screen": "Codex chat, Lario project 001",
+   "doing": "gives Codex its first job",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:23:18",
+   "to": "3:24:06",
+   "screen": "Voice chat",
+   "doing": "asks the AI to make a Twitch account",
+   "how": "waiting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:24:06",
+   "to": "3:25:31",
+   "screen": "Voice chat",
+   "doing": "the motto of the company: no mistakes!",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:25:31",
+   "to": "3:27:12",
+   "screen": "Codex chat and Steam library",
+   "doing": "deletes games, because the disk is nearly full",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:27:12",
+   "to": "3:28:27",
+   "screen": "Codex chat",
+   "doing": "names the AI Larry and switches to Godot",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:28:27",
+   "to": "3:31:18",
+   "screen": "Codex chat",
+   "doing": "how hard should the AI think, and how long will it take?",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:31:18",
+   "to": "3:32:25",
+   "screen": "Codex chat",
+   "doing": "wants to see every version at once",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:32:25",
+   "to": "3:33:58",
+   "screen": "First pictures of an empty sky",
+   "doing": "why is he in the clouds?",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:33:58",
+   "to": "3:35:06",
+   "screen": "First picture of Lario",
+   "doing": "a little wizard on a road with pumpkins",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:35:06",
+   "to": "3:35:41",
+   "screen": "Lario v001",
+   "doing": "plays it and cannot believe it",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:35:41",
+   "to": "3:36:36",
+   "screen": "Voice chat",
+   "doing": "wants dark fantasy, and the world ends if he does not jump",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:36:36",
+   "to": "3:37:32",
+   "screen": "Lario with red trees",
+   "doing": "waits for the dark version",
+   "how": "waiting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:37:32",
+   "to": "3:38:41",
+   "screen": "Voice chat",
+   "doing": "how viewers could play his games",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:38:41",
+   "to": "3:39:36",
+   "screen": "Lario with red trees",
+   "doing": "finds out that he does not have Pro",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:39:36",
+   "to": "3:40:59",
+   "screen": "Lario v004",
+   "doing": "plays the dark version, and the towers sink",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:40:59",
+   "to": "3:41:51",
+   "screen": "Lario v005",
+   "doing": "points at the hero and asks for an undead knight",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:41:51",
+   "to": "3:43:32",
+   "screen": "Lario v005",
+   "doing": "wants dark music instead of highway noise",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:43:32",
+   "to": "3:45:09",
+   "screen": "Waiting screen with chat",
+   "doing": "upgrades to Pro",
+   "how": "other",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:45:09",
+   "to": "3:48:33",
+   "screen": "Codex chat",
+   "doing": "looks for a way to talk to Codex itself",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:48:33",
+   "to": "3:50:06",
+   "screen": "Codex, then the waiting screen",
+   "doing": "are AI fans the same people as NFT fans?",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:50:06",
+   "to": "3:51:24",
+   "screen": "Voice chat in Codex",
+   "doing": "now he can talk to Codex itself",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:51:24",
+   "to": "3:52:44",
+   "screen": "Voice chat in Codex",
+   "doing": "a fast AI or one that thinks longer?",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:52:44",
+   "to": "3:53:50",
+   "screen": "Lario v007, which does not load",
+   "doing": "tells the AI to fix it",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:53:50",
+   "to": "3:54:42",
+   "screen": "Lario v007",
+   "doing": "an undead knight, much better",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:54:42",
+   "to": "3:55:30",
+   "screen": "Lario v007",
+   "doing": "wants skeleton fingers instead of mittens",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:55:30",
+   "to": "3:56:16",
+   "screen": "Lario v007",
+   "doing": "every answer needs a time and a sir",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:56:16",
+   "to": "3:57:59",
+   "screen": "Lario v007",
+   "doing": "opens it in his own browser",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:57:59",
+   "to": "3:58:59",
+   "screen": "Lario v007",
+   "doing": "wants to see everything that the AI finds",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "3:58:59",
+   "to": "4:00:03",
+   "screen": "Lario v007",
+   "doing": "one AI for art, one for sound and one for movement",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:00:03",
+   "to": "4:01:35",
+   "screen": "Codex chat",
+   "doing": "jokes that his hands broke, and the AI worries",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:01:35",
+   "to": "4:02:37",
+   "screen": "Lario with skeleton hands",
+   "doing": "calls it the fattest skeleton he has ever seen",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:02:37",
+   "to": "4:03:46",
+   "screen": "Codex chat",
+   "doing": "his computer gets slow",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:03:46",
+   "to": "4:04:43",
+   "screen": "Codex chat",
+   "doing": "names the helpers: art guy, animation guy, music guy",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:04:43",
+   "to": "4:06:29",
+   "screen": "Codex chat and Lario",
+   "doing": "the AI tells chat 10 fun facts while he gets a drink",
+   "how": "away",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:06:29",
+   "to": "4:07:46",
+   "screen": "Lario",
+   "doing": "what to say to a viewer who finds this stupid?",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:07:46",
+   "to": "4:09:57",
+   "screen": "Lario v011",
+   "doing": "a slimmer knight, but where are the helpers?",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:09:57",
+   "to": "4:11:22",
+   "screen": "Lario v011 and the chat",
+   "doing": "how projects and chats belong together",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:11:22",
+   "to": "4:13:03",
+   "screen": "List of the helpers",
+   "doing": "finds them at last and gives them names",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:13:03",
+   "to": "4:14:42",
+   "screen": "List of the helpers",
+   "doing": "asks for three new jump sounds",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:14:42",
+   "to": "4:18:26",
+   "screen": "Codex chat and settings",
+   "doing": "how to start more helpers",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:18:26",
+   "to": "4:19:16",
+   "screen": "Codex chat",
+   "doing": "new helpers whenever they are needed",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:19:16",
+   "to": "4:20:08",
+   "screen": "Three jump sounds",
+   "doing": "hates them all: a looney tune",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:20:08",
+   "to": "4:20:54",
+   "screen": "Codex chat",
+   "doing": "wants armor that sounds like in Game of Thrones",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:20:54",
+   "to": "4:21:39",
+   "screen": "Codex chat",
+   "doing": "better than anything he has ever made",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:21:39",
+   "to": "4:25:07",
+   "screen": "Codex chat",
+   "doing": "the fast AI for talking, the smart one for building",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:25:07",
+   "to": "4:26:07",
+   "screen": "Lario and a new voice chat",
+   "doing": "how long will the sounds take?",
+   "how": "waiting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:26:07",
+   "to": "4:28:47",
+   "screen": "New voice chat",
+   "doing": "the idea for a second game: two snipers, and you steer the bullet",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:28:47",
+   "to": "4:32:03",
+   "screen": "Voice chat about the second game",
+   "doing": "how it should play: three bullets are three lives",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:32:03",
+   "to": "4:33:17",
+   "screen": "The second team",
+   "doing": "its own team for art, sound and online play",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:33:17",
+   "to": "4:34:00",
+   "screen": "Lario with new sounds",
+   "doing": "the armor sounds way better",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:34:00",
+   "to": "4:35:48",
+   "screen": "Codex chat of the second game",
+   "doing": "names it Lario Sniper",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:35:48",
+   "to": "4:36:26",
+   "screen": "First pictures of Lario Sniper",
+   "doing": "first make it work, then throw all the art away",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:36:26",
+   "to": "4:37:18",
+   "screen": "Lario",
+   "doing": "wants to compete with xQc's studio",
+   "how": "chatting",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:37:18",
+   "to": "4:38:35",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "makes a project for each of his games",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:38:35",
+   "to": "4:40:35",
+   "screen": "Lario and the project folders",
+   "doing": "the plain test version of Lario Sniper is ready",
+   "how": "building",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:40:35",
+   "to": "4:41:16",
+   "screen": "Lario Sniper without any art",
+   "doing": "two players can already play it",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:41:16",
+   "to": "4:41:44",
+   "screen": "Lario Sniper without any art",
+   "doing": "gets it ready for his server",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:41:44",
+   "to": "4:42:36",
+   "screen": "Lario Sniper without any art",
+   "doing": "plays it alone",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:42:36",
+   "to": "4:43:20",
+   "screen": "Lario Sniper without any art",
+   "doing": "the goal: a world premiere at The Game Awards",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:43:20",
+   "to": "4:44:54",
+   "screen": "Lario Sniper, and another game for a moment",
+   "doing": "tests if the AI can see his screen",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:44:54",
+   "to": "4:45:57",
+   "screen": "Steam page of Oh Deer",
+   "doing": "picks an art style",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:45:57",
+   "to": "4:48:15",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "does not want to approve everything himself",
+   "how": "trouble",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:48:15",
+   "to": "4:49:56",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "nobody works, so he lets the artist start",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:49:56",
+   "to": "4:50:23",
+   "screen": "Lario",
+   "doing": "makes it a game with upgrades",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:50:23",
+   "to": "4:51:17",
+   "screen": "Lario",
+   "doing": "jokes about the bill",
+   "how": "chatting",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:51:17",
+   "to": "4:51:46",
+   "screen": "Lario, which does not load",
+   "doing": "asks the AI to fix it",
+   "how": "trouble",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "4:51:46",
+   "to": "4:52:44",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "20 minutes for the art is too long",
+   "how": "waiting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:52:44",
+   "to": "4:54:36",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "wants a hundred art guys",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:54:36",
+   "to": "4:56:13",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "the AI mixes up his two games",
+   "how": "trouble",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:56:13",
+   "to": "4:57:20",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "whoever has nothing to do must help",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:57:20",
+   "to": "4:58:52",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "the AI forgets the motto",
+   "how": "chatting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:58:52",
+   "to": "4:59:59",
+   "screen": "Lario Sniper in a forest",
+   "doing": "plays it and wants it much faster",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "4:59:59",
+   "to": "5:01:04",
+   "screen": "Lario Sniper in a forest",
+   "doing": "wants two snipers lying on the ground",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:01:04",
+   "to": "5:02:11",
+   "screen": "Codex chat of Lario",
+   "doing": "the AI wrote rules for teamwork",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:02:11",
+   "to": "5:05:32",
+   "screen": "New chat, the AI manager",
+   "doing": "one AI that manages both games",
+   "how": "planning",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:05:32",
+   "to": "5:07:11",
+   "screen": "The AI manager",
+   "doing": "the competition has 128 helpers",
+   "how": "planning",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:07:11",
+   "to": "5:09:45",
+   "screen": "Settings of Codex",
+   "doing": "allows a hundred helpers",
+   "how": "building",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:09:45",
+   "to": "5:11:06",
+   "screen": "Lario Sniper in a forest",
+   "doing": "asks for a picture of the snipers",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:11:06",
+   "to": "5:12:36",
+   "screen": "First picture of the two snipers",
+   "doing": "hates it, wants it to look like Call of Duty 4",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:12:36",
+   "to": "5:13:51",
+   "screen": "Lario Sniper in a forest",
+   "doing": "twice as fast, with walls and trees to dodge",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:13:51",
+   "to": "5:14:31",
+   "screen": "Pictures of Call of Duty 4",
+   "doing": "likes the idea of an old railway",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:14:31",
+   "to": "5:15:40",
+   "screen": "Pictures of Call of Duty 4",
+   "doing": "an AI has to write a thesis on fun",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:15:40",
+   "to": "5:16:34",
+   "screen": "List of the helpers",
+   "doing": "do more helpers make it faster?",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:16:34",
+   "to": "5:19:19",
+   "screen": "List of the helpers",
+   "doing": "wants free models by real artists",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:19:19",
+   "to": "5:20:16",
+   "screen": "Codex chat of Lario",
+   "doing": "how to make Lario better, or a third game?",
+   "how": "planning",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:20:16",
+   "to": "5:20:52",
+   "screen": "Codex chat of Lario",
+   "doing": "the art of both games has to be beautiful",
+   "how": "building",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:20:52",
+   "to": "5:22:32",
+   "screen": "Codex chat of Lario",
+   "doing": "wants talents like in the best incremental games",
+   "how": "building",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:22:32",
+   "to": "5:24:18",
+   "screen": "Picture of the new sniper",
+   "doing": "laughs at his horse legs",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:24:18",
+   "to": "5:25:28",
+   "screen": "The AI manager",
+   "doing": "the AI should go on until he likes the sniper",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:25:28",
+   "to": "5:27:04",
+   "screen": "Icons for Lario's talents",
+   "doing": "where are the upgrades?",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:27:04",
+   "to": "5:28:08",
+   "screen": "Picture of the sniper",
+   "doing": "wants a ghillie suit, and him flat on the ground",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:28:08",
+   "to": "5:29:20",
+   "screen": "The AI manager",
+   "doing": "the new Lario is ready, but how to open it?",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:29:20",
+   "to": "5:30:55",
+   "screen": "Lario v013 with talents",
+   "doing": "plays it and tells how it all began",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:30:55",
+   "to": "5:31:41",
+   "screen": "Lario v013 with talents",
+   "doing": "how long would this take without AI?",
+   "how": "testing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:31:41",
+   "to": "5:33:00",
+   "screen": "Picture of the sniper in a ghillie suit",
+   "doing": "loves it and asks for a 50 cal",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:33:00",
+   "to": "5:33:41",
+   "screen": "Waiting screen with chat",
+   "doing": "even GTA started small",
+   "how": "chatting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:33:41",
+   "to": "5:34:13",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "wants a ghillie hat as well",
+   "how": "waiting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:34:13",
+   "to": "5:35:28",
+   "screen": "Lario Sniper on a railway",
+   "doing": "plays it and likes the speed",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:35:28",
+   "to": "5:36:20",
+   "screen": "The AI manager",
+   "doing": "the other player should explode in slow motion",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:36:20",
+   "to": "5:36:48",
+   "screen": "Picture of the sniper and his gun",
+   "doing": "says that it is a flashlight",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:36:48",
+   "to": "5:37:47",
+   "screen": "Lario Sniper on a railway",
+   "doing": "sees his rival, who should smile and wave",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:37:47",
+   "to": "5:38:27",
+   "screen": "Lario Sniper on a railway",
+   "doing": "this game could be something",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:38:27",
+   "to": "5:39:07",
+   "screen": "Codex chat of Lario",
+   "doing": "has kind of given up on Lario",
+   "how": "reviewing",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "from": "5:39:07",
+   "to": "5:39:56",
+   "screen": "The AI manager",
+   "doing": "how much AI time is left?",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:39:56",
+   "to": "5:41:42",
+   "screen": "Picture of the new hit",
+   "doing": "it should burst like a balloon",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:41:42",
+   "to": "5:42:39",
+   "screen": "Lario Sniper on a railway",
+   "doing": "smiles at the other player",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:42:39",
+   "to": "5:44:01",
+   "screen": "Lario Sniper on a railway",
+   "doing": "wants autumn, snow, rain and a desert",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:44:01",
+   "to": "5:44:54",
+   "screen": "Lario Sniper on a railway",
+   "doing": "asks for a teaser video",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:44:54",
+   "to": "5:45:30",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "the new hit looks like spilled juice",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:45:30",
+   "to": "5:48:06",
+   "screen": "Codex chat of Lario Sniper",
+   "doing": "what he pays, and what he has learned today",
+   "how": "chatting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:48:06",
+   "to": "5:49:07",
+   "screen": "The first teaser",
+   "doing": "cannot believe how good it is",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:49:07",
+   "to": "5:50:19",
+   "screen": "The first teaser",
+   "doing": "wants even better graphics and music",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:50:19",
+   "to": "5:51:18",
+   "screen": "Lario Sniper with five maps",
+   "doing": "you may only pick the map when you play alone",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:51:18",
+   "to": "5:51:55",
+   "screen": "Lario Sniper with five maps",
+   "doing": "how the teaser should begin",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:51:55",
+   "to": "5:52:33",
+   "screen": "Lario Sniper with five maps",
+   "doing": "a longer track, and a boost after every obstacle",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:52:33",
+   "to": "5:54:17",
+   "screen": "Lario Sniper in the rain",
+   "doing": "plays it, and the hit still looks bad",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:54:17",
+   "to": "5:55:13",
+   "screen": "Lario Sniper in the snow",
+   "doing": "wants it to be harder",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:55:13",
+   "to": "5:56:55",
+   "screen": "Lario Sniper in the snow",
+   "doing": "a hit should break the whole platform",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:56:55",
+   "to": "5:59:24",
+   "screen": "The second teaser",
+   "doing": "calls it his Witcher",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "5:59:24",
+   "to": "6:00:16",
+   "screen": "The third teaser",
+   "doing": "likes the first one best",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:00:16",
+   "to": "6:01:15",
+   "screen": "The first teaser",
+   "doing": "wants to steer a real bullet",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:01:15",
+   "to": "6:02:54",
+   "screen": "Lario Sniper in autumn, hard",
+   "doing": "plays it until the platform breaks",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:02:54",
+   "to": "6:03:48",
+   "screen": "Lario Sniper in autumn, hard",
+   "doing": "wants holes that get smaller and smaller",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:03:48",
+   "to": "6:04:25",
+   "screen": "Lario Sniper in autumn, hard",
+   "doing": "is impressed by how well the AI listens",
+   "how": "chatting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:04:25",
+   "to": "6:05:18",
+   "screen": "The first teaser",
+   "doing": "gives up Lario, this is the new Lario now",
+   "how": "chatting",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:05:18",
+   "to": "6:06:34",
+   "screen": "Videos of the new hit",
+   "doing": "looks at it from both sides",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:06:34",
+   "to": "6:07:04",
+   "screen": "The AI manager",
+   "doing": "what takes so long?",
+   "how": "waiting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:07:04",
+   "to": "6:08:31",
+   "screen": "The AI manager",
+   "doing": "wants better sounds, and suits and faces to pick from",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:08:31",
+   "to": "6:09:25",
+   "screen": "Lario Sniper in the desert and in the snow",
+   "doing": "plays the new maps",
+   "how": "testing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:09:25",
+   "to": "6:10:45",
+   "screen": "Lario Sniper in the snow",
+   "doing": "wants better words for when you lose",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:10:45",
+   "to": "6:11:46",
+   "screen": "Video of a bullet flying through snow",
+   "doing": "says that it looks like a headphone",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:11:46",
+   "to": "6:12:35",
+   "screen": "Video of a bullet flying through snow",
+   "doing": "speed should add up, and the bullet should look real",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:12:35",
+   "to": "6:13:07",
+   "screen": "Video of a bullet flying through snow",
+   "doing": "wants windmills to fly through",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:13:07",
+   "to": "6:14:10",
+   "screen": "Video of a bullet flying through snow",
+   "doing": "wants polar bears and penguins that clap",
+   "how": "building",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:14:10",
+   "to": "6:14:39",
+   "screen": "New main menu of Lario Sniper",
+   "doing": "five colors and five faces",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:14:39",
+   "to": "6:15:16",
+   "screen": "Steam page of Blender",
+   "doing": "should he get Blender for the AI?",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:15:16",
+   "to": "6:15:56",
+   "screen": "Picture of the new bullet",
+   "doing": "likes it and asks for some shine",
+   "how": "reviewing",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:15:56",
+   "to": "6:17:20",
+   "screen": "New main menu of Lario Sniper",
+   "doing": "the AI already has Blender",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:17:20",
+   "to": "6:17:56",
+   "screen": "New main menu of Lario Sniper",
+   "doing": "what does the AI think of him?",
+   "how": "chatting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:17:56",
+   "to": "6:19:25",
+   "screen": "New main menu of Lario Sniper",
+   "doing": "duels online, with ranks and win streaks",
+   "how": "planning",
+   "projects": [
+    "Lario Sniper"
+   ]
+  },
+  {
+   "from": "6:19:25",
+   "to": "6:20:22.35",
+   "screen": "New main menu, then the waiting screen",
+   "doing": "sees how late it is and says goodbye",
+   "how": "chatting",
+   "projects": [
+    "Lario Sniper"
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "at": "0:15:35",
+   "title": "Calls himself a complete non-believer",
+   "kind": "funny",
+   "worth": 3
+  },
+  {
+   "at": "0:37:14",
+   "title": "The idea: Super Mario, but Lario",
+   "kind": "idea",
+   "project": "Lario",
+   "worth": 5
+  },
+  {
+   "at": "2:29:09",
+   "title": "Wants to be the Counter-Strike to xQc's Valorant",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "2:52:38",
+   "title": "The AI tries to use his speakers",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 3
+  },
+  {
+   "at": "2:58:26",
+   "title": "The AI makes him creative director",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "3:04:22",
+   "title": "The voice that will wipe out humanity",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "3:09:32",
+   "title": "His dream game: like Mario, but Lario",
+   "kind": "idea",
+   "project": "Lario",
+   "worth": 5
+  },
+  {
+   "at": "3:14:31",
+   "title": "Don't bro me, bro",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 5
+  },
+  {
+   "at": "3:15:34",
+   "title": "A pitch that has to save the company",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "3:23:18",
+   "title": "The AI cannot make a Twitch account",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "3:24:06",
+   "title": "The motto of the company: no mistakes!",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "3:33:58",
+   "title": "The first picture of Lario",
+   "kind": "first look",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "3:35:06",
+   "title": "Plays Lario for the first time",
+   "kind": "first look",
+   "project": "Lario",
+   "worth": 5
+  },
+  {
+   "at": "3:39:36",
+   "title": "Lario gets dark, and the world sinks",
+   "kind": "big change",
+   "project": "Lario",
+   "worth": 5
+  },
+  {
+   "at": "3:53:50",
+   "title": "The undead knight",
+   "kind": "big change",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "4:00:03",
+   "title": "Jokes that his hands broke, and the AI believes it",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 5
+  },
+  {
+   "at": "4:01:46",
+   "title": "The fattest skeleton he has ever seen",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 5
+  },
+  {
+   "at": "4:05:03",
+   "title": "The AI entertains chat with 10 fun facts",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "4:19:16",
+   "title": "Jump sounds like in a cartoon",
+   "kind": "funny",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "4:27:00",
+   "title": "The idea for Lario Sniper",
+   "kind": "idea",
+   "project": "Lario Sniper",
+   "worth": 5
+  },
+  {
+   "at": "4:33:33",
+   "title": "The armor sounds way better",
+   "kind": "success",
+   "project": "Lario",
+   "worth": 3
+  },
+  {
+   "at": "4:35:48",
+   "title": "The first pictures of Lario Sniper",
+   "kind": "first look",
+   "project": "Lario Sniper",
+   "worth": 3
+  },
+  {
+   "at": "4:41:44",
+   "title": "The first flight, without any art",
+   "kind": "first look",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "4:42:36",
+   "title": "The goal: a world premiere at The Game Awards",
+   "kind": "idea",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "4:52:44",
+   "title": "Wants a hundred art guys",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "4:55:13",
+   "title": "The AI worked on the wrong game",
+   "kind": "problem",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "4:58:55",
+   "title": "Lario Sniper in a forest",
+   "kind": "first look",
+   "project": "Lario Sniper",
+   "worth": 3
+  },
+  {
+   "at": "5:11:06",
+   "title": "The first picture of the snipers, and he hates it",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "5:14:31",
+   "title": "An AI has to write a thesis on fun",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "5:22:36",
+   "title": "A sniper with the legs of a horse",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "5:29:20",
+   "title": "Lario with talents",
+   "kind": "big change",
+   "project": "Lario",
+   "worth": 4
+  },
+  {
+   "at": "5:31:43",
+   "title": "The sniper gets a ghillie suit",
+   "kind": "success",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "5:34:20",
+   "title": "Plays the new Lario Sniper on a railway",
+   "kind": "big change",
+   "project": "Lario Sniper",
+   "worth": 5
+  },
+  {
+   "at": "5:36:20",
+   "title": "That's not a 50 cal, that's a flashlight",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 5
+  },
+  {
+   "at": "5:48:06",
+   "title": "The first teaser",
+   "kind": "premiere",
+   "project": "Lario Sniper",
+   "worth": 5
+  },
+  {
+   "at": "5:55:47",
+   "title": "A gummy bear in a microwave",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 3
+  },
+  {
+   "at": "5:57:20",
+   "title": "The second teaser: this is my Witcher",
+   "kind": "premiere",
+   "project": "Lario Sniper",
+   "worth": 5
+  },
+  {
+   "at": "6:02:06",
+   "title": "The whole platform breaks",
+   "kind": "success",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "6:04:47",
+   "title": "Lario is given up",
+   "kind": "big change",
+   "project": "Lario",
+   "worth": 3
+  },
+  {
+   "at": "6:11:19",
+   "title": "The bullet looks like a headphone",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 4
+  },
+  {
+   "at": "6:13:07",
+   "title": "Polar bears and penguins have to clap",
+   "kind": "funny",
+   "project": "Lario Sniper",
+   "worth": 4
+  }
+ ],
+ "quotes": [
+  {
+   "at": "2:51:04",
+   "text": "Chat, this is harder than game development at the moment."
+  },
+  {
+   "at": "3:09:32",
+   "text": "That's my dream. It's like Mario, but Lario."
+  },
+  {
+   "at": "3:33:28",
+   "text": "I'm gonna trust the process."
+  },
+  {
+   "at": "4:01:46",
+   "text": "This is the fattest skeleton I've ever seen."
+  },
+  {
+   "at": "4:19:16",
+   "text": "How is this a jumping sound?"
+  },
+  {
+   "at": "5:30:37",
+   "text": "Also, if you don't jump, the world ends."
+  },
+  {
+   "at": "5:36:20",
+   "text": "Buddy, that's not a 50 cal, that's a flashlight."
+  },
+  {
+   "at": "5:48:29",
+   "text": "And the strategy is, it never comes out. You just have people's imagination."
+  },
+  {
+   "at": "5:57:37",
+   "text": "Oh my god, this is my Witcher."
+  }
+ ],
+ "ideas": [
+  {
+   "at": "0:05:38",
+   "text": "an online world that 100 players can join with one button"
+  },
+  {
+   "at": "5:19:36",
+   "text": "a game like Chivalry"
+  },
+  {
+   "at": "5:31:12",
+   "text": "a game where you jump until the ground under you breaks"
+  }
+ ],
+ "costs": [
+  {
+   "at": "2:46:22",
+   "what": "buys ChatGPT Plus",
+   "source": "said"
+  },
+  {
+   "at": "3:44:06",
+   "what": "upgrades to Pro, a month of what he calls the 100 dollar plan",
+   "dollars": 100.0,
+   "source": "said"
+  },
+  {
+   "at": "5:46:00",
+   "what": "83 percent of the week's AI time is left",
+   "source": "on screen"
+  }
+ ],
+ "tools": [
+  {
+   "name": "Codex",
+   "used_for": "builds both games: first one AI, later an AI manager with a team for each game, mostly told by voice",
+   "projects": [
+    "Lario",
+    "Lario Sniper"
+   ]
+  },
+  {
+   "name": "ChatGPT",
+   "used_for": "talks with him about the first idea and writes the instructions for Codex",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "name": "Godot",
+   "used_for": "runs the game",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "name": "Blender",
+   "used_for": "the knight, his hands and the ruins",
+   "projects": [
+    "Lario"
+   ]
+  },
+  {
+   "name": "Sketchfab",
+   "used_for": "the free model of the sniper",
+   "projects": [
+    "Lario Sniper"
+   ]
+  }
+ ],
+ "games": [
+  {
+   "from": "0:18:11",
+   "to": "0:24:40",
+   "name": "Aftershock",
+   "why": "for fun"
+  },
+  {
+   "from": "0:42:00",
+   "to": "2:22:01",
+   "name": "Exodus",
+   "why": "sponsored"
+  }
+ ],
+ "people": [
+  {
+   "name": "xQc",
+   "note": "mentioned as the one who already has a studio for AI games"
   }
  ]
 }
