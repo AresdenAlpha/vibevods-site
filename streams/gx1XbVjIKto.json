@@ -1,0 +1,2347 @@
+{
+ "video": "https://www.youtube.com/watch?v=gx1XbVjIKto",
+ "creator": "xqc",
+ "date": "2026-12-08",
+ "whole": "10:30:39",
+ "from": "0:00:00",
+ "to": "10:30:39.17",
+ "projects": [
+  {
+   "name": "Vibe Slop",
+   "about": "A Roblox game like Rob Run: rob a colorful city, fight the police and get away with the loot. So far it is a map, a police car, one house and a gun.",
+   "kind": "extraction shooter",
+   "engine": "Roblox",
+   "stage": "the big city is given up; one house and a gun that shoots",
+   "best_look": "6:00:00",
+   "parts": [
+    {
+     "from": "3:54:38.17",
+     "to": "6:50:46",
+     "sure": 74,
+     "notes": {
+      "3:54:39": "has enough and wants to make his own game",
+      "3:55:15": "how did that turn out for Quin69?",
+      "3:56:16": "how hard is it to learn this on stream?",
+      "3:57:14": "needs help to get into his Claude account",
+      "3:58:15": "looks at what others have made",
+      "3:59:49": "the idea: Rob Run, but you can pay to win",
+      "4:01:00": "what is Claude Code?",
+      "4:02:05": "how do the two work together?",
+      "4:04:24": "names the folder Vibe Slop",
+      "4:06:23": "what is a PowerShell?",
+      "4:08:04": "finds out that Claude can do things on his computer",
+      "4:09:00": "which AI, and how hard should it think?",
+      "4:10:18": "asks how to begin and goes for the big idea",
+      "4:12:00": "asks for a Rob Run copy with a suburb and skyscrapers",
+      "4:13:23": "watches the first streets and houses appear",
+      "4:15:43": "likes how it comes together",
+      "4:17:20": "the best loot should be in the middle",
+      "4:18:13": "watches Claude play the game by itself",
+      "4:18:55": "saves it for the first time",
+      "4:20:06": "wants to show Claude what the streets should look like",
+      "4:21:21": "wants curved streets like a palm tree, with roundabouts",
+      "4:21:58": "stop thinking and start doing!",
+      "4:24:30": "could the AI copy a whole furniture catalog?",
+      "4:25:28": "sees his new streets for the first time",
+      "4:26:33": "what is fast mode, and does he need Blender?",
+      "4:29:57": "there are way too many houses",
+      "4:31:50": "switches to the strongest AI and starts over",
+      "4:33:20": "buys credits, up to 10,000 dollars a month",
+      "4:34:34": "how hard should the new AI think?",
+      "4:35:13": "asks for islands with bridges, and only the map",
+      "4:36:25": "is it still planning?",
+      "4:38:38": "chat tells him to use a swarm of AI helpers",
+      "4:40:03": "four minutes, and nothing has happened",
+      "4:41:09": "starts again with less thinking",
+      "4:43:47": "asks for a huge swarm of helpers",
+      "4:44:34": "is everything lost?",
+      "4:46:43": "the swarm starts, and the map is way too big",
+      "4:47:48": "watches the islands fill up",
+      "4:48:30": "how big should it be, and for how many players?",
+      "4:50:28": "where do the police go?",
+      "4:51:03": "a military base, where the police get better guns",
+      "4:52:42": "which island becomes what?",
+      "4:53:50": "draws his plan: streets, big houses and a hill",
+      "4:56:44": "adds a military base and docks",
+      "4:58:07": "makes the island bigger for farms, a casino and a horse track",
+      "5:01:03": "boats full of loot could come to the docks",
+      "5:02:09": "explains the whole plan to Claude",
+      "5:04:40": "no game yet, only the map, and all helpers at once",
+      "5:05:50": "should he use Blender for the models?",
+      "5:08:06": "is it doing anything at all?",
+      "5:09:23": "what has it cost so far?",
+      "5:10:20": "wants the suburb on a hill",
+      "5:12:05": "asks if Claude has built a mosque",
+      "5:13:07": "flies over it, and there is too much of everything",
+      "5:14:40": "is impressed by how huge it is",
+      "5:16:10": "what if the whole vault could open?",
+      "5:17:20": "walks through his city for the first time",
+      "5:18:41": "everything is too big",
+      "5:19:15": "asks for a smaller map, fewer houses and police cars",
+      "5:21:10": "too many places to loot",
+      "5:21:41": "wants hills, a volcano, beaches and a park",
+      "5:24:55": "wants to draw the land there and copy it",
+      "5:25:58": "watches the smaller city grow",
+      "5:26:54": "looks for a nice piece of land",
+      "5:28:35": "ten helpers work, and it is exactly what he wanted",
+      "5:30:04": "ideas for robberies, with a key or a cutter",
+      "5:30:59": "25 players instead of 50",
+      "5:31:54": "bikes for people who play alone",
+      "5:32:53": "looks around and waits for the police car",
+      "5:33:52": "Claude may not put the car into the game",
+      "5:35:20": "cannot click on allow",
+      "5:38:01": "the suburb is on a hill now",
+      "5:39:00": "asks Claude to do it for him",
+      "5:40:37": "gives Claude the right to use Blender's models",
+      "5:42:23": "all the buildings have to be made again",
+      "5:42:59": "asks for buildings to loot and to fight in",
+      "5:44:32": "nicer trees, wider alleys and better streets",
+      "5:45:54": "you can do better, Claude!",
+      "5:46:40": "wants one that looks like a Dodge Charger",
+      "5:48:44": "are the streets broken or better?",
+      "5:49:40": "looks at the new signs",
+      "5:50:11": "says that the houses are awful",
+      "5:50:40": "why is there a path up the volcano?",
+      "5:51:30": "how many helpers are at work?",
+      "5:52:04": "space matters more than pretty houses",
+      "5:53:20": "more variety than Rob Run?",
+      "5:53:50": "should he just buy all the good packs?",
+      "5:55:37": "can he work on it together with somebody?",
+      "5:57:23": "the helpers test their models up in the sky",
+      "5:58:56": "23 helpers for one police car",
+      "5:59:33": "thinks that it looks great",
+      "6:00:41": "the new buildings are good",
+      "6:02:03": "it is all too much, and they have overcooked",
+      "6:03:32": "notices that it has cost 500 dollars",
+      "6:04:27": "lets them go on anyway",
+      "6:05:35": "sixteen helpers are still building",
+      "6:06:53": "do you think I have money?",
+      "6:07:32": "Claude adds loot by itself",
+      "6:09:00": "somebody runs around in his city",
+      "6:10:16": "too many colors, so better buy good houses",
+      "6:11:20": "what is wrong with it: too big, too bright, too much",
+      "6:12:56": "gives up the big city, it was fun but useless",
+      "6:13:43": "the new plan: one suburb with 15 houses",
+      "6:14:52": "looks at a house for 35 dollars",
+      "6:15:35": "runs through the city one more time",
+      "6:16:50": "takes a short break",
+      "6:19:06": "he has to guide Claude better, one area at a time",
+      "6:20:28": "561 dollars so far",
+      "6:21:17": "says goodbye to it and keeps the car",
+      "6:23:15": "tries somebody else's copy of Rob Run",
+      "6:26:02": "it has to be its own thing",
+      "6:27:13": "looks for packs with houses",
+      "6:27:57": "starts over with a new project",
+      "6:29:42": "asks for the house of Walter White, with the pizza on the roof",
+      "6:30:56": "making a game now feels possible",
+      "6:31:56": "likes a city with a train station",
+      "6:32:36": "why Roblox and not a bigger game?",
+      "6:34:49": "the house is the wrong way round",
+      "6:35:29": "who owns the look of a house?",
+      "6:37:13": "the house does not get into the game",
+      "6:39:40": "there it is, and he likes it",
+      "6:40:30": "the whole house falls apart",
+      "6:41:17": "fix it, brother",
+      "6:42:10": "it still falls apart",
+      "6:43:43": "walks through the finished house",
+      "6:44:51": "first one neighborhood, then a bridge, then an army",
+      "6:45:35": "asks for a golden gun",
+      "6:46:22": "what do people play on Roblox?",
+      "6:47:14": "tries the game that everybody plays",
+      "6:48:25": "Claude is testing the gun by itself",
+      "6:49:24": "shoots in his own game for the first time",
+      "6:50:15": "wants a scope, a calmer gun and the color of the army"
+     }
+    },
+    {
+     "from": "7:06:22",
+     "to": "7:06:56",
+     "sure": 98,
+     "notes": {
+      "7:06:22": "tests the new gun with a scope"
+     }
+    },
+    {
+     "from": "10:28:50.36",
+     "to": "10:29:17.76",
+     "sure": 90,
+     "notes": {
+      "10:28:50": "liked making a game, and wants to make a small one first"
+     }
+    }
+   ],
+   "versions": [
+    {
+     "at": "4:14:00",
+     "name": "map 1",
+     "new": "a suburb, a canal and glowing skyscrapers"
+    },
+    {
+     "at": "4:26:00",
+     "name": "map 2",
+     "new": "curved streets with roundabouts"
+    },
+    {
+     "at": "4:47:05",
+     "name": "map 3",
+     "new": "islands with bridges and colored blocks"
+    },
+    {
+     "at": "5:10:20",
+     "name": "map 4",
+     "new": "his own drawing: docks, military base, casino, farm and horse track"
+    },
+    {
+     "at": "5:26:05",
+     "name": "map 5",
+     "new": "a smaller city with hills, a volcano, shops and a police car"
+    },
+    {
+     "at": "6:39:40",
+     "name": "restart",
+     "new": "only one house, and later a gun"
+    }
+   ],
+   "requests": [
+    {
+     "at": "4:12:00",
+     "text": "a Rob Run copy with a suburb and skyscrapers",
+     "done": "4:15:43"
+    },
+    {
+     "at": "4:21:21",
+     "text": "curved streets, roundabouts and small alleys",
+     "done": "4:26:00"
+    },
+    {
+     "at": "4:35:13",
+     "text": "an island with bridges to other islands, and only the map",
+     "done": "4:47:48"
+    },
+    {
+     "at": "4:43:47",
+     "text": "a huge swarm of helpers",
+     "done": "4:46:43"
+    },
+    {
+     "at": "5:02:09",
+     "text": "a map like his drawing, with docks, a military base, a casino and a farm",
+     "done": "5:13:07"
+    },
+    {
+     "at": "5:19:15",
+     "text": "a map that is 40 percent smaller, with half the houses",
+     "done": "5:28:35"
+    },
+    {
+     "at": "5:20:17",
+     "text": "no grass on the roads, and police cars",
+     "done": "5:46:40"
+    },
+    {
+     "at": "5:21:41",
+     "text": "the suburb on a hill, a volcano and beaches",
+     "done": "5:40:37"
+    },
+    {
+     "at": "5:22:27",
+     "text": "a park and curved streets in the suburb",
+     "done": "5:50:11"
+    },
+    {
+     "at": "5:42:59",
+     "text": "buildings that you can loot and fight in",
+     "done": "6:07:32"
+    },
+    {
+     "at": "5:44:32",
+     "text": "fewer skyscrapers, wider alleys and street signs",
+     "done": "5:49:00"
+    },
+    {
+     "at": "5:45:25",
+     "text": "nicer streets and street lights",
+     "done": "5:49:00"
+    },
+    {
+     "at": "5:46:53",
+     "text": "one good police car like a Dodge Charger",
+     "done": "5:59:33"
+    },
+    {
+     "at": "6:29:42",
+     "text": "the house of Walter White, with the pizza on the roof",
+     "done": "6:39:40"
+    },
+    {
+     "at": "6:41:17",
+     "text": "a house that does not fall apart",
+     "done": "6:43:43"
+    },
+    {
+     "at": "6:45:35",
+     "text": "a golden gun that shoots",
+     "done": "6:49:24"
+    },
+    {
+     "at": "6:50:15",
+     "text": "a scope, less recoil and an army look for the gun",
+     "done": "7:06:30"
+    }
+   ]
+  }
+ ],
+ "left_out": [
+  {
+   "from": "0:00:00",
+   "to": "0:05:00",
+   "note": "Just him and the chat"
+  },
+  {
+   "from": "0:05:00",
+   "to": "0:14:30",
+   "note": "Posts and short videos"
+  },
+  {
+   "from": "0:14:30",
+   "to": "0:25:00",
+   "note": "Posts and a stream by Kai Cenat"
+  },
+  {
+   "from": "0:25:00",
+   "to": "0:45:00",
+   "note": "Film trailers"
+  },
+  {
+   "from": "0:45:00",
+   "to": "1:03:00",
+   "note": "Twitch's look back at the year"
+  },
+  {
+   "from": "1:03:00",
+   "to": "1:12:00",
+   "note": "Game trailers"
+  },
+  {
+   "from": "1:12:00",
+   "to": "1:32:00",
+   "note": "Short videos"
+  },
+  {
+   "from": "1:32:00",
+   "to": "1:43:38",
+   "note": "Police videos"
+  },
+  {
+   "from": "1:43:38",
+   "to": "2:02:04",
+   "note": "Nothing, the picture and the sound are missing"
+  },
+  {
+   "from": "2:02:04",
+   "to": "2:26:00",
+   "note": "Police videos"
+  },
+  {
+   "from": "2:26:00",
+   "to": "2:42:49",
+   "note": "Clips and posts about streamers"
+  },
+  {
+   "from": "2:42:49",
+   "to": "3:46:12",
+   "note": "A volleyball game"
+  },
+  {
+   "from": "3:46:12",
+   "to": "3:50:29",
+   "note": "A word game"
+  },
+  {
+   "from": "3:50:29",
+   "to": "3:54:39",
+   "note": "Steam"
+  },
+  {
+   "from": "6:50:46",
+   "to": "6:51:59",
+   "note": "Games on Roblox"
+  },
+  {
+   "from": "6:51:59",
+   "to": "6:53:46",
+   "note": "Adopt Me!"
+  },
+  {
+   "from": "6:53:46",
+   "to": "7:06:22",
+   "note": "Voxel Wars"
+  },
+  {
+   "from": "7:06:56",
+   "to": "7:20:02",
+   "note": "Voxel Wars"
+  },
+  {
+   "from": "7:20:02",
+   "to": "7:38:28",
+   "note": "A talking game on Roblox"
+  },
+  {
+   "from": "7:38:28",
+   "to": "7:50:00",
+   "note": "Pictures of famous people"
+  },
+  {
+   "from": "7:50:00",
+   "to": "8:43:54",
+   "note": "A police video"
+  },
+  {
+   "from": "8:43:54",
+   "to": "10:28:04",
+   "note": "Rob Run"
+  },
+  {
+   "from": "10:28:04",
+   "to": "10:28:50",
+   "note": "Just him and the chat"
+  },
+  {
+   "from": "10:29:16",
+   "to": "10:30:39.17",
+   "note": "Just him and the chat"
+  }
+ ],
+ "no_sound": [
+  {
+   "from": "1:43:38",
+   "to": "2:02:04"
+  }
+ ],
+ "summary": "xQc finds no good new game on Steam, so he makes his own on Roblox: a city to rob, like Rob Run. He starts without knowing what a PowerShell is, spends more than 500 dollars on AI, goes through five maps, gives up the huge city, and ends with one good house and a gun.",
+ "tags": [
+  "Claude",
+  "Roblox",
+  "Blender",
+  "city",
+  "robbery",
+  "police",
+  "his first AI game",
+  "many AI helpers at once"
+ ],
+ "timeline": [
+  {
+   "from": "0:00:00",
+   "to": "0:05:00",
+   "screen": "Just him and the chat",
+   "doing": "says hello",
+   "how": "chatting"
+  },
+  {
+   "from": "0:05:00",
+   "to": "0:14:30",
+   "screen": "Posts and short videos",
+   "doing": "looks at the news of the day",
+   "how": "watching"
+  },
+  {
+   "from": "0:14:30",
+   "to": "0:25:00",
+   "screen": "Posts and a stream by Kai Cenat",
+   "doing": "watches how Kai Cenat plans to see every Marvel film",
+   "how": "watching"
+  },
+  {
+   "from": "0:25:00",
+   "to": "0:45:00",
+   "screen": "Film trailers",
+   "doing": "watches new trailers",
+   "how": "watching"
+  },
+  {
+   "from": "0:45:00",
+   "to": "1:03:00",
+   "screen": "Twitch's look back at the year",
+   "doing": "goes through his year on Twitch",
+   "how": "watching"
+  },
+  {
+   "from": "1:03:00",
+   "to": "1:12:00",
+   "screen": "Game trailers",
+   "doing": "watches trailers of new games",
+   "how": "watching"
+  },
+  {
+   "from": "1:12:00",
+   "to": "1:32:00",
+   "screen": "Short videos",
+   "doing": "watches what chat has sent him",
+   "how": "watching"
+  },
+  {
+   "from": "1:32:00",
+   "to": "1:43:38",
+   "screen": "Police videos",
+   "doing": "watches police videos",
+   "how": "watching"
+  },
+  {
+   "from": "1:43:38",
+   "to": "2:02:04",
+   "screen": "Nothing, the picture and the sound are missing",
+   "how": "unknown"
+  },
+  {
+   "from": "2:02:04",
+   "to": "2:26:00",
+   "screen": "Police videos",
+   "doing": "watches more police videos",
+   "how": "watching"
+  },
+  {
+   "from": "2:26:00",
+   "to": "2:42:49",
+   "screen": "Clips and posts about streamers",
+   "doing": "looks at clips, also of himself",
+   "how": "watching"
+  },
+  {
+   "from": "2:42:49",
+   "to": "3:46:12",
+   "screen": "A volleyball game",
+   "doing": "tries the new ranked games",
+   "how": "playing"
+  },
+  {
+   "from": "3:46:12",
+   "to": "3:50:29",
+   "screen": "A word game",
+   "doing": "plays it with chat",
+   "how": "playing"
+  },
+  {
+   "from": "3:50:29",
+   "to": "3:54:39",
+   "screen": "Steam",
+   "doing": "looks for a good new game and finds none",
+   "how": "watching"
+  },
+  {
+   "from": "3:54:39",
+   "to": "3:55:15",
+   "screen": "Steam pages of new games",
+   "doing": "has enough and wants to make his own game",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "3:55:15",
+   "to": "3:56:16",
+   "screen": "Videos of Quin69 making a game with AI",
+   "doing": "how did that turn out for Quin69?",
+   "how": "watching",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "3:56:16",
+   "to": "3:57:14",
+   "screen": "Steam page of Lost Bitcoin",
+   "doing": "how hard is it to learn this on stream?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "3:57:14",
+   "to": "3:58:15",
+   "screen": "Steam page of Lost Bitcoin",
+   "doing": "needs help to get into his Claude account",
+   "how": "trouble",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "3:58:15",
+   "to": "3:59:49",
+   "screen": "Videos about making games with AI",
+   "doing": "looks at what others have made",
+   "how": "watching",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "3:59:49",
+   "to": "4:01:00",
+   "screen": "Videos about making Roblox games with AI",
+   "doing": "the idea: Rob Run, but you can pay to win",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:01:00",
+   "to": "4:02:05",
+   "screen": "Videos about making Roblox games with AI",
+   "doing": "what is Claude Code?",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:02:05",
+   "to": "4:04:24",
+   "screen": "Claude and Roblox Studio",
+   "doing": "how do the two work together?",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:04:24",
+   "to": "4:06:23",
+   "screen": "A new folder",
+   "doing": "names the folder Vibe Slop",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:06:23",
+   "to": "4:08:04",
+   "screen": "Claude and a black window for commands",
+   "doing": "what is a PowerShell?",
+   "how": "trouble",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:08:04",
+   "to": "4:09:00",
+   "screen": "Claude",
+   "doing": "finds out that Claude can do things on his computer",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:09:00",
+   "to": "4:10:18",
+   "screen": "Claude",
+   "doing": "which AI, and how hard should it think?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:10:18",
+   "to": "4:12:00",
+   "screen": "Claude",
+   "doing": "asks how to begin and goes for the big idea",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:12:00",
+   "to": "4:13:23",
+   "screen": "Claude",
+   "doing": "asks for a Rob Run copy with a suburb and skyscrapers",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:13:23",
+   "to": "4:15:43",
+   "screen": "First map: a flat city with a canal",
+   "doing": "watches the first streets and houses appear",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:15:43",
+   "to": "4:17:20",
+   "screen": "First map: glowing skyscrapers",
+   "doing": "likes how it comes together",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:17:20",
+   "to": "4:18:13",
+   "screen": "First map: glowing skyscrapers",
+   "doing": "the best loot should be in the middle",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:18:13",
+   "to": "4:18:55",
+   "screen": "First map at night",
+   "doing": "watches Claude play the game by itself",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:18:55",
+   "to": "4:20:06",
+   "screen": "First map at night",
+   "doing": "saves it for the first time",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:20:06",
+   "to": "4:21:21",
+   "screen": "Claude, Steam and a drawing program",
+   "doing": "wants to show Claude what the streets should look like",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:21:21",
+   "to": "4:21:58",
+   "screen": "Claude",
+   "doing": "wants curved streets like a palm tree, with roundabouts",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:21:58",
+   "to": "4:24:30",
+   "screen": "Claude",
+   "doing": "stop thinking and start doing!",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:24:30",
+   "to": "4:25:28",
+   "screen": "First map at night",
+   "doing": "could the AI copy a whole furniture catalog?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:25:28",
+   "to": "4:26:33",
+   "screen": "Second map: the old city disappears",
+   "doing": "sees his new streets for the first time",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:26:33",
+   "to": "4:29:57",
+   "screen": "Second map: a city of roundabouts",
+   "doing": "what is fast mode, and does he need Blender?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:29:57",
+   "to": "4:31:50",
+   "screen": "Second map: houses along the curves",
+   "doing": "there are way too many houses",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:31:50",
+   "to": "4:33:20",
+   "screen": "Claude",
+   "doing": "switches to the strongest AI and starts over",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:33:20",
+   "to": "4:34:34",
+   "screen": "Second map: houses along the curves",
+   "doing": "buys credits, up to 10,000 dollars a month",
+   "how": "other",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:34:34",
+   "to": "4:35:13",
+   "screen": "Claude",
+   "doing": "how hard should the new AI think?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:35:13",
+   "to": "4:36:25",
+   "screen": "Claude",
+   "doing": "asks for islands with bridges, and only the map",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:36:25",
+   "to": "4:38:38",
+   "screen": "Claude",
+   "doing": "is it still planning?",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:38:38",
+   "to": "4:40:03",
+   "screen": "Claude",
+   "doing": "chat tells him to use a swarm of AI helpers",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:40:03",
+   "to": "4:41:09",
+   "screen": "Claude and the second map",
+   "doing": "four minutes, and nothing has happened",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:41:09",
+   "to": "4:43:47",
+   "screen": "Claude and Roblox Studio",
+   "doing": "starts again with less thinking",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:43:47",
+   "to": "4:44:34",
+   "screen": "Claude",
+   "doing": "asks for a huge swarm of helpers",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:44:34",
+   "to": "4:46:43",
+   "screen": "Claude",
+   "doing": "is everything lost?",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:46:43",
+   "to": "4:47:48",
+   "screen": "Third map: islands and bridges",
+   "doing": "the swarm starts, and the map is way too big",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:47:48",
+   "to": "4:48:30",
+   "screen": "Third map: islands with colored blocks",
+   "doing": "watches the islands fill up",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:48:30",
+   "to": "4:50:28",
+   "screen": "Third map: islands with colored blocks",
+   "doing": "how big should it be, and for how many players?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:50:28",
+   "to": "4:51:03",
+   "screen": "Third map: islands with colored blocks",
+   "doing": "where do the police go?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:51:03",
+   "to": "4:52:42",
+   "screen": "Third map: islands with colored blocks",
+   "doing": "a military base, where the police get better guns",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:52:42",
+   "to": "4:53:50",
+   "screen": "Third map: islands with colored blocks",
+   "doing": "which island becomes what?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:53:50",
+   "to": "4:56:44",
+   "screen": "The map in a drawing program",
+   "doing": "draws his plan: streets, big houses and a hill",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:56:44",
+   "to": "4:58:07",
+   "screen": "The map in a drawing program",
+   "doing": "adds a military base and docks",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "4:58:07",
+   "to": "5:01:03",
+   "screen": "The map in a drawing program",
+   "doing": "makes the island bigger for farms, a casino and a horse track",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:01:03",
+   "to": "5:02:09",
+   "screen": "The map in a drawing program",
+   "doing": "boats full of loot could come to the docks",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:02:09",
+   "to": "5:04:40",
+   "screen": "The map in a drawing program",
+   "doing": "explains the whole plan to Claude",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:04:40",
+   "to": "5:05:50",
+   "screen": "Claude",
+   "doing": "no game yet, only the map, and all helpers at once",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:05:50",
+   "to": "5:08:06",
+   "screen": "Claude",
+   "doing": "should he use Blender for the models?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:08:06",
+   "to": "5:09:23",
+   "screen": "Claude and the drawing",
+   "doing": "is it doing anything at all?",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:09:23",
+   "to": "5:10:20",
+   "screen": "Usage page of Claude",
+   "doing": "what has it cost so far?",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:10:20",
+   "to": "5:12:05",
+   "screen": "Fourth map: the first streets",
+   "doing": "wants the suburb on a hill",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:12:05",
+   "to": "5:13:07",
+   "screen": "Claude, then the fourth map",
+   "doing": "asks if Claude has built a mosque",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:13:07",
+   "to": "5:14:40",
+   "screen": "Fourth map: casino, farm and houses",
+   "doing": "flies over it, and there is too much of everything",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:14:40",
+   "to": "5:16:10",
+   "screen": "Fourth map: docks and power plant",
+   "doing": "is impressed by how huge it is",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:16:10",
+   "to": "5:17:20",
+   "screen": "Fourth map: the bank vault",
+   "doing": "what if the whole vault could open?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:17:20",
+   "to": "5:18:41",
+   "screen": "Fourth map: grass on the roads",
+   "doing": "walks through his city for the first time",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:18:41",
+   "to": "5:19:15",
+   "screen": "Fourth map: grass on the roads",
+   "doing": "everything is too big",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:19:15",
+   "to": "5:21:10",
+   "screen": "Claude and the fourth map",
+   "doing": "asks for a smaller map, fewer houses and police cars",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:21:10",
+   "to": "5:21:41",
+   "screen": "Fourth map from above",
+   "doing": "too many places to loot",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:21:41",
+   "to": "5:24:55",
+   "screen": "Fourth map from above",
+   "doing": "wants hills, a volcano, beaches and a park",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:24:55",
+   "to": "5:25:58",
+   "screen": "Cities: Skylines",
+   "doing": "wants to draw the land there and copy it",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:25:58",
+   "to": "5:26:54",
+   "screen": "Fifth map: empty streets, then towers",
+   "doing": "watches the smaller city grow",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:26:54",
+   "to": "5:28:35",
+   "screen": "Cities: Skylines",
+   "doing": "looks for a nice piece of land",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:28:35",
+   "to": "5:30:04",
+   "screen": "Fifth map: a new city",
+   "doing": "ten helpers work, and it is exactly what he wanted",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:30:04",
+   "to": "5:30:59",
+   "screen": "Fifth map: the docks",
+   "doing": "ideas for robberies, with a key or a cutter",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:30:59",
+   "to": "5:31:54",
+   "screen": "Fifth map: houses and the air base",
+   "doing": "25 players instead of 50",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:31:54",
+   "to": "5:32:53",
+   "screen": "Fifth map: alleys and shops",
+   "doing": "bikes for people who play alone",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:32:53",
+   "to": "5:33:52",
+   "screen": "Fifth map: car dealer and downtown",
+   "doing": "looks around and waits for the police car",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:33:52",
+   "to": "5:35:20",
+   "screen": "Claude",
+   "doing": "Claude may not put the car into the game",
+   "how": "trouble",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:35:20",
+   "to": "5:38:01",
+   "screen": "Settings of Roblox Studio",
+   "doing": "cannot click on allow",
+   "how": "trouble",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:38:01",
+   "to": "5:39:00",
+   "screen": "Fifth map: the suburb",
+   "doing": "the suburb is on a hill now",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:39:00",
+   "to": "5:40:37",
+   "screen": "Claude and the settings",
+   "doing": "asks Claude to do it for him",
+   "how": "trouble",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:40:37",
+   "to": "5:42:23",
+   "screen": "Fifth map with a volcano, and the settings",
+   "doing": "gives Claude the right to use Blender's models",
+   "how": "trouble",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:42:23",
+   "to": "5:42:59",
+   "screen": "Fifth map: downtown",
+   "doing": "all the buildings have to be made again",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:42:59",
+   "to": "5:44:32",
+   "screen": "Claude",
+   "doing": "asks for buildings to loot and to fight in",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:44:32",
+   "to": "5:45:54",
+   "screen": "Claude and the fifth map",
+   "doing": "nicer trees, wider alleys and better streets",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:45:54",
+   "to": "5:46:40",
+   "screen": "Claude",
+   "doing": "you can do better, Claude!",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:46:40",
+   "to": "5:48:44",
+   "screen": "The first police car",
+   "doing": "wants one that looks like a Dodge Charger",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:48:44",
+   "to": "5:49:40",
+   "screen": "Fifth map: new crossings",
+   "doing": "are the streets broken or better?",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:49:40",
+   "to": "5:50:11",
+   "screen": "Fifth map: casino and Derby Park",
+   "doing": "looks at the new signs",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:50:11",
+   "to": "5:50:40",
+   "screen": "Fifth map: the new houses",
+   "doing": "says that the houses are awful",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:50:40",
+   "to": "5:51:30",
+   "screen": "Fifth map: the volcano",
+   "doing": "why is there a path up the volcano?",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:51:30",
+   "to": "5:52:04",
+   "screen": "Claude",
+   "doing": "how many helpers are at work?",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:52:04",
+   "to": "5:53:20",
+   "screen": "Fifth map: suburb and docks",
+   "doing": "space matters more than pretty houses",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:53:20",
+   "to": "5:53:50",
+   "screen": "Fifth map: docks and air base",
+   "doing": "more variety than Rob Run?",
+   "how": "chatting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:53:50",
+   "to": "5:55:37",
+   "screen": "Shop for ready-made models",
+   "doing": "should he just buy all the good packs?",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:55:37",
+   "to": "5:57:23",
+   "screen": "Fifth map from far above",
+   "doing": "can he work on it together with somebody?",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:57:23",
+   "to": "5:58:56",
+   "screen": "Fifth map: a platform in the sky",
+   "doing": "the helpers test their models up in the sky",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:58:56",
+   "to": "5:59:33",
+   "screen": "Claude",
+   "doing": "23 helpers for one police car",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "5:59:33",
+   "to": "6:00:41",
+   "screen": "The new police car",
+   "doing": "thinks that it looks great",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:00:41",
+   "to": "6:02:03",
+   "screen": "Fifth map: supermarket and town hall",
+   "doing": "the new buildings are good",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:02:03",
+   "to": "6:03:32",
+   "screen": "Fifth map: inside a big hall",
+   "doing": "it is all too much, and they have overcooked",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:03:32",
+   "to": "6:04:27",
+   "screen": "Fifth map and the usage page",
+   "doing": "notices that it has cost 500 dollars",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:04:27",
+   "to": "6:05:35",
+   "screen": "Fifth map: police station",
+   "doing": "lets them go on anyway",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:05:35",
+   "to": "6:06:53",
+   "screen": "Fifth map: downtown",
+   "doing": "sixteen helpers are still building",
+   "how": "waiting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:06:53",
+   "to": "6:07:32",
+   "screen": "Usage page of Claude",
+   "doing": "do you think I have money?",
+   "how": "chatting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:07:32",
+   "to": "6:09:00",
+   "screen": "Fifth map: cabinets to loot",
+   "doing": "Claude adds loot by itself",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:09:00",
+   "to": "6:10:16",
+   "screen": "Fifth map: the whole island",
+   "doing": "somebody runs around in his city",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:10:16",
+   "to": "6:11:20",
+   "screen": "Fifth map: roofs and shops",
+   "doing": "too many colors, so better buy good houses",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:11:20",
+   "to": "6:12:56",
+   "screen": "Fifth map: fish market and boats",
+   "doing": "what is wrong with it: too big, too bright, too much",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:12:56",
+   "to": "6:13:43",
+   "screen": "Fifth map: the police car downtown",
+   "doing": "gives up the big city, it was fun but useless",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:13:43",
+   "to": "6:14:52",
+   "screen": "Fifth map from above",
+   "doing": "the new plan: one suburb with 15 houses",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:14:52",
+   "to": "6:15:35",
+   "screen": "Shop for ready-made models",
+   "doing": "looks at a house for 35 dollars",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:15:35",
+   "to": "6:16:50",
+   "screen": "Fifth map, played",
+   "doing": "runs through the city one more time",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:16:50",
+   "to": "6:19:06",
+   "screen": "Fifth map: an empty house",
+   "doing": "takes a short break",
+   "how": "away",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:19:06",
+   "to": "6:20:28",
+   "screen": "Fifth map: downtown",
+   "doing": "he has to guide Claude better, one area at a time",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:20:28",
+   "to": "6:21:17",
+   "screen": "Usage page of Claude",
+   "doing": "561 dollars so far",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:21:17",
+   "to": "6:23:15",
+   "screen": "Fifth map: from downtown to the horse track",
+   "doing": "says goodbye to it and keeps the car",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:23:15",
+   "to": "6:26:02",
+   "screen": "Rob Rush, a game on Roblox",
+   "doing": "tries somebody else's copy of Rob Run",
+   "how": "playing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:26:02",
+   "to": "6:27:13",
+   "screen": "Rob Rush and the fifth map",
+   "doing": "it has to be its own thing",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:27:13",
+   "to": "6:27:57",
+   "screen": "Shop for ready-made models",
+   "doing": "looks for packs with houses",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:27:57",
+   "to": "6:29:42",
+   "screen": "Claude",
+   "doing": "starts over with a new project",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:29:42",
+   "to": "6:30:56",
+   "screen": "Claude",
+   "doing": "asks for the house of Walter White, with the pizza on the roof",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:30:56",
+   "to": "6:31:56",
+   "screen": "Claude and an empty world",
+   "doing": "making a game now feels possible",
+   "how": "chatting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:31:56",
+   "to": "6:32:36",
+   "screen": "Shop for ready-made models",
+   "doing": "likes a city with a train station",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:32:36",
+   "to": "6:34:49",
+   "screen": "Claude",
+   "doing": "why Roblox and not a bigger game?",
+   "how": "chatting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:34:49",
+   "to": "6:35:29",
+   "screen": "First pictures of the house",
+   "doing": "the house is the wrong way round",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:35:29",
+   "to": "6:37:13",
+   "screen": "Claude",
+   "doing": "who owns the look of a house?",
+   "how": "chatting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:37:13",
+   "to": "6:39:40",
+   "screen": "Claude and Roblox Studio",
+   "doing": "the house does not get into the game",
+   "how": "trouble",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:39:40",
+   "to": "6:40:30",
+   "screen": "The house in Roblox Studio",
+   "doing": "there it is, and he likes it",
+   "how": "reviewing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:40:30",
+   "to": "6:41:17",
+   "screen": "The house, played",
+   "doing": "the whole house falls apart",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:41:17",
+   "to": "6:42:10",
+   "screen": "Claude",
+   "doing": "fix it, brother",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:42:10",
+   "to": "6:43:43",
+   "screen": "The house, played",
+   "doing": "it still falls apart",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:43:43",
+   "to": "6:44:51",
+   "screen": "The house, played",
+   "doing": "walks through the finished house",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:44:51",
+   "to": "6:45:35",
+   "screen": "The house, played",
+   "doing": "first one neighborhood, then a bridge, then an army",
+   "how": "planning",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:45:35",
+   "to": "6:46:22",
+   "screen": "Claude and the house",
+   "doing": "asks for a golden gun",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:46:22",
+   "to": "6:47:14",
+   "screen": "List of Roblox games",
+   "doing": "what do people play on Roblox?",
+   "how": "watching",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:47:14",
+   "to": "6:48:25",
+   "screen": "Anime Pixel Legends, a game on Roblox",
+   "doing": "tries the game that everybody plays",
+   "how": "playing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:48:25",
+   "to": "6:49:24",
+   "screen": "The house, played by Claude",
+   "doing": "Claude is testing the gun by itself",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:49:24",
+   "to": "6:50:15",
+   "screen": "The house with a golden gun",
+   "doing": "shoots in his own game for the first time",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:50:15",
+   "to": "6:50:46",
+   "screen": "Claude",
+   "doing": "wants a scope, a calmer gun and the color of the army",
+   "how": "building",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "6:50:46",
+   "to": "6:51:59",
+   "screen": "Games on Roblox",
+   "doing": "plays while he waits for his food",
+   "how": "playing"
+  },
+  {
+   "from": "6:51:59",
+   "to": "6:53:46",
+   "screen": "Adopt Me!",
+   "doing": "breaks it on his first try",
+   "how": "playing"
+  },
+  {
+   "from": "6:53:46",
+   "to": "7:06:22",
+   "screen": "Voxel Wars",
+   "doing": "plays it and has fun",
+   "how": "playing"
+  },
+  {
+   "from": "7:06:22",
+   "to": "7:06:56",
+   "screen": "The house with an army gun",
+   "doing": "tests the new gun with a scope",
+   "how": "testing",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "7:06:56",
+   "to": "7:20:02",
+   "screen": "Voxel Wars",
+   "doing": "goes on playing",
+   "how": "playing"
+  },
+  {
+   "from": "7:20:02",
+   "to": "7:38:28",
+   "screen": "A talking game on Roblox",
+   "doing": "argues with strangers about money and love",
+   "how": "playing"
+  },
+  {
+   "from": "7:38:28",
+   "to": "7:50:00",
+   "screen": "Pictures of famous people",
+   "doing": "argues with chat about who is pretty",
+   "how": "chatting"
+  },
+  {
+   "from": "7:50:00",
+   "to": "8:43:54",
+   "screen": "A police video",
+   "doing": "watches a long police video",
+   "how": "watching"
+  },
+  {
+   "from": "8:43:54",
+   "to": "10:28:04",
+   "screen": "Rob Run",
+   "doing": "plays it with friends",
+   "how": "playing"
+  },
+  {
+   "from": "10:28:04",
+   "to": "10:28:50",
+   "screen": "Just him and the chat",
+   "doing": "says goodbye",
+   "how": "chatting"
+  },
+  {
+   "from": "10:28:50",
+   "to": "10:29:16",
+   "screen": "Just him and the chat",
+   "doing": "liked making a game, and wants to make a small one first",
+   "how": "chatting",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "from": "10:29:16",
+   "to": "10:30:39.17",
+   "screen": "Just him and the chat",
+   "doing": "says goodbye and talks about Unity",
+   "how": "chatting"
+  }
+ ],
+ "moments": [
+  {
+   "at": "3:54:39",
+   "title": "I'm gonna vibe code my own game",
+   "kind": "idea",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "4:00:09",
+   "title": "The idea: Rob Run, but you can pay to win",
+   "kind": "idea",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "4:07:03",
+   "title": "What's a PowerShell?",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "4:08:04",
+   "title": "Finds out that Claude can use his computer",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "4:14:24",
+   "title": "Plans to become a billionaire with Roblox",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "4:15:43",
+   "title": "The first map with skyscrapers",
+   "kind": "first look",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "4:21:58",
+   "title": "Stop thinking and start doing",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 3
+  },
+  {
+   "at": "4:26:00",
+   "title": "A city full of roundabouts",
+   "kind": "first look",
+   "project": "Vibe Slop",
+   "worth": 3
+  },
+  {
+   "at": "4:33:27",
+   "title": "Buys credits, up to 10,000 dollars a month",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "4:43:47",
+   "title": "Asks for a huge swarm of helpers",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "4:47:01",
+   "title": "The islands appear, and they are way too big",
+   "kind": "big change",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "4:51:03",
+   "title": "The idea for the military base",
+   "kind": "idea",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "4:53:59",
+   "title": "Draws his whole city by hand",
+   "kind": "idea",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "5:12:05",
+   "title": "Did you build a mosque?",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "5:13:07",
+   "title": "His drawing has become a city",
+   "kind": "big change",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "5:17:01",
+   "title": "The bank vault",
+   "kind": "success",
+   "project": "Vibe Slop",
+   "worth": 3
+  },
+  {
+   "at": "5:17:20",
+   "title": "Walks through his city for the first time",
+   "kind": "first look",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "5:28:51",
+   "title": "It's exactly what I wanted",
+   "kind": "success",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "5:35:59",
+   "title": "Cannot click on allow",
+   "kind": "problem",
+   "project": "Vibe Slop",
+   "worth": 3
+  },
+  {
+   "at": "5:45:54",
+   "title": "You can do better, Claude!",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "5:50:11",
+   "title": "Says that the new houses are awful",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 3
+  },
+  {
+   "at": "5:52:04",
+   "title": "Learns that space matters more than pretty houses",
+   "kind": "idea",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "5:58:56",
+   "title": "23 helpers for one police car",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "5:59:33",
+   "title": "The new police car",
+   "kind": "success",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "6:03:32",
+   "title": "Notices that it has cost 500 dollars",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "6:07:47",
+   "title": "Claude puts loot into the houses",
+   "kind": "big change",
+   "project": "Vibe Slop",
+   "worth": 3
+  },
+  {
+   "at": "6:12:56",
+   "title": "Gives up the big city",
+   "kind": "big change",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "6:29:42",
+   "title": "Orders the house of Walter White, with the pizza",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "6:40:30",
+   "title": "The house falls apart",
+   "kind": "problem",
+   "project": "Vibe Slop",
+   "worth": 5
+  },
+  {
+   "at": "6:41:17",
+   "title": "Fix it, brother",
+   "kind": "funny",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "6:43:43",
+   "title": "Walks through the finished house",
+   "kind": "success",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "6:49:24",
+   "title": "Shoots in his own game for the first time",
+   "kind": "first look",
+   "project": "Vibe Slop",
+   "worth": 4
+  },
+  {
+   "at": "7:06:22",
+   "title": "The gun with a scope",
+   "kind": "success",
+   "project": "Vibe Slop",
+   "worth": 3
+  },
+  {
+   "at": "10:28:51",
+   "title": "Liked it, and wants to make a small game first",
+   "kind": "idea",
+   "project": "Vibe Slop",
+   "worth": 3
+  }
+ ],
+ "quotes": [
+  {
+   "at": "4:07:03",
+   "text": "I don't know what that is. What's a PowerShell?"
+  },
+  {
+   "at": "4:08:04",
+   "text": "It can do shit on my computer? Oh, gosh darn, I had no idea."
+  },
+  {
+   "at": "4:16:35",
+   "text": "The root is human."
+  },
+  {
+   "at": "5:45:54",
+   "text": "You can do better, Claude! Lock it in!"
+  },
+  {
+   "at": "5:58:56",
+   "text": "Twenty-three sub-agents working!"
+  },
+  {
+   "at": "6:12:56",
+   "text": "that was fun, but it's useless."
+  },
+  {
+   "at": "6:19:43",
+   "text": "I think we want to be working one area at a time."
+  },
+  {
+   "at": "6:41:33",
+   "text": "I buy tokens for you to know what it is."
+  }
+ ],
+ "ideas": [
+  {
+   "at": "5:01:19",
+   "text": "big boats that dock with a lot of loot"
+  },
+  {
+   "at": "5:13:29",
+   "text": "robbing tractors for their parts"
+  },
+  {
+   "at": "5:30:04",
+   "text": "a key or a cutter that you need for a robbery"
+  },
+  {
+   "at": "5:32:11",
+   "text": "bikes for people who play alone"
+  },
+  {
+   "at": "10:28:50",
+   "text": "a small Roblox game first, then a real one with Unity or Unreal"
+  }
+ ],
+ "costs": [
+  {
+   "at": "4:33:49",
+   "what": "allows up to 10,000 dollars a month, refilled with 500 at a time",
+   "source": "said"
+  },
+  {
+   "at": "5:10:00",
+   "what": "spent on AI so far",
+   "dollars": 43.71,
+   "source": "on screen"
+  },
+  {
+   "at": "6:21:00",
+   "what": "spent on AI so far",
+   "dollars": 561.0,
+   "source": "on screen"
+  }
+ ],
+ "tools": [
+  {
+   "name": "Claude Code",
+   "used_for": "builds the whole game, first alone, later with up to 23 helpers, mostly told by voice",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "name": "Roblox Studio",
+   "used_for": "runs the game and shows the map while Claude builds it",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "name": "Blender",
+   "used_for": "the police car and the house",
+   "projects": [
+    "Vibe Slop"
+   ]
+  },
+  {
+   "name": "Paint",
+   "used_for": "his drawing of the city",
+   "projects": [
+    "Vibe Slop"
+   ]
+  }
+ ],
+ "games": [
+  {
+   "from": "3:46:12",
+   "to": "3:50:29",
+   "name": "a word game",
+   "why": "for fun"
+  },
+  {
+   "from": "5:26:54",
+   "to": "5:28:35",
+   "name": "Cities: Skylines",
+   "why": "for ideas"
+  },
+  {
+   "from": "6:23:15",
+   "to": "6:26:02",
+   "name": "Rob Rush",
+   "why": "for ideas"
+  },
+  {
+   "from": "6:47:14",
+   "to": "6:48:25",
+   "name": "Anime Pixel Legends",
+   "why": "for ideas"
+  },
+  {
+   "from": "6:51:59",
+   "to": "6:53:46",
+   "name": "Adopt Me!",
+   "why": "for fun"
+  },
+  {
+   "from": "6:53:46",
+   "to": "7:06:22",
+   "name": "Voxel Wars",
+   "why": "for fun"
+  },
+  {
+   "from": "7:06:56",
+   "to": "7:20:02",
+   "name": "Voxel Wars",
+   "why": "for fun"
+  },
+  {
+   "from": "8:43:54",
+   "to": "10:28:04",
+   "name": "Rob Run",
+   "why": "for fun"
+  }
+ ],
+ "people": [
+  {
+   "name": "Quin69",
+   "note": "xQc looks at his videos about making a game with AI"
+  },
+  {
+   "name": "Kai Cenat",
+   "note": "xQc looks at his plans for a Marvel marathon"
+  }
+ ]
+}

@@ -111,13 +111,48 @@
   }
  },
  "xqc": {
-  "streams": 1,
-  "sorted": 0,
-  "with_timeline": 0,
-  "streamed": 36739,
-  "on_projects": 0,
-  "projects": {},
-  "doing": {},
-  "games": {}
+  "streams": 2,
+  "sorted": 1,
+  "with_timeline": 1,
+  "streamed": 74578,
+  "on_projects": 10629,
+  "projects": {
+   "Vibe Slop": {
+    "seconds": 10629,
+    "streams": {
+     "gx1XbVjIKto": 10629
+    },
+    "first": "2026-12-08",
+    "versions": 6,
+    "requests": 17,
+    "last": "2026-12-08",
+    "kind": "extraction shooter",
+    "engine": "Roblox",
+    "stage": "the big city is given up; one house and a gun that shoots"
+   }
+  },
+  "doing": {
+   "playing": 13376,
+   "watching": 12054,
+   "planning": 3062,
+   "reviewing": 2435,
+   "building": 2032,
+   "chatting": 1513,
+   "unknown": 1106,
+   "trouble": 761,
+   "waiting": 706,
+   "testing": 584,
+   "away": 136,
+   "other": 74
+  },
+  "games": {
+   "Rob Run": 6250,
+   "Voxel Wars": 1542,
+   "a word game": 257,
+   "Rob Rush": 167,
+   "Adopt Me!": 107,
+   "Cities: Skylines": 101,
+   "Anime Pixel Legends": 71
+  }
  }
 }
